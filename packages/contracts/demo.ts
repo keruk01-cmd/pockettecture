@@ -1,5 +1,6 @@
+import {sanitizeVoxels,validCoordinate,type Voxel} from './spatial.ts';
 export type BuildingKind = 'shop' | 'tower' | 'house';
-export type Piece = { id: string; name: string; en: string; area: string; kind: BuildingKind; color: string; description: string; hint: string; x: number; z: number; custom?: boolean };
+export type Piece = { id: string; name: string; en: string; area: string; kind: BuildingKind; color: string; description: string; hint: string; x: number; z: number; custom?: boolean; blocks?:Voxel[]; longitude?:number; latitude?:number };
 export type Placement = { id: string; pieceId: string; rotation: number; length: number };
 export type DemoState = { version: 1; collected: string[]; custom: Piece[]; placements: Placement[] };
 export const seeds: Piece[] = [
@@ -11,6 +12,7 @@ export const emptyState = (): DemoState => ({version:1,collected:[],custom:[],pl
 export function restoreState(raw: string | null): DemoState {
  try { const s=JSON.parse(raw || 'null'); if(s?.version!==1 || !Array.isArray(s.custom) || !Array.isArray(s.collected) || !Array.isArray(s.placements)) return emptyState();
  const custom: Piece[]=s.custom.filter((p:Piece)=>p && typeof p.id==='string' && p.id.startsWith('local-') && typeof p.name==='string' && p.name.length<=40 && typeof p.description==='string' && ['shop','tower','house'].includes(p.kind) && /^#[0-9a-f]{6}$/i.test(p.color) && Number.isFinite(p.x) && Number.isFinite(p.z)).slice(0,30);
+ for(const p of custom){if(p.blocks)p.blocks=sanitizeVoxels(p.blocks);if(!validCoordinate({longitude:p.longitude!,latitude:p.latitude!})){delete p.longitude;delete p.latitude;}}
  const ids=new Set([...seeds,...custom].map(p=>p.id)); const collected=[...new Set<string>(s.collected.filter((id:unknown)=>typeof id==='string' && ids.has(id)))];
  const placements: Placement[]=s.placements.filter((p:Placement)=>p && typeof p.id==='string' && collected.includes(p.pieceId) && Number.isFinite(p.rotation) && p.rotation>=-180 && p.rotation<=180 && Number.isFinite(p.length) && p.length>=1 && p.length<=4).slice(0,12);
  return {version:1,custom,collected,placements}; } catch {return emptyState();}

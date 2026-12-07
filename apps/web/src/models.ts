@@ -1,5 +1,13 @@
 import * as THREE from 'three';
 import type {BuildingKind} from '../../../packages/contracts/demo';
+import type {Piece} from '../../../packages/contracts/demo';
+export function pieceModel(piece:Piece){
+ if(!piece.blocks)return building(piece.kind,piece.color); if(!piece.blocks.length)return new THREE.Group();
+ const g=new THREE.Group(),blocks=piece.blocks;const minX=Math.min(...blocks.map(b=>b.x)),maxX=Math.max(...blocks.map(b=>b.x)),minZ=Math.min(...blocks.map(b=>b.z)),maxZ=Math.max(...blocks.map(b=>b.z)),maxY=Math.max(...blocks.map(b=>b.y));
+ const scale=3.8/Math.max(maxX-minX+1,maxZ-minZ+1,maxY+1);
+ const mesh=new THREE.InstancedMesh(new THREE.BoxGeometry(.98,.98,.98),new THREE.MeshStandardMaterial({roughness:1}),blocks.length);const matrix=new THREE.Matrix4();
+ blocks.forEach((b,i)=>{matrix.makeTranslation(b.x-(minX+maxX)/2,b.y+.5,b.z-(minZ+maxZ)/2);mesh.setMatrixAt(i,matrix);mesh.setColorAt(i,new THREE.Color(b.color));});mesh.scale.setScalar(scale);mesh.castShadow=true;mesh.receiveShadow=true;g.add(mesh);return g;
+}
 export function box(parent:THREE.Object3D,w:number,h:number,d:number,x:number,y:number,z:number,color:string){const m=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),new THREE.MeshStandardMaterial({color,roughness:1}));m.position.set(x,y+h/2,z);m.castShadow=true;m.receiveShadow=true;parent.add(m);return m;}
 export function building(kind:BuildingKind,color:string){
  const g=new THREE.Group(); const dark='#344c49',light='#f1ebd9';
