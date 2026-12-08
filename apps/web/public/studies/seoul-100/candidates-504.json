@@ -1,0 +1,4034 @@
+[
+  {
+    "id": "BLD-0001",
+    "name": "세종문화회관",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M009",
+    "modelId": "PT-004"
+  },
+  {
+    "id": "BLD-0002",
+    "name": "삼일빌딩",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M010",
+    "modelId": "PT-101"
+  },
+  {
+    "id": "BLD-0003",
+    "name": "종로타워",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M011",
+    "modelId": "PT-102"
+  },
+  {
+    "id": "BLD-0004",
+    "name": "교보생명 광화문사옥",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M012",
+    "modelId": "PT-103"
+  },
+  {
+    "id": "BLD-0005",
+    "name": "SK서린빌딩",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M013",
+    "modelId": "PT-104"
+  },
+  {
+    "id": "BLD-0006",
+    "name": "광화문과 월대",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M021",
+    "modelId": "PT-032"
+  },
+  {
+    "id": "BLD-0007",
+    "name": "경복궁 근정전",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M022",
+    "modelId": "PT-112"
+  },
+  {
+    "id": "BLD-0008",
+    "name": "경복궁 경회루",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M023",
+    "modelId": "PT-001"
+  },
+  {
+    "id": "BLD-0009",
+    "name": "경복궁 향원정",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M024",
+    "modelId": "PT-113"
+  },
+  {
+    "id": "BLD-0010",
+    "name": "창덕궁 돈화문",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M025",
+    "modelId": "PT-114"
+  },
+  {
+    "id": "BLD-0011",
+    "name": "창덕궁 인정전",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M026",
+    "modelId": "PT-003"
+  },
+  {
+    "id": "BLD-0012",
+    "name": "창덕궁 부용정",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M027",
+    "modelId": "PT-115"
+  },
+  {
+    "id": "BLD-0013",
+    "name": "창덕궁 낙선재",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M028",
+    "modelId": "PT-116"
+  },
+  {
+    "id": "BLD-0014",
+    "name": "창경궁 명정전",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M029",
+    "modelId": "PT-117"
+  },
+  {
+    "id": "BLD-0015",
+    "name": "창경궁 대온실",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M030",
+    "modelId": "PT-118"
+  },
+  {
+    "id": "BLD-0016",
+    "name": "경희궁 숭정전",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M034",
+    "modelId": "PT-121"
+  },
+  {
+    "id": "BLD-0017",
+    "name": "종묘 정전",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M035",
+    "modelId": "PT-002"
+  },
+  {
+    "id": "BLD-0018",
+    "name": "흥인지문",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M037",
+    "modelId": "PT-052"
+  },
+  {
+    "id": "BLD-0019",
+    "name": "숙정문",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M038",
+    "modelId": "PT-122"
+  },
+  {
+    "id": "BLD-0020",
+    "name": "보신각",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M039",
+    "modelId": "PT-123"
+  },
+  {
+    "id": "BLD-0021",
+    "name": "성균관 명륜당",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M040",
+    "modelId": "PT-124"
+  },
+  {
+    "id": "BLD-0022",
+    "name": "서울공예박물관 전시1동",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M056",
+    "modelId": "PT-139"
+  },
+  {
+    "id": "BLD-0023",
+    "name": "서울교육박물관·옛 경기고 교사",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M057",
+    "modelId": "PT-140"
+  },
+  {
+    "id": "BLD-0024",
+    "name": "경교장",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M058",
+    "modelId": "PT-141"
+  },
+  {
+    "id": "BLD-0025",
+    "name": "공간사옥 구관(아라리오뮤지엄 인 스페이스)",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M061",
+    "modelId": "PT-142"
+  },
+  {
+    "id": "BLD-0026",
+    "name": "아르코미술관",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M062",
+    "modelId": "PT-143"
+  },
+  {
+    "id": "BLD-0027",
+    "name": "아르코예술극장",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M063",
+    "modelId": "PT-144"
+  },
+  {
+    "id": "BLD-0028",
+    "name": "쌈지길",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M069",
+    "modelId": "PT-150"
+  },
+  {
+    "id": "BLD-0029",
+    "name": "국제갤러리 K3",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M075",
+    "modelId": "PT-154"
+  },
+  {
+    "id": "BLD-0030",
+    "name": "현대카드 디자인 라이브러리",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M080",
+    "modelId": "PT-159"
+  },
+  {
+    "id": "BLD-0031",
+    "name": "국립현대미술관 서울",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M082",
+    "modelId": "PT-068"
+  },
+  {
+    "id": "BLD-0032",
+    "name": "국립민속박물관 경복궁 본관",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M083",
+    "modelId": "PT-160"
+  },
+  {
+    "id": "BLD-0033",
+    "name": "대한민국역사박물관",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M084",
+    "modelId": "PT-161"
+  },
+  {
+    "id": "BLD-0034",
+    "name": "서울역사박물관",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M085",
+    "modelId": "PT-162"
+  },
+  {
+    "id": "BLD-0035",
+    "name": "서울시립 미술아카이브 모음동",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M093",
+    "modelId": "PT-163"
+  },
+  {
+    "id": "BLD-0036",
+    "name": "세운상가 본동",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M121",
+    "modelId": "PT-178"
+  },
+  {
+    "id": "BLD-0037",
+    "name": "낙원상가",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M122",
+    "modelId": "PT-179"
+  },
+  {
+    "id": "BLD-0038",
+    "name": "대림상가 본동",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M123",
+    "modelId": "PT-180"
+  },
+  {
+    "id": "BLD-0039",
+    "name": "광장시장",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M125",
+    "modelId": "PT-182"
+  },
+  {
+    "id": "BLD-0040",
+    "name": "통인시장",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M126",
+    "modelId": "PT-183"
+  },
+  {
+    "id": "BLD-0041",
+    "name": "삼청각 일화당",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M159",
+    "modelId": "PT-207"
+  },
+  {
+    "id": "BLD-0042",
+    "name": "북촌 백인제가옥",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M161",
+    "modelId": "PT-209"
+  },
+  {
+    "id": "BLD-0043",
+    "name": "북촌문화센터 한옥",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M162",
+    "modelId": "PT-210"
+  },
+  {
+    "id": "BLD-0044",
+    "name": "윤동주문학관·옛 수도가압장",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M166",
+    "modelId": "PT-213"
+  },
+  {
+    "id": "BLD-0045",
+    "name": "딜쿠샤",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M167",
+    "modelId": "PT-214"
+  },
+  {
+    "id": "BLD-0046",
+    "name": "홍난파 가옥",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M168",
+    "modelId": "PT-215"
+  },
+  {
+    "id": "BLD-0047",
+    "name": "이화장",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M169",
+    "modelId": "PT-216"
+  },
+  {
+    "id": "BLD-0048",
+    "name": "운현궁 노락당",
+    "district": "종로구",
+    "category": "기념비·문화유산",
+    "origin": "M170",
+    "modelId": "PT-217"
+  },
+  {
+    "id": "BLD-0501",
+    "name": "인왕산 초소책방",
+    "district": "종로구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-240"
+  },
+  {
+    "id": "BLD-0049",
+    "name": "서울시청 신청사",
+    "district": "중구",
+    "category": "기념비·문화유산",
+    "origin": "M006",
+    "modelId": "PT-006"
+  },
+  {
+    "id": "BLD-0050",
+    "name": "서울도서관·옛 서울시청사",
+    "district": "중구",
+    "category": "기념비·문화유산",
+    "origin": "M007",
+    "modelId": "PT-005"
+  },
+  {
+    "id": "BLD-0051",
+    "name": "동대문디자인플라자(DDP)",
+    "district": "중구",
+    "category": "기념비·문화유산",
+    "origin": "M008",
+    "modelId": "PT-007"
+  },
+  {
+    "id": "BLD-0052",
+    "name": "서울파이낸스센터",
+    "district": "중구",
+    "category": "기념비·문화유산",
+    "origin": "M014",
+    "modelId": "PT-105"
+  },
+  {
+    "id": "BLD-0053",
+    "name": "덕수궁 중화전",
+    "district": "중구",
+    "category": "기념비·문화유산",
+    "origin": "M031",
+    "modelId": "PT-119"
+  },
+  {
+    "id": "BLD-0054",
+    "name": "덕수궁 석조전",
+    "district": "중구",
+    "category": "기념비·문화유산",
+    "origin": "M032",
+    "modelId": "PT-060"
+  },
+  {
+    "id": "BLD-0055",
+    "name": "덕수궁 정관헌",
+    "district": "중구",
+    "category": "기념비·문화유산",
+    "origin": "M033",
+    "modelId": "PT-120"
+  },
+  {
+    "id": "BLD-0056",
+    "name": "숭례문",
+    "district": "중구",
+    "category": "기념비·문화유산",
+    "origin": "M036",
+    "modelId": "PT-035"
+  },
+  {
+    "id": "BLD-0057",
+    "name": "문화역서울284·옛 서울역",
+    "district": "중구",
+    "category": "기념비·문화유산",
+    "origin": "M041",
+    "modelId": "PT-010"
+  },
+  {
+    "id": "BLD-0058",
+    "name": "한국은행 화폐박물관 본관",
+    "district": "중구",
+    "category": "기념비·문화유산",
+    "origin": "M042",
+    "modelId": "PT-125"
+  },
+  {
+    "id": "BLD-0059",
+    "name": "서울중앙우체국 포스트타워",
+    "district": "중구",
+    "category": "기념비·문화유산",
+    "origin": "M043",
+    "modelId": "PT-126"
+  },
+  {
+    "id": "BLD-0060",
+    "name": "서울특별시의회 본관·옛 부민관",
+    "district": "중구",
+    "category": "기념비·문화유산",
+    "origin": "M044",
+    "modelId": "PT-127"
+  },
+  {
+    "id": "BLD-0061",
+    "name": "서울시립미술관 서소문본관·옛 대법원 청사 전면",
+    "district": "중구",
+    "category": "기념비·문화유산",
+    "origin": "M045",
+    "modelId": "PT-128"
+  },
+  {
+    "id": "BLD-0062",
+    "name": "국립현대미술관 덕수궁관·석조전 서관",
+    "district": "중구",
+    "category": "기념비·문화유산",
+    "origin": "M046",
+    "modelId": "PT-129"
+  },
+  {
+    "id": "BLD-0063",
+    "name": "덕수궁 중명전",
+    "district": "중구",
+    "category": "기념비·문화유산",
+    "origin": "M047",
+    "modelId": "PT-130"
+  },
+  {
+    "id": "BLD-0064",
+    "name": "환구단 황궁우",
+    "district": "중구",
+    "category": "기념비·문화유산",
+    "origin": "M049",
+    "modelId": "PT-132"
+  },
+  {
+    "id": "BLD-0065",
+    "name": "정동제일교회 벧엘예배당",
+    "district": "중구",
+    "category": "기념비·문화유산",
+    "origin": "M050",
+    "modelId": "PT-133"
+  },
+  {
+    "id": "BLD-0066",
+    "name": "대한성공회 서울주교좌성당",
+    "district": "중구",
+    "category": "기념비·문화유산",
+    "origin": "M051",
+    "modelId": "PT-134"
+  },
+  {
+    "id": "BLD-0067",
+    "name": "명동대성당",
+    "district": "중구",
+    "category": "기념비·문화유산",
+    "origin": "M052",
+    "modelId": "PT-135"
+  },
+  {
+    "id": "BLD-0068",
+    "name": "구세군 중앙회관",
+    "district": "중구",
+    "category": "기념비·문화유산",
+    "origin": "M053",
+    "modelId": "PT-136"
+  },
+  {
+    "id": "BLD-0069",
+    "name": "배재학당역사박물관·옛 동관",
+    "district": "중구",
+    "category": "기념비·문화유산",
+    "origin": "M054",
+    "modelId": "PT-137"
+  },
+  {
+    "id": "BLD-0070",
+    "name": "이화박물관·이화학당 심슨기념관",
+    "district": "중구",
+    "category": "기념비·문화유산",
+    "origin": "M055",
+    "modelId": "PT-138"
+  },
+  {
+    "id": "BLD-0071",
+    "name": "경동교회",
+    "district": "중구",
+    "category": "기념비·문화유산",
+    "origin": "M064",
+    "modelId": "PT-145"
+  },
+  {
+    "id": "BLD-0072",
+    "name": "웰콤시티",
+    "district": "중구",
+    "category": "기념비·문화유산",
+    "origin": "M068",
+    "modelId": "PT-149"
+  },
+  {
+    "id": "BLD-0073",
+    "name": "서소문성지 역사박물관",
+    "district": "중구",
+    "category": "기념비·문화유산",
+    "origin": "M089",
+    "modelId": "PT-008"
+  },
+  {
+    "id": "BLD-0074",
+    "name": "서울도시건축전시관 지상부·본체",
+    "district": "중구",
+    "category": "기념비·문화유산",
+    "origin": "M090",
+    "modelId": "PT-099"
+  },
+  {
+    "id": "BLD-0075",
+    "name": "국립극장 해오름극장",
+    "district": "중구",
+    "category": "기념비·문화유산",
+    "origin": "M104",
+    "modelId": "PT-166"
+  },
+  {
+    "id": "BLD-0076",
+    "name": "명동예술극장",
+    "district": "중구",
+    "category": "기념비·문화유산",
+    "origin": "M105",
+    "modelId": "PT-167"
+  },
+  {
+    "id": "BLD-0077",
+    "name": "국립정동극장 세실",
+    "district": "중구",
+    "category": "기념비·문화유산",
+    "origin": "M106",
+    "modelId": "PT-168"
+  },
+  {
+    "id": "BLD-0078",
+    "name": "장충체육관",
+    "district": "중구",
+    "category": "기념비·문화유산",
+    "origin": "M111",
+    "modelId": "PT-173"
+  },
+  {
+    "id": "BLD-0079",
+    "name": "동대문 평화시장",
+    "district": "중구",
+    "category": "기념비·문화유산",
+    "origin": "M124",
+    "modelId": "PT-181"
+  },
+  {
+    "id": "BLD-0080",
+    "name": "신세계백화점 본점 본관",
+    "district": "중구",
+    "category": "기념비·문화유산",
+    "origin": "M131",
+    "modelId": "PT-187"
+  },
+  {
+    "id": "BLD-0081",
+    "name": "롯데백화점 본점",
+    "district": "중구",
+    "category": "기념비·문화유산",
+    "origin": "M132",
+    "modelId": "PT-188"
+  },
+  {
+    "id": "BLD-0082",
+    "name": "웨스틴 조선 서울 본관",
+    "district": "중구",
+    "category": "기념비·문화유산",
+    "origin": "M136",
+    "modelId": "PT-192"
+  },
+  {
+    "id": "BLD-0083",
+    "name": "서울신라호텔 영빈관",
+    "district": "중구",
+    "category": "기념비·문화유산",
+    "origin": "M137",
+    "modelId": "PT-193"
+  },
+  {
+    "id": "BLD-0084",
+    "name": "남산서울타워(N서울타워)",
+    "district": "용산구",
+    "category": "기념비·문화유산",
+    "origin": "M001",
+    "modelId": "PT-024"
+  },
+  {
+    "id": "BLD-0085",
+    "name": "아모레퍼시픽 본사",
+    "district": "용산구",
+    "category": "기념비·문화유산",
+    "origin": "M019",
+    "modelId": "PT-110"
+  },
+  {
+    "id": "BLD-0086",
+    "name": "리움미술관",
+    "district": "용산구",
+    "category": "기념비·문화유산",
+    "origin": "M073",
+    "modelId": "PT-152"
+  },
+  {
+    "id": "BLD-0087",
+    "name": "국립중앙박물관",
+    "district": "용산구",
+    "category": "기념비·문화유산",
+    "origin": "M081",
+    "modelId": "PT-009"
+  },
+  {
+    "id": "BLD-0088",
+    "name": "전쟁기념관",
+    "district": "용산구",
+    "category": "기념비·문화유산",
+    "origin": "M087",
+    "modelId": "PT-011"
+  },
+  {
+    "id": "BLD-0089",
+    "name": "노들섬 라이브하우스",
+    "district": "용산구",
+    "category": "기념비·문화유산",
+    "origin": "M108",
+    "modelId": "PT-170"
+  },
+  {
+    "id": "BLD-0090",
+    "name": "그랜드 하얏트 서울",
+    "district": "용산구",
+    "category": "기념비·문화유산",
+    "origin": "M138",
+    "modelId": "PT-194"
+  },
+  {
+    "id": "BLD-0091",
+    "name": "용산철도고등학교 본관",
+    "district": "용산구",
+    "category": "교육·연구",
+    "origin": "NEW",
+    "modelId": "PT-244"
+  },
+  {
+    "id": "BLD-0092",
+    "name": "용산역 역사",
+    "district": "용산구",
+    "category": "기념비·문화유산",
+    "origin": "NEW",
+    "modelId": "PT-245"
+  },
+  {
+    "id": "BLD-0093",
+    "name": "용산공예관",
+    "district": "용산구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-246"
+  },
+  {
+    "id": "BLD-0094",
+    "name": "경리계단길(2024 서울건축상)",
+    "district": "용산구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-247"
+  },
+  {
+    "id": "BLD-0095",
+    "name": "용산구청 종합행정타운",
+    "district": "용산구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-248"
+  },
+  {
+    "id": "BLD-0096",
+    "name": "이촌 한강맨션 대표 주동(재건축 상태 확인)",
+    "district": "용산구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-249"
+  },
+  {
+    "id": "BLD-0097",
+    "name": "한남더힐 대표 주동",
+    "district": "용산구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-250"
+  },
+  {
+    "id": "BLD-0098",
+    "name": "LS용산타워",
+    "district": "용산구",
+    "category": "업무·산업",
+    "origin": "NEW",
+    "modelId": "PT-251"
+  },
+  {
+    "id": "BLD-0099",
+    "name": "용산 전자랜드 본관",
+    "district": "용산구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-252"
+  },
+  {
+    "id": "BLD-0100",
+    "name": "왜고개성지 성당",
+    "district": "용산구",
+    "category": "종교",
+    "origin": "NEW",
+    "modelId": "PT-253"
+  },
+  {
+    "id": "BLD-0101",
+    "name": "숙명여자대학교 순헌관",
+    "district": "용산구",
+    "category": "교육·연구",
+    "origin": "NEW",
+    "modelId": "PT-254"
+  },
+  {
+    "id": "BLD-0102",
+    "name": "성수연방",
+    "district": "성동구",
+    "category": "기념비·문화유산",
+    "origin": "M079",
+    "modelId": "PT-158"
+  },
+  {
+    "id": "BLD-0103",
+    "name": "서울새활용플라자",
+    "district": "성동구",
+    "category": "기념비·문화유산",
+    "origin": "M147",
+    "modelId": "PT-014"
+  },
+  {
+    "id": "BLD-0104",
+    "name": "서울하수도과학관",
+    "district": "성동구",
+    "category": "기념비·문화유산",
+    "origin": "M148",
+    "modelId": "PT-015"
+  },
+  {
+    "id": "BLD-0105",
+    "name": "성수동 대림창고",
+    "district": "성동구",
+    "category": "기념비·문화유산",
+    "origin": "M151",
+    "modelId": "PT-202"
+  },
+  {
+    "id": "BLD-0106",
+    "name": "성수동 헤이그라운드 성수시작점",
+    "district": "성동구",
+    "category": "기념비·문화유산",
+    "origin": "NEW",
+    "modelId": "PT-255"
+  },
+  {
+    "id": "BLD-0107",
+    "name": "성동구청",
+    "district": "성동구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-256"
+  },
+  {
+    "id": "BLD-0108",
+    "name": "성수동 서울숲 코오롱디지털타워 1차",
+    "district": "성동구",
+    "category": "업무·산업",
+    "origin": "NEW",
+    "modelId": "PT-257"
+  },
+  {
+    "id": "BLD-0109",
+    "name": "성동구민종합체육센터",
+    "district": "성동구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-258"
+  },
+  {
+    "id": "BLD-0110",
+    "name": "마장국민체육센터",
+    "district": "성동구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-259"
+  },
+  {
+    "id": "BLD-0111",
+    "name": "옥정초등학교 본관",
+    "district": "성동구",
+    "category": "교육·연구",
+    "origin": "NEW",
+    "modelId": "PT-260"
+  },
+  {
+    "id": "BLD-0112",
+    "name": "서울숲 트리마제 대표 주동",
+    "district": "성동구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-261"
+  },
+  {
+    "id": "BLD-0113",
+    "name": "성동 청년 1인주택(2025 서울건축상)",
+    "district": "성동구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-262"
+  },
+  {
+    "id": "BLD-0114",
+    "name": "성수동 에스팩토리 A동",
+    "district": "성동구",
+    "category": "업무·산업",
+    "origin": "NEW",
+    "modelId": "PT-263"
+  },
+  {
+    "id": "BLD-0115",
+    "name": "마장축산물시장 대표 상가동",
+    "district": "성동구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-264"
+  },
+  {
+    "id": "BLD-0116",
+    "name": "서울숲 디타워",
+    "district": "성동구",
+    "category": "업무·산업",
+    "origin": "NEW",
+    "modelId": "PT-265"
+  },
+  {
+    "id": "BLD-0117",
+    "name": "한양대학교 역사관(옛 본관)",
+    "district": "성동구",
+    "category": "교육·연구",
+    "origin": "NEW",
+    "modelId": "PT-266"
+  },
+  {
+    "id": "BLD-0118",
+    "name": "성수 SK V1센터 I",
+    "district": "성동구",
+    "category": "업무·산업",
+    "origin": "NEW",
+    "modelId": "PT-267"
+  },
+  {
+    "id": "BLD-0119",
+    "name": "왕십리역 민자역사",
+    "district": "성동구",
+    "category": "교통",
+    "origin": "NEW",
+    "modelId": "PT-268"
+  },
+  {
+    "id": "BLD-0120",
+    "name": "워커힐 더글라스 하우스 본관",
+    "district": "광진구",
+    "category": "기념비·문화유산",
+    "origin": "M139",
+    "modelId": "PT-195"
+  },
+  {
+    "id": "BLD-0121",
+    "name": "어린이대공원 꿈마루",
+    "district": "광진구",
+    "category": "기념비·문화유산",
+    "origin": "M192",
+    "modelId": "PT-236"
+  },
+  {
+    "id": "BLD-0122",
+    "name": "서울어린이대공원 팔각당",
+    "district": "광진구",
+    "category": "기념비·문화유산",
+    "origin": "M194",
+    "modelId": "PT-237"
+  },
+  {
+    "id": "BLD-0123",
+    "name": "건국대학교 상허기념도서관",
+    "district": "광진구",
+    "category": "기념비·문화유산",
+    "origin": "NEW",
+    "modelId": "PT-269"
+  },
+  {
+    "id": "BLD-0124",
+    "name": "세종대학교 광개토관",
+    "district": "광진구",
+    "category": "교육·연구",
+    "origin": "NEW",
+    "modelId": "PT-270"
+  },
+  {
+    "id": "BLD-0125",
+    "name": "광진구청 신청사",
+    "district": "광진구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-271"
+  },
+  {
+    "id": "BLD-0126",
+    "name": "광진정보도서관",
+    "district": "광진구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-027"
+  },
+  {
+    "id": "BLD-0127",
+    "name": "자양한강도서관",
+    "district": "광진구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-272"
+  },
+  {
+    "id": "BLD-0128",
+    "name": "아차산숲속도서관",
+    "district": "광진구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-273"
+  },
+  {
+    "id": "BLD-0129",
+    "name": "자양동 동서울우편집중국 건물",
+    "district": "광진구",
+    "category": "업무·산업",
+    "origin": "NEW",
+    "modelId": "PT-274"
+  },
+  {
+    "id": "BLD-0130",
+    "name": "중곡문화체육센터",
+    "district": "광진구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-275"
+  },
+  {
+    "id": "BLD-0131",
+    "name": "광진구민체육센터",
+    "district": "광진구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-276"
+  },
+  {
+    "id": "BLD-0132",
+    "name": "광장 현대파크빌 대표 주동",
+    "district": "광진구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-277"
+  },
+  {
+    "id": "BLD-0133",
+    "name": "롯데백화점 건대스타시티점 건물",
+    "district": "광진구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-278"
+  },
+  {
+    "id": "BLD-0134",
+    "name": "자양 더샵스타시티 대표 주동",
+    "district": "광진구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-279"
+  },
+  {
+    "id": "BLD-0135",
+    "name": "강변 테크노마트",
+    "district": "광진구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-280"
+  },
+  {
+    "id": "BLD-0136",
+    "name": "광장동성당",
+    "district": "광진구",
+    "category": "종교",
+    "origin": "NEW",
+    "modelId": "PT-281"
+  },
+  {
+    "id": "BLD-0137",
+    "name": "동서울종합터미널",
+    "district": "광진구",
+    "category": "교통",
+    "origin": "NEW",
+    "modelId": "PT-282"
+  },
+  {
+    "id": "BLD-0138",
+    "name": "서울약령시 서울한방진흥센터",
+    "district": "동대문구",
+    "category": "기념비·문화유산",
+    "origin": "M127",
+    "modelId": "PT-029"
+  },
+  {
+    "id": "BLD-0139",
+    "name": "경희대학교 평화의전당",
+    "district": "동대문구",
+    "category": "기념비·문화유산",
+    "origin": "M174",
+    "modelId": "PT-221"
+  },
+  {
+    "id": "BLD-0140",
+    "name": "서울시립대학교 본관",
+    "district": "동대문구",
+    "category": "기념비·문화유산",
+    "origin": "NEW",
+    "modelId": "PT-283"
+  },
+  {
+    "id": "BLD-0141",
+    "name": "경희대학교 본관",
+    "district": "동대문구",
+    "category": "교육·연구",
+    "origin": "NEW",
+    "modelId": "PT-284"
+  },
+  {
+    "id": "BLD-0142",
+    "name": "답십리영화미디어아트센터",
+    "district": "동대문구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-285"
+  },
+  {
+    "id": "BLD-0143",
+    "name": "동대문구정보화도서관",
+    "district": "동대문구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-286"
+  },
+  {
+    "id": "BLD-0144",
+    "name": "한국외국어대학교 서울캠퍼스 본관",
+    "district": "동대문구",
+    "category": "교육·연구",
+    "origin": "NEW",
+    "modelId": "PT-287"
+  },
+  {
+    "id": "BLD-0145",
+    "name": "장안동 바우하우스 쇼핑몰 건물(현존·용도 확인)",
+    "district": "동대문구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-288"
+  },
+  {
+    "id": "BLD-0146",
+    "name": "동대문구청",
+    "district": "동대문구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-289"
+  },
+  {
+    "id": "BLD-0147",
+    "name": "동대문구민체육센터",
+    "district": "동대문구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-290"
+  },
+  {
+    "id": "BLD-0148",
+    "name": "이문체육문화센터",
+    "district": "동대문구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-291"
+  },
+  {
+    "id": "BLD-0149",
+    "name": "답십리 래미안위브 대표 주동",
+    "district": "동대문구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-292"
+  },
+  {
+    "id": "BLD-0150",
+    "name": "청량리역 롯데캐슬 SKY-L65 섹션오피스 건물",
+    "district": "동대문구",
+    "category": "업무·산업",
+    "origin": "NEW",
+    "modelId": "PT-293"
+  },
+  {
+    "id": "BLD-0151",
+    "name": "휘경 SK뷰 대표 주동",
+    "district": "동대문구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-294"
+  },
+  {
+    "id": "BLD-0152",
+    "name": "경동시장 본관",
+    "district": "동대문구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-295"
+  },
+  {
+    "id": "BLD-0153",
+    "name": "롯데백화점 청량리점",
+    "district": "동대문구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-296"
+  },
+  {
+    "id": "BLD-0154",
+    "name": "전농동성당",
+    "district": "동대문구",
+    "category": "종교",
+    "origin": "NEW",
+    "modelId": "PT-297"
+  },
+  {
+    "id": "BLD-0155",
+    "name": "청량리역 역사",
+    "district": "동대문구",
+    "category": "교통",
+    "origin": "NEW",
+    "modelId": "PT-298"
+  },
+  {
+    "id": "BLD-0156",
+    "name": "망우역사문화공원 중랑망우공간",
+    "district": "중랑구",
+    "category": "기념비·문화유산",
+    "origin": "NEW",
+    "modelId": "PT-299"
+  },
+  {
+    "id": "BLD-0157",
+    "name": "봉화산 옹기테마공원 옹기체험장",
+    "district": "중랑구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-300"
+  },
+  {
+    "id": "BLD-0158",
+    "name": "중랑구청",
+    "district": "중랑구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-301"
+  },
+  {
+    "id": "BLD-0159",
+    "name": "중랑구민체육센터",
+    "district": "중랑구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-302"
+  },
+  {
+    "id": "BLD-0160",
+    "name": "중랑문화체육관",
+    "district": "중랑구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-303"
+  },
+  {
+    "id": "BLD-0161",
+    "name": "신내노인종합복지관",
+    "district": "중랑구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-304"
+  },
+  {
+    "id": "BLD-0162",
+    "name": "중랑구립정보도서관",
+    "district": "중랑구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-305"
+  },
+  {
+    "id": "BLD-0163",
+    "name": "중랑숲어린이도서관",
+    "district": "중랑구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-306"
+  },
+  {
+    "id": "BLD-0164",
+    "name": "상봉동 이마트 상봉점 건물(현존·용도 확인)",
+    "district": "중랑구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-307"
+  },
+  {
+    "id": "BLD-0165",
+    "name": "서울의료원 본관",
+    "district": "중랑구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-308"
+  },
+  {
+    "id": "BLD-0166",
+    "name": "신내 6단지 동성아파트 대표 주동",
+    "district": "중랑구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-309"
+  },
+  {
+    "id": "BLD-0167",
+    "name": "홈플러스 면목점 건물",
+    "district": "중랑구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-310"
+  },
+  {
+    "id": "BLD-0168",
+    "name": "신내역 금강펜테리움 센트럴파크 지식산업센터(정식 명칭 확인)",
+    "district": "중랑구",
+    "category": "업무·산업",
+    "origin": "NEW",
+    "modelId": "PT-311"
+  },
+  {
+    "id": "BLD-0169",
+    "name": "코스트코 상봉점",
+    "district": "중랑구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-312"
+  },
+  {
+    "id": "BLD-0170",
+    "name": "동부시장 대표 상가동",
+    "district": "중랑구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-313"
+  },
+  {
+    "id": "BLD-0171",
+    "name": "서일대학교 배양관",
+    "district": "중랑구",
+    "category": "교육·연구",
+    "origin": "NEW",
+    "modelId": "PT-314"
+  },
+  {
+    "id": "BLD-0172",
+    "name": "망우동성당",
+    "district": "중랑구",
+    "category": "종교",
+    "origin": "NEW",
+    "modelId": "PT-315"
+  },
+  {
+    "id": "BLD-0173",
+    "name": "상봉역 역사",
+    "district": "중랑구",
+    "category": "교통",
+    "origin": "NEW",
+    "modelId": "PT-316"
+  },
+  {
+    "id": "BLD-0174",
+    "name": "성북동 수연산방",
+    "district": "성북구",
+    "category": "기념비·문화유산",
+    "origin": "M163",
+    "modelId": "PT-211"
+  },
+  {
+    "id": "BLD-0175",
+    "name": "성북동 심우장",
+    "district": "성북구",
+    "category": "기념비·문화유산",
+    "origin": "M164",
+    "modelId": "PT-039"
+  },
+  {
+    "id": "BLD-0176",
+    "name": "성북동 최순우 옛집",
+    "district": "성북구",
+    "category": "기념비·문화유산",
+    "origin": "M165",
+    "modelId": "PT-212"
+  },
+  {
+    "id": "BLD-0177",
+    "name": "고려대학교 본관",
+    "district": "성북구",
+    "category": "기념비·문화유산",
+    "origin": "M172",
+    "modelId": "PT-219"
+  },
+  {
+    "id": "BLD-0178",
+    "name": "한국가구박물관 대표 한옥",
+    "district": "성북구",
+    "category": "기념비·문화유산",
+    "origin": "NEW",
+    "modelId": "PT-317"
+  },
+  {
+    "id": "BLD-0179",
+    "name": "길상사 극락전",
+    "district": "성북구",
+    "category": "종교",
+    "origin": "NEW",
+    "modelId": "PT-040"
+  },
+  {
+    "id": "BLD-0180",
+    "name": "성북구청",
+    "district": "성북구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-318"
+  },
+  {
+    "id": "BLD-0181",
+    "name": "성북정보도서관",
+    "district": "성북구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-319"
+  },
+  {
+    "id": "BLD-0182",
+    "name": "아리랑시네센터",
+    "district": "성북구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-320"
+  },
+  {
+    "id": "BLD-0183",
+    "name": "성북구립 최만린미술관",
+    "district": "성북구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-038"
+  },
+  {
+    "id": "BLD-0184",
+    "name": "성북선잠박물관",
+    "district": "성북구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-037"
+  },
+  {
+    "id": "BLD-0185",
+    "name": "성신여자대학교 수정관",
+    "district": "성북구",
+    "category": "교육·연구",
+    "origin": "NEW",
+    "modelId": "PT-321"
+  },
+  {
+    "id": "BLD-0186",
+    "name": "길음 뉴타운 8단지 대표 주동",
+    "district": "성북구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-322"
+  },
+  {
+    "id": "BLD-0187",
+    "name": "동덕여자대학교 본관",
+    "district": "성북구",
+    "category": "교육·연구",
+    "origin": "NEW",
+    "modelId": "PT-323"
+  },
+  {
+    "id": "BLD-0188",
+    "name": "현대백화점 미아점 건물",
+    "district": "성북구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-324"
+  },
+  {
+    "id": "BLD-0189",
+    "name": "국민대학교 본부관",
+    "district": "성북구",
+    "category": "교육·연구",
+    "origin": "NEW",
+    "modelId": "PT-325"
+  },
+  {
+    "id": "BLD-0190",
+    "name": "한성대학교 상상관",
+    "district": "성북구",
+    "category": "교육·연구",
+    "origin": "NEW",
+    "modelId": "PT-326"
+  },
+  {
+    "id": "BLD-0191",
+    "name": "돈암동성당",
+    "district": "성북구",
+    "category": "종교",
+    "origin": "NEW",
+    "modelId": "PT-327"
+  },
+  {
+    "id": "BLD-0192",
+    "name": "북서울꿈의숲 전망대",
+    "district": "강북구",
+    "category": "기념비·문화유산",
+    "origin": "M193",
+    "modelId": "PT-044"
+  },
+  {
+    "id": "BLD-0193",
+    "name": "근현대사기념관",
+    "district": "강북구",
+    "category": "기념비·문화유산",
+    "origin": "NEW",
+    "modelId": "PT-041"
+  },
+  {
+    "id": "BLD-0194",
+    "name": "국립4·19민주묘지 기념관",
+    "district": "강북구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-328"
+  },
+  {
+    "id": "BLD-0195",
+    "name": "봉황각",
+    "district": "강북구",
+    "category": "기념비·문화유산",
+    "origin": "NEW",
+    "modelId": "PT-329"
+  },
+  {
+    "id": "BLD-0196",
+    "name": "강북구청 본관",
+    "district": "강북구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-330"
+  },
+  {
+    "id": "BLD-0197",
+    "name": "강북웰빙스포츠센터",
+    "district": "강북구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-331"
+  },
+  {
+    "id": "BLD-0198",
+    "name": "강북청소년센터",
+    "district": "강북구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-332"
+  },
+  {
+    "id": "BLD-0199",
+    "name": "강북문화예술회관",
+    "district": "강북구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-333"
+  },
+  {
+    "id": "BLD-0200",
+    "name": "강북구 보건소 본관",
+    "district": "강북구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-334"
+  },
+  {
+    "id": "BLD-0201",
+    "name": "수유역 강북구 우체국 건물",
+    "district": "강북구",
+    "category": "업무·산업",
+    "origin": "NEW",
+    "modelId": "PT-335"
+  },
+  {
+    "id": "BLD-0202",
+    "name": "성신여자대학교 운정그린캠퍼스 본관",
+    "district": "강북구",
+    "category": "교육·연구",
+    "origin": "NEW",
+    "modelId": "PT-336"
+  },
+  {
+    "id": "BLD-0203",
+    "name": "강북구 미아동 복합청사(미아문화정보도서관 건물)",
+    "district": "강북구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-337"
+  },
+  {
+    "id": "BLD-0204",
+    "name": "미아 SK북한산시티 대표 주동",
+    "district": "강북구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-338"
+  },
+  {
+    "id": "BLD-0205",
+    "name": "번동 주공3단지 대표 주동",
+    "district": "강북구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-339"
+  },
+  {
+    "id": "BLD-0206",
+    "name": "수유시장 대표 상가동",
+    "district": "강북구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-340"
+  },
+  {
+    "id": "BLD-0207",
+    "name": "롯데백화점 미아점",
+    "district": "강북구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-341"
+  },
+  {
+    "id": "BLD-0208",
+    "name": "화계사 대웅전",
+    "district": "강북구",
+    "category": "종교",
+    "origin": "NEW",
+    "modelId": "PT-342"
+  },
+  {
+    "id": "BLD-0209",
+    "name": "서울사이버대학교 본관",
+    "district": "강북구",
+    "category": "교육·연구",
+    "origin": "NEW",
+    "modelId": "PT-343"
+  },
+  {
+    "id": "BLD-0210",
+    "name": "서울시립 사진미술관",
+    "district": "도봉구",
+    "category": "기념비·문화유산",
+    "origin": "M094",
+    "modelId": "PT-046"
+  },
+  {
+    "id": "BLD-0211",
+    "name": "서울로봇인공지능과학관",
+    "district": "도봉구",
+    "category": "기념비·문화유산",
+    "origin": "M096",
+    "modelId": "PT-045"
+  },
+  {
+    "id": "BLD-0212",
+    "name": "평화문화진지",
+    "district": "도봉구",
+    "category": "기념비·문화유산",
+    "origin": "M154",
+    "modelId": "PT-047"
+  },
+  {
+    "id": "BLD-0213",
+    "name": "김수영문학관",
+    "district": "도봉구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-344"
+  },
+  {
+    "id": "BLD-0214",
+    "name": "간송옛집",
+    "district": "도봉구",
+    "category": "기념비·문화유산",
+    "origin": "NEW",
+    "modelId": "PT-345"
+  },
+  {
+    "id": "BLD-0215",
+    "name": "도봉산 광륜사 대웅전",
+    "district": "도봉구",
+    "category": "종교",
+    "origin": "NEW",
+    "modelId": "PT-346"
+  },
+  {
+    "id": "BLD-0216",
+    "name": "도봉구청",
+    "district": "도봉구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-347"
+  },
+  {
+    "id": "BLD-0217",
+    "name": "창동문화체육센터",
+    "district": "도봉구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-348"
+  },
+  {
+    "id": "BLD-0218",
+    "name": "도봉구민회관",
+    "district": "도봉구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-349"
+  },
+  {
+    "id": "BLD-0219",
+    "name": "창동 하나로마트 본점 건물",
+    "district": "도봉구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-350"
+  },
+  {
+    "id": "BLD-0220",
+    "name": "쌍문채움도서관",
+    "district": "도봉구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-351"
+  },
+  {
+    "id": "BLD-0221",
+    "name": "둘리뮤지엄",
+    "district": "도봉구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-352"
+  },
+  {
+    "id": "BLD-0222",
+    "name": "도봉우체국 건물",
+    "district": "도봉구",
+    "category": "업무·산업",
+    "origin": "NEW",
+    "modelId": "PT-353"
+  },
+  {
+    "id": "BLD-0223",
+    "name": "창동 주공3단지 대표 주동",
+    "district": "도봉구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-354"
+  },
+  {
+    "id": "BLD-0224",
+    "name": "방학 신동아1단지 대표 주동",
+    "district": "도봉구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-355"
+  },
+  {
+    "id": "BLD-0225",
+    "name": "방학동 홈플러스 방학점 건물",
+    "district": "도봉구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-356"
+  },
+  {
+    "id": "BLD-0226",
+    "name": "덕성여자대학교 대강의동",
+    "district": "도봉구",
+    "category": "교육·연구",
+    "origin": "NEW",
+    "modelId": "PT-357"
+  },
+  {
+    "id": "BLD-0227",
+    "name": "도봉산역 역사",
+    "district": "도봉구",
+    "category": "교통",
+    "origin": "NEW",
+    "modelId": "PT-358"
+  },
+  {
+    "id": "BLD-0228",
+    "name": "서울시립 북서울미술관",
+    "district": "노원구",
+    "category": "기념비·문화유산",
+    "origin": "M091",
+    "modelId": "PT-049"
+  },
+  {
+    "id": "BLD-0229",
+    "name": "옛 화랑대역",
+    "district": "노원구",
+    "category": "기념비·문화유산",
+    "origin": "M155",
+    "modelId": "PT-051"
+  },
+  {
+    "id": "BLD-0230",
+    "name": "서울시립과학관",
+    "district": "노원구",
+    "category": "기념비·문화유산",
+    "origin": "NEW",
+    "modelId": "PT-050"
+  },
+  {
+    "id": "BLD-0231",
+    "name": "육군사관학교 육군박물관",
+    "district": "노원구",
+    "category": "기념비·문화유산",
+    "origin": "NEW",
+    "modelId": "PT-359"
+  },
+  {
+    "id": "BLD-0232",
+    "name": "태릉선수촌 태릉국제스케이트장",
+    "district": "노원구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-360"
+  },
+  {
+    "id": "BLD-0233",
+    "name": "노원구청",
+    "district": "노원구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-361"
+  },
+  {
+    "id": "BLD-0234",
+    "name": "노원구민체육센터",
+    "district": "노원구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-362"
+  },
+  {
+    "id": "BLD-0235",
+    "name": "노원문화예술회관",
+    "district": "노원구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-363"
+  },
+  {
+    "id": "BLD-0236",
+    "name": "노원정보도서관",
+    "district": "노원구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-364"
+  },
+  {
+    "id": "BLD-0237",
+    "name": "인덕대학교 인관",
+    "district": "노원구",
+    "category": "교육·연구",
+    "origin": "NEW",
+    "modelId": "PT-365"
+  },
+  {
+    "id": "BLD-0238",
+    "name": "노원구 상계보건지소 건물",
+    "district": "노원구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-366"
+  },
+  {
+    "id": "BLD-0239",
+    "name": "노원우체국 건물",
+    "district": "노원구",
+    "category": "업무·산업",
+    "origin": "NEW",
+    "modelId": "PT-367"
+  },
+  {
+    "id": "BLD-0240",
+    "name": "상계 주공7단지 대표 주동",
+    "district": "노원구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-368"
+  },
+  {
+    "id": "BLD-0241",
+    "name": "담연재(2020 서울건축상)",
+    "district": "노원구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-369"
+  },
+  {
+    "id": "BLD-0242",
+    "name": "이마트 월계점 건물",
+    "district": "노원구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-370"
+  },
+  {
+    "id": "BLD-0243",
+    "name": "롯데백화점 노원점",
+    "district": "노원구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-371"
+  },
+  {
+    "id": "BLD-0244",
+    "name": "서울과학기술대학교 다산관",
+    "district": "노원구",
+    "category": "교육·연구",
+    "origin": "NEW",
+    "modelId": "PT-372"
+  },
+  {
+    "id": "BLD-0245",
+    "name": "광운대학교 80주년기념관",
+    "district": "노원구",
+    "category": "교육·연구",
+    "origin": "NEW",
+    "modelId": "PT-373"
+  },
+  {
+    "id": "BLD-0246",
+    "name": "수락산 학림사 대웅전",
+    "district": "노원구",
+    "category": "종교",
+    "origin": "NEW",
+    "modelId": "PT-374"
+  },
+  {
+    "id": "BLD-0502",
+    "name": "한내 지혜의 숲",
+    "district": "노원구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-241"
+  },
+  {
+    "id": "BLD-0247",
+    "name": "불광동성당",
+    "district": "은평구",
+    "category": "기념비·문화유산",
+    "origin": "M065",
+    "modelId": "PT-146"
+  },
+  {
+    "id": "BLD-0248",
+    "name": "구산동도서관마을",
+    "district": "은평구",
+    "category": "기념비·문화유산",
+    "origin": "M100",
+    "modelId": "PT-053"
+  },
+  {
+    "id": "BLD-0249",
+    "name": "진관사 대웅전",
+    "district": "은평구",
+    "category": "기념비·문화유산",
+    "origin": "M199",
+    "modelId": "PT-056"
+  },
+  {
+    "id": "BLD-0250",
+    "name": "은평역사한옥박물관",
+    "district": "은평구",
+    "category": "기념비·문화유산",
+    "origin": "NEW",
+    "modelId": "PT-054"
+  },
+  {
+    "id": "BLD-0251",
+    "name": "삼각산금암미술관",
+    "district": "은평구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-375"
+  },
+  {
+    "id": "BLD-0252",
+    "name": "은평구청",
+    "district": "은평구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-376"
+  },
+  {
+    "id": "BLD-0253",
+    "name": "은평구민체육센터",
+    "district": "은평구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-377"
+  },
+  {
+    "id": "BLD-0254",
+    "name": "은평청소년센터",
+    "district": "은평구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-378"
+  },
+  {
+    "id": "BLD-0255",
+    "name": "은평문화예술회관",
+    "district": "은평구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-379"
+  },
+  {
+    "id": "BLD-0256",
+    "name": "은평구립도서관",
+    "district": "은평구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-055"
+  },
+  {
+    "id": "BLD-0257",
+    "name": "이마트 은평점 건물",
+    "district": "은평구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-380"
+  },
+  {
+    "id": "BLD-0258",
+    "name": "은뜨락도서관 건물",
+    "district": "은평구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-381"
+  },
+  {
+    "id": "BLD-0259",
+    "name": "내를건너서숲으로도서관",
+    "district": "은평구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-382"
+  },
+  {
+    "id": "BLD-0260",
+    "name": "은평뉴타운 상림마을 8단지 대표 주동",
+    "district": "은평구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-383"
+  },
+  {
+    "id": "BLD-0261",
+    "name": "서울특별시 서북병원 본관",
+    "district": "은평구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-384"
+  },
+  {
+    "id": "BLD-0262",
+    "name": "수색 DMC 롯데캐슬 더 퍼스트 대표 주동",
+    "district": "은평구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-385"
+  },
+  {
+    "id": "BLD-0263",
+    "name": "롯데몰 은평점",
+    "district": "은평구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-386"
+  },
+  {
+    "id": "BLD-0264",
+    "name": "한국환경산업기술원 본관",
+    "district": "은평구",
+    "category": "업무·산업",
+    "origin": "NEW",
+    "modelId": "PT-387"
+  },
+  {
+    "id": "BLD-0265",
+    "name": "응암동성당",
+    "district": "은평구",
+    "category": "종교",
+    "origin": "NEW",
+    "modelId": "PT-388"
+  },
+  {
+    "id": "BLD-0266",
+    "name": "서대문형무소역사관 중앙사",
+    "district": "서대문구",
+    "category": "기념비·문화유산",
+    "origin": "M060",
+    "modelId": "PT-018"
+  },
+  {
+    "id": "BLD-0267",
+    "name": "이화여자대학교 ECC",
+    "district": "서대문구",
+    "category": "기념비·문화유산",
+    "origin": "M070",
+    "modelId": "PT-017"
+  },
+  {
+    "id": "BLD-0268",
+    "name": "국립대한민국임시정부기념관",
+    "district": "서대문구",
+    "category": "기념비·문화유산",
+    "origin": "M088",
+    "modelId": "PT-020"
+  },
+  {
+    "id": "BLD-0269",
+    "name": "신촌역 옛 역사",
+    "district": "서대문구",
+    "category": "기념비·문화유산",
+    "origin": "M156",
+    "modelId": "PT-204"
+  },
+  {
+    "id": "BLD-0270",
+    "name": "연세대학교 언더우드관",
+    "district": "서대문구",
+    "category": "기념비·문화유산",
+    "origin": "M171",
+    "modelId": "PT-218"
+  },
+  {
+    "id": "BLD-0271",
+    "name": "이화여자대학교 본관·파이퍼홀",
+    "district": "서대문구",
+    "category": "기념비·문화유산",
+    "origin": "M173",
+    "modelId": "PT-220"
+  },
+  {
+    "id": "BLD-0272",
+    "name": "연세대학교 스팀슨관",
+    "district": "서대문구",
+    "category": "기념비·문화유산",
+    "origin": "NEW",
+    "modelId": "PT-389"
+  },
+  {
+    "id": "BLD-0273",
+    "name": "이화여자대학교 대강당",
+    "district": "서대문구",
+    "category": "교육·연구",
+    "origin": "NEW",
+    "modelId": "PT-390"
+  },
+  {
+    "id": "BLD-0274",
+    "name": "서대문구청",
+    "district": "서대문구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-391"
+  },
+  {
+    "id": "BLD-0275",
+    "name": "서대문문화체육회관",
+    "district": "서대문구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-392"
+  },
+  {
+    "id": "BLD-0276",
+    "name": "서대문구 충정로 동아일보 충정로사옥",
+    "district": "서대문구",
+    "category": "업무·산업",
+    "origin": "NEW",
+    "modelId": "PT-393"
+  },
+  {
+    "id": "BLD-0277",
+    "name": "서대문자연사박물관",
+    "district": "서대문구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-394"
+  },
+  {
+    "id": "BLD-0278",
+    "name": "서울여자간호대학교 본관",
+    "district": "서대문구",
+    "category": "교육·연구",
+    "origin": "NEW",
+    "modelId": "PT-395"
+  },
+  {
+    "id": "BLD-0279",
+    "name": "홍제 현대아파트 대표 주동",
+    "district": "서대문구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-396"
+  },
+  {
+    "id": "BLD-0280",
+    "name": "모래내시장 대표 상가동",
+    "district": "서대문구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-397"
+  },
+  {
+    "id": "BLD-0281",
+    "name": "북아현 e편한세상 신촌 대표 주동",
+    "district": "서대문구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-398"
+  },
+  {
+    "id": "BLD-0282",
+    "name": "홍제동성당",
+    "district": "서대문구",
+    "category": "종교",
+    "origin": "NEW",
+    "modelId": "PT-399"
+  },
+  {
+    "id": "BLD-0283",
+    "name": "명지대학교 인문캠퍼스 본관",
+    "district": "서대문구",
+    "category": "교육·연구",
+    "origin": "NEW",
+    "modelId": "PT-400"
+  },
+  {
+    "id": "BLD-0284",
+    "name": "절두산순교성지 성당",
+    "district": "마포구",
+    "category": "기념비·문화유산",
+    "origin": "M066",
+    "modelId": "PT-147"
+  },
+  {
+    "id": "BLD-0285",
+    "name": "상암 MBC 신사옥",
+    "district": "마포구",
+    "category": "기념비·문화유산",
+    "origin": "M110",
+    "modelId": "PT-172"
+  },
+  {
+    "id": "BLD-0286",
+    "name": "서울월드컵경기장",
+    "district": "마포구",
+    "category": "기념비·문화유산",
+    "origin": "M114",
+    "modelId": "PT-022"
+  },
+  {
+    "id": "BLD-0287",
+    "name": "마포농수산물시장",
+    "district": "마포구",
+    "category": "기념비·문화유산",
+    "origin": "M130",
+    "modelId": "PT-186"
+  },
+  {
+    "id": "BLD-0288",
+    "name": "문화비축기지 T6",
+    "district": "마포구",
+    "category": "기념비·문화유산",
+    "origin": "M141",
+    "modelId": "PT-021"
+  },
+  {
+    "id": "BLD-0289",
+    "name": "서울에너지드림센터",
+    "district": "마포구",
+    "category": "기념비·문화유산",
+    "origin": "M146",
+    "modelId": "PT-199"
+  },
+  {
+    "id": "BLD-0290",
+    "name": "마포자원회수시설",
+    "district": "마포구",
+    "category": "기념비·문화유산",
+    "origin": "M149",
+    "modelId": "PT-200"
+  },
+  {
+    "id": "BLD-0291",
+    "name": "서울화력발전소 옛 발전소 건물(현존동 확인)",
+    "district": "마포구",
+    "category": "기념비·문화유산",
+    "origin": "M150",
+    "modelId": "PT-201"
+  },
+  {
+    "id": "BLD-0292",
+    "name": "문화비축기지 T1 파빌리온",
+    "district": "마포구",
+    "category": "기념비·문화유산",
+    "origin": "M152",
+    "modelId": "PT-203"
+  },
+  {
+    "id": "BLD-0293",
+    "name": "문화비축기지 T4 복합문화공간",
+    "district": "마포구",
+    "category": "기념비·문화유산",
+    "origin": "M160",
+    "modelId": "PT-208"
+  },
+  {
+    "id": "BLD-0294",
+    "name": "상암 누리꿈스퀘어 비즈니스타워",
+    "district": "마포구",
+    "category": "기념비·문화유산",
+    "origin": "NEW",
+    "modelId": "PT-401"
+  },
+  {
+    "id": "BLD-0295",
+    "name": "마포구청",
+    "district": "마포구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-402"
+  },
+  {
+    "id": "BLD-0296",
+    "name": "마포중앙도서관",
+    "district": "마포구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-023"
+  },
+  {
+    "id": "BLD-0297",
+    "name": "마포아트센터",
+    "district": "마포구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-403"
+  },
+  {
+    "id": "BLD-0298",
+    "name": "마포 래미안푸르지오 대표 주동",
+    "district": "마포구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-404"
+  },
+  {
+    "id": "BLD-0299",
+    "name": "상암 DMC 첨단산업센터 본관",
+    "district": "마포구",
+    "category": "업무·산업",
+    "origin": "NEW",
+    "modelId": "PT-405"
+  },
+  {
+    "id": "BLD-0300",
+    "name": "망원시장 대표 상가동",
+    "district": "마포구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-406"
+  },
+  {
+    "id": "BLD-0301",
+    "name": "서강대학교 본관",
+    "district": "마포구",
+    "category": "교육·연구",
+    "origin": "NEW",
+    "modelId": "PT-407"
+  },
+  {
+    "id": "BLD-0302",
+    "name": "목동아이스링크",
+    "district": "양천구",
+    "category": "기념비·문화유산",
+    "origin": "M120",
+    "modelId": "PT-059"
+  },
+  {
+    "id": "BLD-0303",
+    "name": "목동종합운동장 주경기장",
+    "district": "양천구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-408"
+  },
+  {
+    "id": "BLD-0304",
+    "name": "서서울예술교육센터",
+    "district": "양천구",
+    "category": "기념비·문화유산",
+    "origin": "NEW",
+    "modelId": "PT-409"
+  },
+  {
+    "id": "BLD-0305",
+    "name": "양천구청",
+    "district": "양천구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-410"
+  },
+  {
+    "id": "BLD-0306",
+    "name": "양천구민체육센터",
+    "district": "양천구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-411"
+  },
+  {
+    "id": "BLD-0307",
+    "name": "신월문화체육센터",
+    "district": "양천구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-412"
+  },
+  {
+    "id": "BLD-0308",
+    "name": "목동문화체육센터",
+    "district": "양천구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-413"
+  },
+  {
+    "id": "BLD-0309",
+    "name": "양천중앙도서관",
+    "district": "양천구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-058"
+  },
+  {
+    "id": "BLD-0310",
+    "name": "서울특별시 서남병원 본관",
+    "district": "양천구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-414"
+  },
+  {
+    "id": "BLD-0311",
+    "name": "이마트 목동점 건물",
+    "district": "양천구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-415"
+  },
+  {
+    "id": "BLD-0312",
+    "name": "양천문화회관",
+    "district": "양천구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-416"
+  },
+  {
+    "id": "BLD-0313",
+    "name": "목동 신시가지 7단지 대표 주동",
+    "district": "양천구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-417"
+  },
+  {
+    "id": "BLD-0314",
+    "name": "신월 시영아파트 대표 주동",
+    "district": "양천구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-418"
+  },
+  {
+    "id": "BLD-0315",
+    "name": "신정 이펜하우스 1단지 대표 주동",
+    "district": "양천구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-419"
+  },
+  {
+    "id": "BLD-0316",
+    "name": "현대백화점 목동점",
+    "district": "양천구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-420"
+  },
+  {
+    "id": "BLD-0317",
+    "name": "SBS 목동방송센터",
+    "district": "양천구",
+    "category": "업무·산업",
+    "origin": "NEW",
+    "modelId": "PT-421"
+  },
+  {
+    "id": "BLD-0318",
+    "name": "신정동성당",
+    "district": "양천구",
+    "category": "종교",
+    "origin": "NEW",
+    "modelId": "PT-422"
+  },
+  {
+    "id": "BLD-0319",
+    "name": "목동고등학교 본관",
+    "district": "양천구",
+    "category": "교육·연구",
+    "origin": "NEW",
+    "modelId": "PT-423"
+  },
+  {
+    "id": "BLD-0320",
+    "name": "국립항공박물관",
+    "district": "강서구",
+    "category": "기념비·문화유산",
+    "origin": "M097",
+    "modelId": "PT-064"
+  },
+  {
+    "id": "BLD-0321",
+    "name": "LG아트센터 서울",
+    "district": "강서구",
+    "category": "기념비·문화유산",
+    "origin": "M107",
+    "modelId": "PT-169"
+  },
+  {
+    "id": "BLD-0322",
+    "name": "서울식물원 주제원 온실",
+    "district": "강서구",
+    "category": "기념비·문화유산",
+    "origin": "M191",
+    "modelId": "PT-061"
+  },
+  {
+    "id": "BLD-0323",
+    "name": "허준박물관",
+    "district": "강서구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-063"
+  },
+  {
+    "id": "BLD-0324",
+    "name": "겸재정선미술관",
+    "district": "강서구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-062"
+  },
+  {
+    "id": "BLD-0325",
+    "name": "마곡 코오롱 One&Only타워",
+    "district": "강서구",
+    "category": "기념비·문화유산",
+    "origin": "NEW",
+    "modelId": "PT-424"
+  },
+  {
+    "id": "BLD-0326",
+    "name": "강서구청 본관",
+    "district": "강서구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-425"
+  },
+  {
+    "id": "BLD-0327",
+    "name": "강서구민올림픽체육센터",
+    "district": "강서구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-426"
+  },
+  {
+    "id": "BLD-0328",
+    "name": "강서기적의도서관",
+    "district": "강서구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-427"
+  },
+  {
+    "id": "BLD-0329",
+    "name": "강서구 등촌3동 주민센터",
+    "district": "강서구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-428"
+  },
+  {
+    "id": "BLD-0330",
+    "name": "마곡 롯데중앙연구소 본관",
+    "district": "강서구",
+    "category": "업무·산업",
+    "origin": "NEW",
+    "modelId": "PT-429"
+  },
+  {
+    "id": "BLD-0331",
+    "name": "마곡 LG CNS 본사 건물(동 식별 확인)",
+    "district": "강서구",
+    "category": "업무·산업",
+    "origin": "NEW",
+    "modelId": "PT-430"
+  },
+  {
+    "id": "BLD-0332",
+    "name": "홈플러스 가양점 건물",
+    "district": "강서구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-431"
+  },
+  {
+    "id": "BLD-0333",
+    "name": "마곡엠밸리 7단지 대표 주동",
+    "district": "강서구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-432"
+  },
+  {
+    "id": "BLD-0334",
+    "name": "방화 2단지 대표 주동",
+    "district": "강서구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-433"
+  },
+  {
+    "id": "BLD-0335",
+    "name": "NC백화점 강서점",
+    "district": "강서구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-434"
+  },
+  {
+    "id": "BLD-0336",
+    "name": "LG사이언스파크 E동 대표 연구동",
+    "district": "강서구",
+    "category": "업무·산업",
+    "origin": "NEW",
+    "modelId": "PT-435"
+  },
+  {
+    "id": "BLD-0337",
+    "name": "개화산 약사사 대웅전",
+    "district": "강서구",
+    "category": "종교",
+    "origin": "NEW",
+    "modelId": "PT-436"
+  },
+  {
+    "id": "BLD-0338",
+    "name": "김포공항 국내선 터미널",
+    "district": "강서구",
+    "category": "교통",
+    "origin": "NEW",
+    "modelId": "PT-437"
+  },
+  {
+    "id": "BLD-0339",
+    "name": "고척스카이돔",
+    "district": "구로구",
+    "category": "기념비·문화유산",
+    "origin": "M115",
+    "modelId": "PT-065"
+  },
+  {
+    "id": "BLD-0340",
+    "name": "구로아트밸리 예술극장",
+    "district": "구로구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-067"
+  },
+  {
+    "id": "BLD-0341",
+    "name": "구로 글마루한옥어린이도서관",
+    "district": "구로구",
+    "category": "기념비·문화유산",
+    "origin": "NEW",
+    "modelId": "PT-438"
+  },
+  {
+    "id": "BLD-0342",
+    "name": "구로구청",
+    "district": "구로구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-439"
+  },
+  {
+    "id": "BLD-0343",
+    "name": "구로구민체육센터",
+    "district": "구로구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-440"
+  },
+  {
+    "id": "BLD-0344",
+    "name": "구로청소년센터",
+    "district": "구로구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-441"
+  },
+  {
+    "id": "BLD-0345",
+    "name": "궁동종합사회복지관",
+    "district": "구로구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-442"
+  },
+  {
+    "id": "BLD-0346",
+    "name": "구로기적의도서관",
+    "district": "구로구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-066"
+  },
+  {
+    "id": "BLD-0347",
+    "name": "구로 지밸리비즈플라자",
+    "district": "구로구",
+    "category": "업무·산업",
+    "origin": "NEW",
+    "modelId": "PT-443"
+  },
+  {
+    "id": "BLD-0348",
+    "name": "동양미래대학교 본관",
+    "district": "구로구",
+    "category": "교육·연구",
+    "origin": "NEW",
+    "modelId": "PT-444"
+  },
+  {
+    "id": "BLD-0349",
+    "name": "구로 대륭포스트타워 1차",
+    "district": "구로구",
+    "category": "업무·산업",
+    "origin": "NEW",
+    "modelId": "PT-445"
+  },
+  {
+    "id": "BLD-0350",
+    "name": "신도림 대림1차 대표 주동",
+    "district": "구로구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-446"
+  },
+  {
+    "id": "BLD-0351",
+    "name": "천왕 이펜하우스 3단지 대표 주동",
+    "district": "구로구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-447"
+  },
+  {
+    "id": "BLD-0352",
+    "name": "고척 아이파크몰 건물",
+    "district": "구로구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-448"
+  },
+  {
+    "id": "BLD-0353",
+    "name": "현대백화점 디큐브시티 건물",
+    "district": "구로구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-449"
+  },
+  {
+    "id": "BLD-0354",
+    "name": "구로 에이스하이엔드타워1차",
+    "district": "구로구",
+    "category": "업무·산업",
+    "origin": "NEW",
+    "modelId": "PT-450"
+  },
+  {
+    "id": "BLD-0355",
+    "name": "오류동성당",
+    "district": "구로구",
+    "category": "종교",
+    "origin": "NEW",
+    "modelId": "PT-451"
+  },
+  {
+    "id": "BLD-0356",
+    "name": "신도림역 역사",
+    "district": "구로구",
+    "category": "교통",
+    "origin": "NEW",
+    "modelId": "PT-452"
+  },
+  {
+    "id": "BLD-0357",
+    "name": "서울시립 서서울미술관",
+    "district": "금천구",
+    "category": "기념비·문화유산",
+    "origin": "M095",
+    "modelId": "PT-069"
+  },
+  {
+    "id": "BLD-0358",
+    "name": "금천예술공장",
+    "district": "금천구",
+    "category": "기념비·문화유산",
+    "origin": "M153",
+    "modelId": "PT-070"
+  },
+  {
+    "id": "BLD-0359",
+    "name": "금천구청 종합청사(금나래아트홀 포함)",
+    "district": "금천구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-453"
+  },
+  {
+    "id": "BLD-0360",
+    "name": "금천뮤지컬센터",
+    "district": "금천구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-072"
+  },
+  {
+    "id": "BLD-0361",
+    "name": "금천구민문화체육센터",
+    "district": "금천구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-454"
+  },
+  {
+    "id": "BLD-0362",
+    "name": "금천청소년센터",
+    "district": "금천구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-455"
+  },
+  {
+    "id": "BLD-0363",
+    "name": "금천노인종합복지관",
+    "district": "금천구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-456"
+  },
+  {
+    "id": "BLD-0364",
+    "name": "독산도서관",
+    "district": "금천구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-457"
+  },
+  {
+    "id": "BLD-0365",
+    "name": "가산 우림라이온스밸리 A동",
+    "district": "금천구",
+    "category": "업무·산업",
+    "origin": "NEW",
+    "modelId": "PT-458"
+  },
+  {
+    "id": "BLD-0366",
+    "name": "가산 대륭포스트타워 6차",
+    "district": "금천구",
+    "category": "업무·산업",
+    "origin": "NEW",
+    "modelId": "PT-459"
+  },
+  {
+    "id": "BLD-0367",
+    "name": "독산 롯데캐슬 골드파크1차 대표 주동",
+    "district": "금천구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-460"
+  },
+  {
+    "id": "BLD-0368",
+    "name": "시흥 벽산1단지 대표 주동",
+    "district": "금천구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-461"
+  },
+  {
+    "id": "BLD-0369",
+    "name": "현대시티아울렛 가산점 건물",
+    "district": "금천구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-462"
+  },
+  {
+    "id": "BLD-0370",
+    "name": "마리오아울렛 1관",
+    "district": "금천구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-463"
+  },
+  {
+    "id": "BLD-0371",
+    "name": "가산 에이스하이엔드타워3차",
+    "district": "금천구",
+    "category": "업무·산업",
+    "origin": "NEW",
+    "modelId": "PT-464"
+  },
+  {
+    "id": "BLD-0372",
+    "name": "가산 대륭테크노타운 12차",
+    "district": "금천구",
+    "category": "업무·산업",
+    "origin": "NEW",
+    "modelId": "PT-465"
+  },
+  {
+    "id": "BLD-0373",
+    "name": "시흥동성당",
+    "district": "금천구",
+    "category": "종교",
+    "origin": "NEW",
+    "modelId": "PT-466"
+  },
+  {
+    "id": "BLD-0374",
+    "name": "금천구청역 역사",
+    "district": "금천구",
+    "category": "교통",
+    "origin": "NEW",
+    "modelId": "PT-467"
+  },
+  {
+    "id": "BLD-0375",
+    "name": "파크원·더현대 서울",
+    "district": "영등포구",
+    "category": "기념비·문화유산",
+    "origin": "M003",
+    "modelId": "PT-036"
+  },
+  {
+    "id": "BLD-0376",
+    "name": "63빌딩 본관(퐁피두센터 한화 포함 여부 별도)",
+    "district": "영등포구",
+    "category": "기념비·문화유산",
+    "origin": "M004",
+    "modelId": "PT-100"
+  },
+  {
+    "id": "BLD-0377",
+    "name": "국회의사당 본관",
+    "district": "영등포구",
+    "category": "기념비·문화유산",
+    "origin": "M005",
+    "modelId": "PT-073"
+  },
+  {
+    "id": "BLD-0378",
+    "name": "여의도 IFC 서울",
+    "district": "영등포구",
+    "category": "기념비·문화유산",
+    "origin": "M020",
+    "modelId": "PT-111"
+  },
+  {
+    "id": "BLD-0379",
+    "name": "국회도서관 본관",
+    "district": "영등포구",
+    "category": "기념비·문화유산",
+    "origin": "M099",
+    "modelId": "PT-164"
+  },
+  {
+    "id": "BLD-0380",
+    "name": "KBS 본관",
+    "district": "영등포구",
+    "category": "기념비·문화유산",
+    "origin": "M109",
+    "modelId": "PT-171"
+  },
+  {
+    "id": "BLD-0381",
+    "name": "영등포 타임스퀘어 옛 경성방직 사무동",
+    "district": "영등포구",
+    "category": "기념비·문화유산",
+    "origin": "M140",
+    "modelId": "PT-196"
+  },
+  {
+    "id": "BLD-0382",
+    "name": "선유도 이야기관(옛 송수펌프실)",
+    "district": "영등포구",
+    "category": "기념비·문화유산",
+    "origin": "M143",
+    "modelId": "PT-074"
+  },
+  {
+    "id": "BLD-0383",
+    "name": "여의도 시범아파트 대표 주동",
+    "district": "영등포구",
+    "category": "기념비·문화유산",
+    "origin": "M179",
+    "modelId": "PT-225"
+  },
+  {
+    "id": "BLD-0384",
+    "name": "문래예술공장",
+    "district": "영등포구",
+    "category": "기념비·문화유산",
+    "origin": "NEW",
+    "modelId": "PT-075"
+  },
+  {
+    "id": "BLD-0385",
+    "name": "영등포구청 본관",
+    "district": "영등포구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-468"
+  },
+  {
+    "id": "BLD-0386",
+    "name": "영등포아트홀",
+    "district": "영등포구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-469"
+  },
+  {
+    "id": "BLD-0387",
+    "name": "선유도서관",
+    "district": "영등포구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-470"
+  },
+  {
+    "id": "BLD-0388",
+    "name": "대선제분 영등포공장 대표 건물",
+    "district": "영등포구",
+    "category": "업무·산업",
+    "origin": "NEW",
+    "modelId": "PT-471"
+  },
+  {
+    "id": "BLD-0389",
+    "name": "당산 삼성래미안 대표 주동",
+    "district": "영등포구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-472"
+  },
+  {
+    "id": "BLD-0390",
+    "name": "신길 보라매 SK뷰 대표 주동",
+    "district": "영등포구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-473"
+  },
+  {
+    "id": "BLD-0391",
+    "name": "여의도 한국거래소 서울사옥",
+    "district": "영등포구",
+    "category": "업무·산업",
+    "origin": "NEW",
+    "modelId": "PT-474"
+  },
+  {
+    "id": "BLD-0392",
+    "name": "여의도 한국수출입은행 본점",
+    "district": "영등포구",
+    "category": "업무·산업",
+    "origin": "NEW",
+    "modelId": "PT-475"
+  },
+  {
+    "id": "BLD-0393",
+    "name": "노량진수산시장 현대화시장",
+    "district": "동작구",
+    "category": "기념비·문화유산",
+    "origin": "M129",
+    "modelId": "PT-185"
+  },
+  {
+    "id": "BLD-0394",
+    "name": "국립서울현충원 현충문",
+    "district": "동작구",
+    "category": "기념비·문화유산",
+    "origin": "M198",
+    "modelId": "PT-077"
+  },
+  {
+    "id": "BLD-0395",
+    "name": "숭실대학교 한국기독교박물관",
+    "district": "동작구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-476"
+  },
+  {
+    "id": "BLD-0396",
+    "name": "사육신역사관",
+    "district": "동작구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-080"
+  },
+  {
+    "id": "BLD-0397",
+    "name": "동작구청 신청사",
+    "district": "동작구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-477"
+  },
+  {
+    "id": "BLD-0398",
+    "name": "동작구민체육센터",
+    "district": "동작구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-478"
+  },
+  {
+    "id": "BLD-0399",
+    "name": "흑석체육센터",
+    "district": "동작구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-479"
+  },
+  {
+    "id": "BLD-0400",
+    "name": "사당종합체육관",
+    "district": "동작구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-480"
+  },
+  {
+    "id": "BLD-0401",
+    "name": "김영삼도서관",
+    "district": "동작구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-078"
+  },
+  {
+    "id": "BLD-0402",
+    "name": "숭실대학교 베어드홀",
+    "district": "동작구",
+    "category": "교육·연구",
+    "origin": "NEW",
+    "modelId": "PT-481"
+  },
+  {
+    "id": "BLD-0403",
+    "name": "이마트 이수점 건물",
+    "district": "동작구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-482"
+  },
+  {
+    "id": "BLD-0404",
+    "name": "흑석 아크로리버하임 대표 주동",
+    "district": "동작구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-483"
+  },
+  {
+    "id": "BLD-0405",
+    "name": "상도 더샵 대표 주동",
+    "district": "동작구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-484"
+  },
+  {
+    "id": "BLD-0406",
+    "name": "사당 우성2단지 대표 주동",
+    "district": "동작구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-485"
+  },
+  {
+    "id": "BLD-0407",
+    "name": "남성사계시장 대표 상가동",
+    "district": "동작구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-486"
+  },
+  {
+    "id": "BLD-0408",
+    "name": "중앙대학교 100주년기념관",
+    "district": "동작구",
+    "category": "교육·연구",
+    "origin": "NEW",
+    "modelId": "PT-487"
+  },
+  {
+    "id": "BLD-0409",
+    "name": "흑석동성당",
+    "district": "동작구",
+    "category": "종교",
+    "origin": "NEW",
+    "modelId": "PT-488"
+  },
+  {
+    "id": "BLD-0410",
+    "name": "노량진역 역사",
+    "district": "동작구",
+    "category": "교통",
+    "origin": "NEW",
+    "modelId": "PT-489"
+  },
+  {
+    "id": "BLD-0411",
+    "name": "서울대학교 미술관 MoA",
+    "district": "관악구",
+    "category": "기념비·문화유산",
+    "origin": "M071",
+    "modelId": "PT-082"
+  },
+  {
+    "id": "BLD-0412",
+    "name": "서울대학교 관정도서관",
+    "district": "관악구",
+    "category": "기념비·문화유산",
+    "origin": "M072",
+    "modelId": "PT-151"
+  },
+  {
+    "id": "BLD-0413",
+    "name": "서울시립 남서울미술관·옛 벨기에영사관",
+    "district": "관악구",
+    "category": "기념비·문화유산",
+    "origin": "M092",
+    "modelId": "PT-081"
+  },
+  {
+    "id": "BLD-0414",
+    "name": "서울대학교 규장각한국학연구원",
+    "district": "관악구",
+    "category": "교육·연구",
+    "origin": "NEW",
+    "modelId": "PT-490"
+  },
+  {
+    "id": "BLD-0415",
+    "name": "서울대학교 수의과대학 본관",
+    "district": "관악구",
+    "category": "교육·연구",
+    "origin": "NEW",
+    "modelId": "PT-491"
+  },
+  {
+    "id": "BLD-0416",
+    "name": "관악구청",
+    "district": "관악구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-492"
+  },
+  {
+    "id": "BLD-0417",
+    "name": "관악구민종합체육센터",
+    "district": "관악구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-493"
+  },
+  {
+    "id": "BLD-0418",
+    "name": "신림체육센터",
+    "district": "관악구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-494"
+  },
+  {
+    "id": "BLD-0419",
+    "name": "관악청소년센터",
+    "district": "관악구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-495"
+  },
+  {
+    "id": "BLD-0420",
+    "name": "관악중앙도서관",
+    "district": "관악구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-496"
+  },
+  {
+    "id": "BLD-0421",
+    "name": "관악구 삼성동 주민센터 건물",
+    "district": "관악구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-497"
+  },
+  {
+    "id": "BLD-0422",
+    "name": "관악아트홀",
+    "district": "관악구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-084"
+  },
+  {
+    "id": "BLD-0423",
+    "name": "봉천 관악드림타운 대표 주동",
+    "district": "관악구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-498"
+  },
+  {
+    "id": "BLD-0424",
+    "name": "신림 푸르지오1차 대표 주동",
+    "district": "관악구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-499"
+  },
+  {
+    "id": "BLD-0425",
+    "name": "낙성대 현대아파트 대표 주동",
+    "district": "관악구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-500"
+  },
+  {
+    "id": "BLD-0426",
+    "name": "신원시장 대표 상가동",
+    "district": "관악구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-501"
+  },
+  {
+    "id": "BLD-0427",
+    "name": "삼성산 성지 성당",
+    "district": "관악구",
+    "category": "종교",
+    "origin": "NEW",
+    "modelId": "PT-502"
+  },
+  {
+    "id": "BLD-0428",
+    "name": "서울대학교 중앙도서관 본관",
+    "district": "관악구",
+    "category": "교육·연구",
+    "origin": "NEW",
+    "modelId": "PT-503"
+  },
+  {
+    "id": "BLD-0429",
+    "name": "강남 교보타워",
+    "district": "서초구",
+    "category": "기념비·문화유산",
+    "origin": "M017",
+    "modelId": "PT-108"
+  },
+  {
+    "id": "BLD-0430",
+    "name": "강남 GT타워 이스트",
+    "district": "서초구",
+    "category": "기념비·문화유산",
+    "origin": "M018",
+    "modelId": "PT-109"
+  },
+  {
+    "id": "BLD-0431",
+    "name": "양재동성당",
+    "district": "서초구",
+    "category": "기념비·문화유산",
+    "origin": "M067",
+    "modelId": "PT-148"
+  },
+  {
+    "id": "BLD-0432",
+    "name": "부띠크모나코",
+    "district": "서초구",
+    "category": "기념비·문화유산",
+    "origin": "M076",
+    "modelId": "PT-155"
+  },
+  {
+    "id": "BLD-0433",
+    "name": "국립중앙도서관 본관",
+    "district": "서초구",
+    "category": "기념비·문화유산",
+    "origin": "M098",
+    "modelId": "PT-087"
+  },
+  {
+    "id": "BLD-0434",
+    "name": "예술의전당 오페라하우스",
+    "district": "서초구",
+    "category": "기념비·문화유산",
+    "origin": "M101",
+    "modelId": "PT-085"
+  },
+  {
+    "id": "BLD-0435",
+    "name": "예술의전당 음악당",
+    "district": "서초구",
+    "category": "기념비·문화유산",
+    "origin": "M102",
+    "modelId": "PT-165"
+  },
+  {
+    "id": "BLD-0436",
+    "name": "국립국악원 예악당",
+    "district": "서초구",
+    "category": "기념비·문화유산",
+    "origin": "M103",
+    "modelId": "PT-086"
+  },
+  {
+    "id": "BLD-0437",
+    "name": "세빛섬 가빛섬",
+    "district": "서초구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-504"
+  },
+  {
+    "id": "BLD-0438",
+    "name": "서초구청",
+    "district": "서초구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-505"
+  },
+  {
+    "id": "BLD-0439",
+    "name": "서초구립반포도서관",
+    "district": "서초구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-506"
+  },
+  {
+    "id": "BLD-0440",
+    "name": "서초구립양재도서관",
+    "district": "서초구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-507"
+  },
+  {
+    "id": "BLD-0441",
+    "name": "내곡동 주민센터 건물",
+    "district": "서초구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-508"
+  },
+  {
+    "id": "BLD-0442",
+    "name": "반포 래미안퍼스티지 대표 주동",
+    "district": "서초구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-509"
+  },
+  {
+    "id": "BLD-0443",
+    "name": "방배 삼호1차 대표 주동",
+    "district": "서초구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-510"
+  },
+  {
+    "id": "BLD-0444",
+    "name": "서초 네이처힐 3단지 대표 주동",
+    "district": "서초구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-511"
+  },
+  {
+    "id": "BLD-0445",
+    "name": "신세계백화점 강남점",
+    "district": "서초구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-512"
+  },
+  {
+    "id": "BLD-0446",
+    "name": "방배동성당",
+    "district": "서초구",
+    "category": "종교",
+    "origin": "NEW",
+    "modelId": "PT-513"
+  },
+  {
+    "id": "BLD-0503",
+    "name": "오디움(AUDEUM) 사운드뮤지엄",
+    "district": "서초구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-242"
+  },
+  {
+    "id": "BLD-0504",
+    "name": "서울고속버스터미널 경부·영동선 본관",
+    "district": "서초구",
+    "category": "교통",
+    "origin": "NEW",
+    "modelId": "PT-243"
+  },
+  {
+    "id": "BLD-0447",
+    "name": "포스코센터",
+    "district": "강남구",
+    "category": "기념비·문화유산",
+    "origin": "M015",
+    "modelId": "PT-106"
+  },
+  {
+    "id": "BLD-0448",
+    "name": "트레이드타워",
+    "district": "강남구",
+    "category": "기념비·문화유산",
+    "origin": "M016",
+    "modelId": "PT-107"
+  },
+  {
+    "id": "BLD-0449",
+    "name": "송은 신사옥",
+    "district": "강남구",
+    "category": "기념비·문화유산",
+    "origin": "M074",
+    "modelId": "PT-153"
+  },
+  {
+    "id": "BLD-0450",
+    "name": "어반하이브",
+    "district": "강남구",
+    "category": "기념비·문화유산",
+    "origin": "M077",
+    "modelId": "PT-156"
+  },
+  {
+    "id": "BLD-0451",
+    "name": "청담 하우스 오브 디올",
+    "district": "강남구",
+    "category": "기념비·문화유산",
+    "origin": "M078",
+    "modelId": "PT-157"
+  },
+  {
+    "id": "BLD-0452",
+    "name": "갤러리아백화점 명품관 WEST",
+    "district": "강남구",
+    "category": "기념비·문화유산",
+    "origin": "M133",
+    "modelId": "PT-189"
+  },
+  {
+    "id": "BLD-0453",
+    "name": "코엑스 전시장 본관(별마당도서관 내부 별도)",
+    "district": "강남구",
+    "category": "기념비·문화유산",
+    "origin": "M134",
+    "modelId": "PT-190"
+  },
+  {
+    "id": "BLD-0454",
+    "name": "압구정 현대아파트 대표 주동",
+    "district": "강남구",
+    "category": "기념비·문화유산",
+    "origin": "M177",
+    "modelId": "PT-223"
+  },
+  {
+    "id": "BLD-0455",
+    "name": "대치동 은마아파트 대표 주동",
+    "district": "강남구",
+    "category": "기념비·문화유산",
+    "origin": "M178",
+    "modelId": "PT-224"
+  },
+  {
+    "id": "BLD-0456",
+    "name": "타워팰리스 대표 주거동",
+    "district": "강남구",
+    "category": "기념비·문화유산",
+    "origin": "M180",
+    "modelId": "PT-226"
+  },
+  {
+    "id": "BLD-0457",
+    "name": "선릉 정자각",
+    "district": "강남구",
+    "category": "기념비·문화유산",
+    "origin": "M197",
+    "modelId": "PT-089"
+  },
+  {
+    "id": "BLD-0458",
+    "name": "봉은사 대웅전",
+    "district": "강남구",
+    "category": "기념비·문화유산",
+    "origin": "M200",
+    "modelId": "PT-239"
+  },
+  {
+    "id": "BLD-0459",
+    "name": "밀알학교 본관",
+    "district": "강남구",
+    "category": "기념비·문화유산",
+    "origin": "NEW",
+    "modelId": "PT-514"
+  },
+  {
+    "id": "BLD-0460",
+    "name": "강남구청",
+    "district": "강남구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-515"
+  },
+  {
+    "id": "BLD-0461",
+    "name": "개포 래미안블레스티지 대표 주동",
+    "district": "강남구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-516"
+  },
+  {
+    "id": "BLD-0462",
+    "name": "수서 까치마을아파트 대표 주동",
+    "district": "강남구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-517"
+  },
+  {
+    "id": "BLD-0463",
+    "name": "현대백화점 무역센터점",
+    "district": "강남구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-518"
+  },
+  {
+    "id": "BLD-0464",
+    "name": "수서역 SRT 역사",
+    "district": "강남구",
+    "category": "교통",
+    "origin": "NEW",
+    "modelId": "PT-519"
+  },
+  {
+    "id": "BLD-0465",
+    "name": "롯데월드타워",
+    "district": "송파구",
+    "category": "기념비·문화유산",
+    "origin": "M002",
+    "modelId": "PT-028"
+  },
+  {
+    "id": "BLD-0466",
+    "name": "한성백제박물관",
+    "district": "송파구",
+    "category": "기념비·문화유산",
+    "origin": "M086",
+    "modelId": "PT-095"
+  },
+  {
+    "id": "BLD-0467",
+    "name": "서울올림픽주경기장",
+    "district": "송파구",
+    "category": "기념비·문화유산",
+    "origin": "M112",
+    "modelId": "PT-094"
+  },
+  {
+    "id": "BLD-0468",
+    "name": "잠실야구장",
+    "district": "송파구",
+    "category": "기념비·문화유산",
+    "origin": "M113",
+    "modelId": "PT-174"
+  },
+  {
+    "id": "BLD-0469",
+    "name": "올림픽공원 체조경기장(KSPO DOME)",
+    "district": "송파구",
+    "category": "기념비·문화유산",
+    "origin": "M117",
+    "modelId": "PT-175"
+  },
+  {
+    "id": "BLD-0470",
+    "name": "올림픽공원 수영경기장",
+    "district": "송파구",
+    "category": "기념비·문화유산",
+    "origin": "M118",
+    "modelId": "PT-176"
+  },
+  {
+    "id": "BLD-0471",
+    "name": "올림픽공원 벨로드롬",
+    "district": "송파구",
+    "category": "기념비·문화유산",
+    "origin": "M119",
+    "modelId": "PT-177"
+  },
+  {
+    "id": "BLD-0472",
+    "name": "가락시장 가락몰",
+    "district": "송파구",
+    "category": "기념비·문화유산",
+    "origin": "M128",
+    "modelId": "PT-184"
+  },
+  {
+    "id": "BLD-0473",
+    "name": "롯데월드 어드벤처 건물 외관",
+    "district": "송파구",
+    "category": "기념비·문화유산",
+    "origin": "M135",
+    "modelId": "PT-191"
+  },
+  {
+    "id": "BLD-0474",
+    "name": "서울책보고 옛 창고동",
+    "district": "송파구",
+    "category": "기념비·문화유산",
+    "origin": "M158",
+    "modelId": "PT-206"
+  },
+  {
+    "id": "BLD-0475",
+    "name": "소마미술관 제1관",
+    "district": "송파구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-520"
+  },
+  {
+    "id": "BLD-0476",
+    "name": "송파구청",
+    "district": "송파구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-521"
+  },
+  {
+    "id": "BLD-0477",
+    "name": "송파책박물관",
+    "district": "송파구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-096"
+  },
+  {
+    "id": "BLD-0478",
+    "name": "잠실 주공5단지 대표 주동",
+    "district": "송파구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-522"
+  },
+  {
+    "id": "BLD-0479",
+    "name": "문정 올림픽훼밀리타운 대표 주동",
+    "district": "송파구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-523"
+  },
+  {
+    "id": "BLD-0480",
+    "name": "위례 송파꿈에그린 대표 주동",
+    "district": "송파구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-524"
+  },
+  {
+    "id": "BLD-0481",
+    "name": "문정 현대지식산업센터",
+    "district": "송파구",
+    "category": "업무·산업",
+    "origin": "NEW",
+    "modelId": "PT-525"
+  },
+  {
+    "id": "BLD-0482",
+    "name": "오금동성당",
+    "district": "송파구",
+    "category": "종교",
+    "origin": "NEW",
+    "modelId": "PT-526"
+  },
+  {
+    "id": "BLD-0483",
+    "name": "암사동 유적 복원 움집",
+    "district": "강동구",
+    "category": "기념비·문화유산",
+    "origin": "M196",
+    "modelId": "PT-097"
+  },
+  {
+    "id": "BLD-0484",
+    "name": "강동아트센터",
+    "district": "강동구",
+    "category": "기념비·문화유산",
+    "origin": "NEW",
+    "modelId": "PT-098"
+  },
+  {
+    "id": "BLD-0485",
+    "name": "서울 암사동 유적 전시관",
+    "district": "강동구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-527"
+  },
+  {
+    "id": "BLD-0486",
+    "name": "강동구청",
+    "district": "강동구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-528"
+  },
+  {
+    "id": "BLD-0487",
+    "name": "온조대왕문화체육관",
+    "district": "강동구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-529"
+  },
+  {
+    "id": "BLD-0488",
+    "name": "강동구민회관",
+    "district": "강동구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-530"
+  },
+  {
+    "id": "BLD-0489",
+    "name": "강동청소년센터",
+    "district": "강동구",
+    "category": "지역 공공·체육",
+    "origin": "NEW",
+    "modelId": "PT-531"
+  },
+  {
+    "id": "BLD-0490",
+    "name": "강동구립 해공도서관",
+    "district": "강동구",
+    "category": "문화·도서관",
+    "origin": "NEW",
+    "modelId": "PT-532"
+  },
+  {
+    "id": "BLD-0491",
+    "name": "성내동 JYP엔터테인먼트 사옥 건물(현존·용도 확인)",
+    "district": "강동구",
+    "category": "업무·산업",
+    "origin": "NEW",
+    "modelId": "PT-533"
+  },
+  {
+    "id": "BLD-0492",
+    "name": "암사동 주택 – 박스를 쌓고 벽으로 감싸기(2026 서울건축상)",
+    "district": "강동구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-534"
+  },
+  {
+    "id": "BLD-0493",
+    "name": "명일동 이마트 명일점 건물(현존 확인)",
+    "district": "강동구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-535"
+  },
+  {
+    "id": "BLD-0494",
+    "name": "e편한세상 고덕 어반브릿지 대표 주동",
+    "district": "강동구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-536"
+  },
+  {
+    "id": "BLD-0495",
+    "name": "강일 리버파크 3단지 대표 주동",
+    "district": "강동구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-537"
+  },
+  {
+    "id": "BLD-0496",
+    "name": "둔촌 올림픽파크포레온 대표 주동",
+    "district": "강동구",
+    "category": "주거",
+    "origin": "NEW",
+    "modelId": "PT-538"
+  },
+  {
+    "id": "BLD-0497",
+    "name": "현대백화점 천호점",
+    "district": "강동구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-539"
+  },
+  {
+    "id": "BLD-0498",
+    "name": "한영외국어고등학교 본관",
+    "district": "강동구",
+    "category": "교육·연구",
+    "origin": "NEW",
+    "modelId": "PT-540"
+  },
+  {
+    "id": "BLD-0499",
+    "name": "명일동성당",
+    "district": "강동구",
+    "category": "종교",
+    "origin": "NEW",
+    "modelId": "PT-541"
+  },
+  {
+    "id": "BLD-0500",
+    "name": "고덕비즈밸리 이케아 강동점 건물",
+    "district": "강동구",
+    "category": "상업·시장",
+    "origin": "NEW",
+    "modelId": "PT-542"
+  }
+]

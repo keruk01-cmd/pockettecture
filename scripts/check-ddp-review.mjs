@@ -16,5 +16,5 @@ let triangles=0;gltf.scene.traverse(o=>{if(!o.isMesh)return;const {position:p,no
  for(let i=0;i<index.count;i+=3){const a=new THREE.Vector3().fromBufferAttribute(p,index.getX(i)),b=new THREE.Vector3().fromBufferAttribute(p,index.getX(i+1)),c=new THREE.Vector3().fromBufferAttribute(p,index.getX(i+2)),normal=new THREE.Vector3().fromBufferAttribute(n,index.getX(i));assert.ok(b.sub(a).cross(c.sub(a)).dot(normal)>0);}
  o.geometry.dispose();o.material.dispose();});assert.equal(triangles,meta.triangles);
 for(const view of [meta.filename+'.png',...meta.views])assert.ok(fs.existsSync(dir+view));
-assert.equal(JSON.parse(fs.readFileSync('apps/web/public/studies/seoul-100/manifest.json')).find(m=>m.id==='PT-007').revision,3,'DDP review must not overwrite the main collection');
-console.log('DDP review: scale range, north/south height order, three solid roof areas, clear undercroft, GLB bounds / normals and isolated collection verified.');
+assert.equal(JSON.parse(fs.readFileSync('apps/web/public/studies/seoul-100/manifest.json')).find(m=>m.id==='PT-007').revision,4,'Current collection must retain the restored DDP v04');
+console.log('DDP review: scale range, north/south height order, three solid roof areas, clear undercroft, GLB bounds / normals and canonical v04 collection verified.');

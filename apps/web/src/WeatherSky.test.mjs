@@ -61,7 +61,7 @@ test('day, dusk, night and overcast use actual celestial altitude and visibility
   assert.ok(sky.clouds.material.opacity>=.85);
   for(const [instant,cloud,day] of [['2026-12-07T03:00:00Z',0,true],['2026-12-07T08:00:00Z',0,true],['2026-12-07T15:00:00Z',0,false],['2026-12-07T03:00:00Z',1,true],['2026-12-07T15:00:00Z',1,false]]){
    Date.now=()=>Date.parse(instant);sky.lastAstronomy=0;sky.weather={time:Date.now(),cloud,wind:0,direction:0,code:0,rain:0,showers:0,snowfall:0};sky.update(0,camera,center);
-   assert.equal(sky.sun.visible,day&&cloud<.95,instant+' sun');
+   assert.equal(sky.sun.visible,day,instant+' sun');
    if(day)assert.ok(sky.sun.position.y>0);
    if(!day){assert.equal(sky.moon.visible,true);assert.ok(sky.ambient.intensity>=1.6);assert.ok(sky.stars.material.opacity>.3);}else if(cloud===1)assert.equal(sky.moon.visible,false);
    if(day)assert.equal(sky.stars.material.opacity,0);

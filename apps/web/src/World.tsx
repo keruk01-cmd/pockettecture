@@ -1,3 +1,4 @@
+import {runtimeModelUrl} from './mobileModels';
 import {useEffect,useRef,useState} from 'react';
 import * as THREE from 'three';
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
@@ -25,7 +26,7 @@ export function World({pieces,mode='model',placements=EMPTY,locked=false}:Props)
  },[mode]);
  useEffect(()=>{const root=rootRef.current;if(!root)return;clear(root);let active=true;const abort=new AbortController();setFailed(false);
  const add=(piece:Piece,holder:THREE.Group)=>{if(!piece.modelUrl){const model=pieceModel(piece);if(locked)setLandmarkRevealed(model,false);holder.add(model);return;}
-  void fetch(piece.modelUrl,{signal:abort.signal}).then(r=>{if(!r.ok)throw Error();return r.arrayBuffer();}).then(b=>new GLTFLoader().parseAsync(b,'')).then(gltf=>{const model=gltf.scene;if(!active){clear(model);return;}const bounds=new THREE.Box3().setFromObject(model),size=bounds.getSize(new THREE.Vector3()),center=bounds.getCenter(new THREE.Vector3()),scale=3.8/Math.max(size.x,size.y,size.z);model.scale.setScalar(scale);model.position.set(-center.x*scale,-bounds.min.y*scale,-center.z*scale);if(locked)setLandmarkRevealed(model,false);holder.add(model);}).catch(e=>{if(active&&e.name!=='AbortError')setFailed(true);});
+  void fetch(runtimeModelUrl(piece.modelUrl),{signal:abort.signal}).then(r=>{if(!r.ok)throw Error();return r.arrayBuffer();}).then(b=>new GLTFLoader().parseAsync(b,'')).then(gltf=>{const model=gltf.scene;if(!active){clear(model);return;}const bounds=new THREE.Box3().setFromObject(model),size=bounds.getSize(new THREE.Vector3()),center=bounds.getCenter(new THREE.Vector3()),scale=3.8/Math.max(size.x,size.y,size.z);model.scale.setScalar(scale);model.position.set(-center.x*scale,-bounds.min.y*scale,-center.z*scale);if(locked)setLandmarkRevealed(model,false);holder.add(model);}).catch(e=>{if(active&&e.name!=='AbortError')setFailed(true);});
  };
  if(mode==='model'){if(pieces[0])add(pieces[0],root);box(root,5.6,.25,4.8,0,-.25,0,'#dce5d2');}
  else {box(root,11,.11,.12,0,6,0,'#536b5e');box(root,.05,1,.05,0,6,0,'#536b5e');placements.forEach((p,i)=>{const piece=pieces.find(v=>v.id===p.pieceId);if(!piece)return;const x=placements.length===1?0:-4.7+i*9.4/(placements.length-1),g=new THREE.Group();g.scale.setScalar(.48);g.position.set(x,4.3-p.length,0);g.rotation.y=p.rotation*Math.PI/180;root.add(g);add(piece,g);box(root,.025,p.length+.2,.025,x,5.9-p.length-.2,0,'#68786d');});}

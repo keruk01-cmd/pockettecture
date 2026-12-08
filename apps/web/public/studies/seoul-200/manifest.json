@@ -233,42 +233,51 @@
     "number": 7,
     "district": "중구",
     "name": "동대문디자인플라자(DDP)",
-    "brief": "배치도 기반 긴 비대칭 연결 매스·조경 지붕 두 곳·목 부분 하부 통로·동쪽 역사공원",
-    "english": "SeoulAsset007",
-    "description": "배치도 기반 긴 비대칭 연결 매스·조경 지붕 두 곳·목 부분 하부 통로·동쪽 역사공원",
-    "filename": "PT-007_SeoulAsset007_v03",
-    "voxels": 119611,
-    "triangles": 222536,
-    "voxelMeters": 1.5,
+    "brief": "낮은 북측 몸체·높은 남측 전시 매스·세 지붕 영역·볼록한 외피와 말린 하부",
+    "english": "DDP silhouette study",
+    "description": "낮은 북측 몸체·높은 남측 전시 매스·세 지붕 영역·볼록한 외피와 말린 하부",
+    "filename": "PT-007_DDP_v04",
+    "voxels": 317233,
+    "triangles": 273776,
+    "voxelMeters": 1.25,
     "dimensions": [
-      208.5,
-      52.5,
-      262.5
+      312.5,
+      31.25,
+      337.5
     ],
     "palette": [
-      "#9a8c73",
-      "#bec4b5",
-      "#bcc6c9",
-      "#d1d5d3",
-      "#abb7bc",
-      "#53666b",
-      "#647160",
-      "#7d846c",
-      "#b4b5ab",
-      "#718668",
-      "#d0cbbd",
-      "#9ca8a0"
+      "#aaa995",
+      "#b9b9ae",
+      "#b8c2c7",
+      "#c3cbd0",
+      "#acb8bf",
+      "#50676b",
+      "#8a9180",
+      "#798574",
+      "#a5ac9d",
+      "#a5ac95",
+      "#d0d1c5"
     ],
-    "reviewStatus": "공개 사진·건축 자료 대조 시안 · 실측 아님",
+    "reviewStatus": "DDP 단독 형태 검토 · 축척 추정 및 복셀 단순화 · 실측 아님",
     "sources": [
       "https://www.archdaily.com/489604/dongdaemun-design-plaza-zaha-hadid-architects"
     ],
-    "revision": 3,
+    "revision": 4,
     "views": [
-      "PT-007_SeoulAsset007_v03-rear.png",
-      "PT-007_SeoulAsset007_v03-top.png"
+      "PT-007_DDP_v04-rear.png",
+      "PT-007_DDP_v04-top.png",
+      "PT-007_DDP_v04-west.png",
+      "PT-007_DDP_v04-east.png",
+      "PT-007_DDP_v04-south.png"
     ],
-    "catalogNumber": 8
+    "catalogNumber": 8,
+    "viewLabels": [
+      "반대편에서 보기",
+      "배치도와 같은 방향으로 보기",
+      "서측 입면",
+      "동측 입면",
+      "남측 입면"
+    ]
   },
   {
     "id": "PT-004",

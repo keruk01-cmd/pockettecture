@@ -19,7 +19,7 @@ function moduleURL(name){
 }
 const {PlanetScene}=await import(moduleURL('./PlanetScene.ts'));
 const origin={longitude:126.991,latitude:37.566};
-function fixture(){const p=Object.create(PlanetScene.prototype);Object.assign(p,{models:new THREE.Group(),studyModels:new THREE.Group(),visited:new Set(),terrain:{height:()=>0},previewReveal:null,person:new THREE.Group(),origin:{...origin},viewCenter:{...origin},targetCenter:{...origin},displayPosition:null,position:null,following:false,flight:null});return p;}
+function fixture(){const p=Object.create(PlanetScene.prototype);Object.assign(p,{radius:PLANET_RADIUS,models:new THREE.Group(),studyModels:new THREE.Group(),visited:new Set(),terrain:{height:()=>0},previewReveal:null,person:new THREE.Group(),origin:{...origin},viewCenter:{...origin},targetCenter:{...origin},displayPosition:null,position:null,following:false,flight:null});return p;}
 const fix=p=>({...p,accuracy:5,timestamp:Date.now()});
 
 test('tile commits update during dragging, wait for complete tiles, and coalesce duplicate idle events',()=>{
@@ -40,7 +40,7 @@ test('the first rendered frame after a tile rebase uses the new origin rotation'
   p.map={getCenter:()=>({lng:destination.longitude,lat:destination.latitude}),getZoom:()=>15,isMoving:()=>false,areTilesLoaded:()=>true};
   p.recenter=()=>{p.origin={...destination};};p.cityUpdate=()=>{};p.paintTexture=()=>{};
   let renders=0;p.renderer={render(){renders++;assert.ok(p.world.quaternion.angleTo(new THREE.Quaternion())<1e-6,'old-origin rotation must not survive the rebase frame');}};
-  p.animate();assert.equal(renders,1);p.ground.geometry.dispose();p.ground.material.dispose();
+  p.updateCurvature=()=>{};p.animate();assert.equal(renders,1);p.ground.geometry.dispose();p.ground.material.dispose();
  }finally{Object.assign(globalThis,previous);}
 });
 
@@ -112,4 +112,25 @@ test('manual map movement pauses camera following while GPS animation continues;
  const p=fixture();p.updatePosition(fix(origin));p.setFollowing(true);p.updatePosition(fix(fromMeters(20,0,origin)));p.advancePosition(1/60);assert.deepEqual(p.targetCenter,p.displayPosition);
  p.setFollowing(false);const saved={...p.targetCenter};p.advancePosition(1/60);assert.deepEqual(p.targetCenter,saved);assert.notDeepEqual(p.displayPosition,saved);
  p.setFollowing(true);p.advancePosition(1/60);assert.deepEqual(p.targetCenter,p.displayPosition);
+});
+test('curvature changes preserve committed tile origin and move ground, buildings and globe together',()=>{
+ const p=fixture();p.world=new THREE.Group();p.content=new THREE.Group();p.globe=new THREE.Mesh(new THREE.SphereGeometry(PLANET_RADIUS-8));p.city=new THREE.Group();p.altitude=90;
+ const geometry=new THREE.PlaneGeometry(1,1,8,8);geometry.userData.surfaceIndices=Array.from(geometry.index.array);p.ground=new THREE.Mesh(geometry);
+ let longitude=origin.longitude;p.map={getCenter:()=>({lng:longitude,lat:origin.latitude}),unproject:([x,y])=>{const c=fromMeters((x/1024-.5)*2000,(y/1024-.5)*2000,origin);return {lng:c.longitude,lat:c.latitude};}};
+ p.recenter();const committed={...p.origin};longitude+=.01;p.updateCurvature();assert.deepEqual(p.origin,committed);assert.equal(p.radius,40000);assert.equal(p.world.position.y,-p.radius);assert.equal(p.content.position.y,p.radius);assert.equal(p.globe.position.y,-p.radius);
+ const positions=geometry.getAttribute('position');for(let i=0;i<positions.count;i++){const point=new THREE.Vector3().fromBufferAttribute(positions,i);assert.ok(Math.abs(point.add(new THREE.Vector3(0,p.radius,0)).length()-p.radius)<.01);}
+ geometry.dispose();p.ground.material.dispose();p.globe.geometry.dispose();p.globe.material.dispose();
+});
+
+test('curvature reprojects urban instances without losing measured dimensions or heading',()=>{
+ const p=fixture();p.world=new THREE.Group();p.content=new THREE.Group();p.globe=new THREE.Mesh(new THREE.SphereGeometry(PLANET_RADIUS-8));p.city=new THREE.Group();p.altitude=90;p.projectGround=()=>{};
+ const mesh=new THREE.InstancedMesh(new THREE.BoxGeometry(1,1,1),new THREE.MeshStandardMaterial(),1);mesh.userData.surfaceInstances=[{x:200,z:100,elevation:35,width:30,depth:12,height:50,angle:.7}];p.city.add(mesh);p.updateCurvature();
+ const matrix=new THREE.Matrix4(),position=new THREE.Vector3(),rotation=new THREE.Quaternion(),scale=new THREE.Vector3();mesh.getMatrixAt(0,matrix);matrix.decompose(position,rotation,scale);assert.ok(scale.distanceTo(new THREE.Vector3(30,50,12))<1e-5);assert.ok(Math.abs(position.clone().add(new THREE.Vector3(0,p.radius,0)).length()-p.radius-35)<.001);
+ const normal=position.clone().add(new THREE.Vector3(0,p.radius,0)).normalize(),up=new THREE.Vector3(0,1,0).applyQuaternion(rotation);assert.ok(up.distanceTo(normal)<1e-6);mesh.geometry.dispose();mesh.material.dispose();p.globe.geometry.dispose();p.globe.material.dispose();
+});
+
+test('moving origin follows every movement frame while cached geographic anchors remain fixed',()=>{
+ const p=fixture();p.ground=new THREE.Mesh(new THREE.PlaneGeometry());p.city=new THREE.Group();const anchor=fromMeters(600,-300,origin),point={...localMeters(anchor,origin),height:50};p.ground.geometry.userData.surfacePoints=[point];
+ for(let i=1;i<=20;i++){p.viewCenter=fromMeters(i*10,0,origin);p.advanceOrigin();assert.deepEqual(p.origin,p.viewCenter);const recovered=fromMeters(point.x,point.z,p.origin);assert.ok(Math.abs(recovered.longitude-anchor.longitude)<1e-10);assert.ok(Math.abs(recovered.latitude-anchor.latitude)<1e-10);assert.equal(point.height,50);}
+ p.ground.geometry.dispose();p.ground.material.dispose();
 });

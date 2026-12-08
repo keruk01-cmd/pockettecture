@@ -103,7 +103,7 @@ export const seoulLandmarks = [
     "z": 0,
     "longitude": 127.009899,
     "latitude": 37.5670686,
-    "modelUrl": "/studies/seoul-100/PT-007_SeoulAsset007_v03.glb"
+    "modelUrl": "/studies/seoul-100/PT-007_DDP_v04.glb"
   },
   {
     "id": "PT-008",

@@ -20,3 +20,12 @@ test('one world rotation brings the target under the camera without moving indiv
  assert.ok(target.clone().applyQuaternion(rotation).distanceTo(new THREE.Vector3(0,PLANET_RADIUS,0))<1e-8);
  const a=surfacePoint(15,20),b=surfacePoint(80,120),before=a.distanceTo(b);a.add(new THREE.Vector3(0,PLANET_RADIUS,0)).applyQuaternion(rotation);b.add(new THREE.Vector3(0,PLANET_RADIUS,0)).applyQuaternion(rotation);assert.ok(Math.abs(a.distanceTo(b)-before)<1e-8);
 });
+import {curvatureRadius} from './globeZoom.ts';
+test('zooming toward the ground smoothly flattens the sphere without moving its tangent point',()=>{
+ let previous=Infinity;
+ for(let altitude=90;altitude<=3000;altitude+=10){const radius=curvatureRadius(altitude);assert.ok(radius<=previous);assert.ok(radius>=2000&&radius<=40000);previous=radius;}
+ const close=curvatureRadius(90),far=curvatureRadius(1450);
+ assert.ok(Math.abs(surfacePoint(1000,0,0,close).y)<13);
+ assert.ok(Math.abs(surfacePoint(1000,0,0,far).y)>240);
+ for(const radius of [close,far]){assert.deepEqual(surfacePoint(0,0,0,radius).toArray(),[0,0,0]);const model=new THREE.Group(),origin={longitude:127,latitude:37.56};placeOnSurface(model,fromMeters(800,0,origin),origin,15,radius);assert.ok(Math.abs(model.position.clone().add(new THREE.Vector3(0,radius,0)).length()-radius-15)<1e-7);}
+});

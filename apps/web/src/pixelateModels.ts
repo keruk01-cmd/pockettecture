@@ -1,0 +1,26 @@
+﻿import * as THREE from 'three';
+import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
+import {elevationAt,type TerrainGrid} from './terrain.ts';
+import {fromMeters} from './planetGeometry.ts';
+import {urbanModel,type UrbanBuilding} from './urbanFabric.ts';
+import {wavePatternTexture} from './wavePattern.ts';
+export function studyMaterial(kind:'mountain'|'water',pattern:boolean,revision:1|2=2){
+ const material=new THREE.MeshStandardMaterial({color:kind==='water'?'#77b9cb':'#6fad91',roughness:1});material.userData.role=kind;
+ if(pattern){const texture=kind==='water'&&revision===2?wavePatternTexture():null;if(texture)material.userData.patternTexture=texture;
+ material.onBeforeCompile=shader=>{if(texture)shader.uniforms.wavePattern={value:texture};shader.vertexShader='varying vec3 studyPoint; varying vec3 studyNormal; varying float studyRidge; attribute float ridgeWeight;\n'+shader.vertexShader;shader.vertexShader=shader.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nstudyPoint=position;studyNormal=normal;studyRidge=ridgeWeight;');shader.fragmentShader='varying vec3 studyPoint; varying vec3 studyNormal; varying float studyRidge; uniform sampler2D wavePattern;\n'+shader.fragmentShader;
+ const previousWater=`float phase=studyPoint.y*.55+sin(studyPoint.x*.11)*1.6+sin(studyPoint.x*.047+.7)*.7;float wave=abs(sin(phase));float line=1.-smoothstep(.04,.04+max(fwidth(phase)*1.3,.065),wave);float distanceFade=1.-smoothstep(15.,35.,length(vViewPosition));diffuseColor.rgb=mix(diffuseColor.rgb,diffuseColor.rgb*.65+vec3(.25),line*.46*distanceFade);`;
+ const previousMountain=`float rock=smoothstep(.12,.3,1.-abs(studyNormal.y));diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.68,.68,.62),rock);`;
+ const water=`vec3 pattern=texture2D(wavePattern,studyPoint.xy/vec2(140.,95.)+.5).rgb;vec3 waterInk=vec3(.96,.98,1.);vec3 waterWash=diffuseColor.rgb*(.68+pattern.r*.55);float detail=1.-smoothstep(24.,40.,length(vViewPosition));diffuseColor.rgb=mix(waterWash,waterInk,pattern.b*.72*detail);`;
+ const mountain=`float rock=smoothstep(.12,.3,1.-abs(studyNormal.y));float grain=sin(studyPoint.x*2.1+studyPoint.z*.8)*sin(studyPoint.z*2.7-studyPoint.y*.5);vec3 granite=vec3(.68,.68,.62)+grain*.035;diffuseColor.rgb=mix(diffuseColor.rgb,granite,rock);`;
+ shader.fragmentShader=shader.fragmentShader.replace('#include <color_fragment>','#include <color_fragment>\n'+(revision===1?(kind==='water'?previousWater:previousMountain):(kind==='water'?water:mountain)));};material.customProgramCacheKey=()=>kind+'-pixelate-v'+revision;}
+ return material;
+}
+export function mountainStudy(grid:TerrainGrid,pattern:boolean,revision:1|2=2){const g=new THREE.PlaneGeometry(140,140,96,96);g.rotateX(-Math.PI/2);const p=g.getAttribute('position'),center={longitude:126.979,latitude:37.659},ridge=new Float32Array(p.count),at=(x:number,z:number)=>elevationAt(grid,fromMeters(x*50,z*50,center))/25;for(let i=0;i<p.count;i++){const x=p.getX(i),z=p.getZ(i),h=at(x,z);p.setY(i,h);ridge[i]=Math.max(0,h*4-at(x-1.5,z)-at(x+1.5,z)-at(x,z-1.5)-at(x,z+1.5));}g.setAttribute('ridgeWeight',new THREE.BufferAttribute(ridge,1));g.computeVertexNormals();const root=new THREE.Group(),mesh=new THREE.Mesh(g,studyMaterial('mountain',pattern,revision));mesh.receiveShadow=true;root.add(mesh);return root;}
+export function waterStudy(pattern:boolean,revision:1|2=2){const root=new THREE.Group(),geometry=new THREE.PlaneGeometry(140,95,1,1);geometry.setAttribute('ridgeWeight',new THREE.Float32BufferAttribute([0,0,0,0],1));const mesh=new THREE.Mesh(geometry,studyMaterial('water',pattern,revision));mesh.rotation.x=-Math.PI/2;mesh.receiveShadow=true;root.add(mesh);return root;}
+export function villaStudy(detail:boolean){const b:UrbanBuilding={longitude:127,latitude:37.56,key:'villa-study',width:13,depth:10,height:14,minHeight:0,angle:0,type:'lowrise',heightSource:'estimated',color:'#b78470'},root=urbanModel(b,true),material=new THREE.MeshStandardMaterial({color:'#52656a',roughness:1});
+ for(let level=0;level<4;level++)for(let x=-4.2;x<=4.3;x+=2.8){const mesh=new THREE.Mesh(detail?new THREE.BoxGeometry(1.4,1.7,.12):new THREE.PlaneGeometry(1.4,1.7),material);mesh.position.set(x,2+level*3.1,5.02);root.add(mesh);}
+ if(detail)return root;
+ const geometries:THREE.BufferGeometry[]=[];root.updateMatrixWorld(true);root.traverse(o=>{if(o instanceof THREE.Mesh){const g=o.geometry.index?o.geometry.toNonIndexed():o.geometry.clone();g.applyMatrix4(o.matrixWorld);const color=(o.material as THREE.MeshStandardMaterial).color,colors=new Float32Array(g.getAttribute('position').count*3);for(let i=0;i<colors.length;i+=3)colors.set([color.r,color.g,color.b],i);g.setAttribute('color',new THREE.BufferAttribute(colors,3));geometries.push(g);}});
+ const merged=mergeGeometries(geometries),result=new THREE.Group();geometries.forEach(g=>g.dispose());releaseStudy(root);const mesh=new THREE.Mesh(merged,new THREE.MeshLambertMaterial({vertexColors:true}));mesh.castShadow=mesh.receiveShadow=true;result.add(mesh);return result;
+}
+export function releaseStudy(root:THREE.Object3D){const materials=new Set<THREE.Material>();root.traverse(o=>{if(o instanceof THREE.Mesh){o.geometry.dispose();for(const m of Array.isArray(o.material)?o.material:[o.material])materials.add(m);}});materials.forEach(m=>{m.userData.patternTexture?.dispose();m.dispose();});}

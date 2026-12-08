@@ -1,3 +1,4 @@
+import {PIXELATE_PRESETS} from './pixelateStyle.ts';
 import * as THREE from 'three';
 export function cloudLayout(seed=75619){
  const random=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296;};
@@ -18,8 +19,11 @@ export function cloudGeometry(){
 }
 export function skyPalette(altitude:number,cloud:number){
  const day=THREE.MathUtils.smoothstep(altitude,-.14,.22),dusk=(1-THREE.MathUtils.smoothstep(Math.abs(altitude),.02,.24))*(1-cloud*.75);
- const top=new THREE.Color('#354b78').lerp(new THREE.Color('#639fb7'),day),horizon=new THREE.Color('#7f91b5').lerp(new THREE.Color('#d5e3c8'),day);
+ const top=new THREE.Color(PIXELATE_PRESETS.night.sky).lerp(new THREE.Color(PIXELATE_PRESETS.daylight.sky),day),horizon=new THREE.Color(PIXELATE_PRESETS.night.far).lerp(new THREE.Color(PIXELATE_PRESETS.daylight.far),day);
  top.lerp(new THREE.Color('#696887'),dusk*.35);horizon.lerp(new THREE.Color('#f6ba8c'),dusk*.75);
- top.lerp(new THREE.Color(day>.5?'#8aabb7':'#293650'),cloud*.38);horizon.lerp(new THREE.Color(day>.5?'#c2cfc7':'#505a75'),cloud*.3);
+ top.lerp(new THREE.Color('#293650').lerp(new THREE.Color('#A0B3BC'),day),cloud*.38);horizon.lerp(new THREE.Color('#505a75').lerp(new THREE.Color('#CDD8D0'),day),cloud*.3);
  return {day,dusk,top,horizon,light:new THREE.Color('#c5dcff').lerp(new THREE.Color('#fff1c5'),day).lerp(new THREE.Color('#ffc88e'),dusk*.55),ambient:new THREE.Color('#b2c8e9').lerp(new THREE.Color('#e1efd9'),day),ground:new THREE.Color('#7887a6').lerp(new THREE.Color('#84996e'),day),cloud:new THREE.Color('#b5c6e2').lerp(new THREE.Color('#fff9ed'),day).lerp(new THREE.Color('#f4c2a7'),dusk*.3)};
 }
+
+// Screen-space right -> upper center -> left, counterclockwise.
+export function celestialArc(progress:number){const angle=THREE.MathUtils.clamp(progress,0,1)*Math.PI;return {x:.8*Math.cos(angle),y:-.55+1.25*Math.sin(angle)};}

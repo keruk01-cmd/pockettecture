@@ -1,0 +1,5 @@
+﻿import fs from 'node:fs';import {createHash} from 'node:crypto';
+const rows=JSON.parse(fs.readFileSync('.local/corearc-deployment-assets.json'));
+const paths=['/pockettecture','/pockettecture/dev/buildings','/pockettecture/dev/pixelate',...rows.filter(r=>r.path.includes('/assets/')||r.path.endsWith('/manifest.json')||r.path.endsWith('/locations.json')||r.path.endsWith('seoul-elevation.json')||r.path.includes('/mobile/')||r.path.endsWith('PT-007_DDP_v04.png')).map(r=>r.path)];
+const results=[];let failed=false;for(const p of paths){const r=await fetch('https://corearc.kr'+p),body=Buffer.from(await r.arrayBuffer()),expected=rows.find(x=>x.path===p),hash=createHash('sha256').update(body).digest('hex'),ok=r.ok&&(!expected||hash===expected.sha256);results.push({path:p,status:r.status,ok,bytes:body.length,encoding:r.headers.get('content-encoding')});if(!ok)failed=true;}
+fs.writeFileSync('.local/corearc-public-verification.json',JSON.stringify({time:new Date().toISOString(),results},null,2));console.log(JSON.stringify({checked:results.length,failed:results.filter(r=>!r.ok)}));if(failed)process.exitCode=1;

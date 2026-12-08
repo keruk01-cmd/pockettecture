@@ -8,7 +8,7 @@ const dome=cells('PT-065');for(let x=-35;x<=35;x+=5)for(let z=-25;z<=25;z+=5)ass
 const moa=cells('PT-082');assert.ok(moa.some(c=>c.x===0&&c.z===0&&c.y===15),'Central support missing');assert.ok(!moa.some(c=>c.x===20&&c.z===20&&c.y===15),'Cantilever undercroft filled');
 const city=cells('PT-006');assert.ok(city.some(c=>c.y>47),'City Hall rolled crown missing');assert.ok(city.some(c=>c.z>=25&&c.y>40),'City Hall projecting upper facade missing');
 const nakwon=cells('PT-179');assert.ok(!nakwon.some(c=>Math.abs(c.x)<8&&c.y>=5&&c.y<12),'Nakwon through-road blocked');
-for(const m of batch){assert.equal(m.revision,['PT-002','PT-110'].includes(m.id)?2:3);assert.ok(m.sources.every(s=>s.startsWith('https://')));for(const view of m.views)assert.ok(fs.existsSync(base+view));}
+for(const m of batch){assert.equal(m.revision,m.id==='PT-007'?4:['PT-002','PT-110'].includes(m.id)?2:3);assert.ok(m.sources.every(s=>s.startsWith('https://')));for(const view of m.views)assert.ok(fs.existsSync(base+view));}
 const occupied=id=>new Set(cells(id).map(c=>`${c.x},${c.y},${c.z}`));
 const amore=occupied('PT-110');for(const point of [[0,57,37],[-37,32,0],[0,40,-37]])assert.ok(!amore.has(point.join(',')),'Amore three facade openings must remain clear');assert.ok(!amore.has('0,66,0'),'Amore central court blocked');
 const citySide=city.filter(c=>c.x===55&&c.z< -10&&c.y>8&&c.y<40);assert.ok(citySide.filter(c=>['#a5aaa9','#c8cbc6','#e0e0d8'].includes(c.color)).length/citySide.length>.9,'City Hall rear side must be opaque gray while the narrow front return remains glazed');

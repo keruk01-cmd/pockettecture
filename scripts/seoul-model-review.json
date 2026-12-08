@@ -1,0 +1,4001 @@
+[
+  {
+    "priority": 1,
+    "id": "PT-255",
+    "name": "성수동 헤이그라운드 성수시작점",
+    "category": "동일 형상",
+    "matches": [
+      "PT-300",
+      "PT-366",
+      "PT-495",
+      "PT-519",
+      "PT-531"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-300",
+    "name": "봉화산 옹기테마공원 옹기체험장",
+    "category": "동일 형상",
+    "matches": [
+      "PT-255",
+      "PT-366",
+      "PT-495",
+      "PT-519",
+      "PT-531"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-366",
+    "name": "노원구 상계보건지소 건물",
+    "category": "동일 형상",
+    "matches": [
+      "PT-255",
+      "PT-300",
+      "PT-495",
+      "PT-519",
+      "PT-531"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-495",
+    "name": "관악청소년센터",
+    "category": "동일 형상",
+    "matches": [
+      "PT-255",
+      "PT-300",
+      "PT-366",
+      "PT-519",
+      "PT-531"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-519",
+    "name": "수서역 SRT 역사",
+    "category": "동일 형상",
+    "matches": [
+      "PT-255",
+      "PT-300",
+      "PT-366",
+      "PT-495",
+      "PT-531"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-531",
+    "name": "강동청소년센터",
+    "category": "동일 형상",
+    "matches": [
+      "PT-255",
+      "PT-300",
+      "PT-366",
+      "PT-495",
+      "PT-519"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-254",
+    "name": "숙명여자대학교 순헌관",
+    "category": "동일 형상",
+    "matches": [
+      "PT-336",
+      "PT-343",
+      "PT-395",
+      "PT-400"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-271",
+    "name": "광진구청 신청사",
+    "category": "동일 형상",
+    "matches": [
+      "PT-402",
+      "PT-425",
+      "PT-477",
+      "PT-515"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-313",
+    "name": "동부시장 대표 상가동",
+    "category": "동일 형상",
+    "matches": [
+      "PT-397",
+      "PT-406",
+      "PT-486",
+      "PT-501"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-336",
+    "name": "성신여자대학교 운정그린캠퍼스 본관",
+    "category": "동일 형상",
+    "matches": [
+      "PT-254",
+      "PT-343",
+      "PT-395",
+      "PT-400"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-343",
+    "name": "서울사이버대학교 본관",
+    "category": "동일 형상",
+    "matches": [
+      "PT-254",
+      "PT-336",
+      "PT-395",
+      "PT-400"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-395",
+    "name": "서울여자간호대학교 본관",
+    "category": "동일 형상",
+    "matches": [
+      "PT-254",
+      "PT-336",
+      "PT-343",
+      "PT-400"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-397",
+    "name": "모래내시장 대표 상가동",
+    "category": "동일 형상",
+    "matches": [
+      "PT-313",
+      "PT-406",
+      "PT-486",
+      "PT-501"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-398",
+    "name": "북아현 e편한세상 신촌 대표 주동",
+    "category": "동일 형상",
+    "matches": [
+      "PT-433",
+      "PT-446",
+      "PT-461",
+      "PT-510"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-400",
+    "name": "명지대학교 인문캠퍼스 본관",
+    "category": "동일 형상",
+    "matches": [
+      "PT-254",
+      "PT-336",
+      "PT-343",
+      "PT-395"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-402",
+    "name": "마포구청",
+    "category": "동일 형상",
+    "matches": [
+      "PT-271",
+      "PT-425",
+      "PT-477",
+      "PT-515"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-406",
+    "name": "망원시장 대표 상가동",
+    "category": "동일 형상",
+    "matches": [
+      "PT-313",
+      "PT-397",
+      "PT-486",
+      "PT-501"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-425",
+    "name": "강서구청 본관",
+    "category": "동일 형상",
+    "matches": [
+      "PT-271",
+      "PT-402",
+      "PT-477",
+      "PT-515"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-433",
+    "name": "방화 2단지 대표 주동",
+    "category": "동일 형상",
+    "matches": [
+      "PT-398",
+      "PT-446",
+      "PT-461",
+      "PT-510"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-446",
+    "name": "신도림 대림1차 대표 주동",
+    "category": "동일 형상",
+    "matches": [
+      "PT-398",
+      "PT-433",
+      "PT-461",
+      "PT-510"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-461",
+    "name": "시흥 벽산1단지 대표 주동",
+    "category": "동일 형상",
+    "matches": [
+      "PT-398",
+      "PT-433",
+      "PT-446",
+      "PT-510"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-477",
+    "name": "동작구청 신청사",
+    "category": "동일 형상",
+    "matches": [
+      "PT-271",
+      "PT-402",
+      "PT-425",
+      "PT-515"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-486",
+    "name": "남성사계시장 대표 상가동",
+    "category": "동일 형상",
+    "matches": [
+      "PT-313",
+      "PT-397",
+      "PT-406",
+      "PT-501"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-501",
+    "name": "신원시장 대표 상가동",
+    "category": "동일 형상",
+    "matches": [
+      "PT-313",
+      "PT-397",
+      "PT-406",
+      "PT-486"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-510",
+    "name": "방배 삼호1차 대표 주동",
+    "category": "동일 형상",
+    "matches": [
+      "PT-398",
+      "PT-433",
+      "PT-446",
+      "PT-461"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-515",
+    "name": "강남구청",
+    "category": "동일 형상",
+    "matches": [
+      "PT-271",
+      "PT-402",
+      "PT-425",
+      "PT-477"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-253",
+    "name": "왜고개성지 성당",
+    "category": "동일 형상",
+    "matches": [
+      "PT-327",
+      "PT-399",
+      "PT-502"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-267",
+    "name": "성수 SK V1센터 I",
+    "category": "동일 형상",
+    "matches": [
+      "PT-311",
+      "PT-435",
+      "PT-475"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-311",
+    "name": "신내역 금강펜테리움 센트럴파크 지식산업센터(정식 명칭 확인)",
+    "category": "동일 형상",
+    "matches": [
+      "PT-267",
+      "PT-435",
+      "PT-475"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-327",
+    "name": "돈암동성당",
+    "category": "동일 형상",
+    "matches": [
+      "PT-253",
+      "PT-399",
+      "PT-502"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-350",
+    "name": "창동 하나로마트 본점 건물",
+    "category": "동일 형상",
+    "matches": [
+      "PT-415",
+      "PT-482",
+      "PT-542"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-399",
+    "name": "홍제동성당",
+    "category": "동일 형상",
+    "matches": [
+      "PT-253",
+      "PT-327",
+      "PT-502"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-415",
+    "name": "이마트 목동점 건물",
+    "category": "동일 형상",
+    "matches": [
+      "PT-350",
+      "PT-482",
+      "PT-542"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-435",
+    "name": "LG사이언스파크 E동 대표 연구동",
+    "category": "동일 형상",
+    "matches": [
+      "PT-267",
+      "PT-311",
+      "PT-475"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-475",
+    "name": "여의도 한국수출입은행 본점",
+    "category": "동일 형상",
+    "matches": [
+      "PT-267",
+      "PT-311",
+      "PT-435"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-482",
+    "name": "이마트 이수점 건물",
+    "category": "동일 형상",
+    "matches": [
+      "PT-350",
+      "PT-415",
+      "PT-542"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-502",
+    "name": "삼성산 성지 성당",
+    "category": "동일 형상",
+    "matches": [
+      "PT-253",
+      "PT-327",
+      "PT-399"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-542",
+    "name": "고덕비즈밸리 이케아 강동점 건물",
+    "category": "동일 형상",
+    "matches": [
+      "PT-350",
+      "PT-415",
+      "PT-482"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-328",
+    "name": "국립4·19민주묘지 기념관",
+    "category": "동일 형상",
+    "matches": [
+      "PT-359",
+      "PT-487"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-359",
+    "name": "육군사관학교 육군박물관",
+    "category": "동일 형상",
+    "matches": [
+      "PT-328",
+      "PT-487"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-487",
+    "name": "중앙대학교 100주년기념관",
+    "category": "동일 형상",
+    "matches": [
+      "PT-328",
+      "PT-359"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-265",
+    "name": "서울숲 디타워",
+    "category": "동일 형상",
+    "matches": [
+      "PT-293"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-293",
+    "name": "청량리역 롯데캐슬 SKY-L65 섹션오피스 건물",
+    "category": "동일 형상",
+    "matches": [
+      "PT-265"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-317",
+    "name": "한국가구박물관 대표 한옥",
+    "category": "동일 형상",
+    "matches": [
+      "PT-436"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-423",
+    "name": "목동고등학교 본관",
+    "category": "동일 형상",
+    "matches": [
+      "PT-540"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-436",
+    "name": "개화산 약사사 대웅전",
+    "category": "동일 형상",
+    "matches": [
+      "PT-317"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-540",
+    "name": "한영외국어고등학교 본관",
+    "category": "동일 형상",
+    "matches": [
+      "PT-423"
+    ]
+  },
+  {
+    "priority": 1,
+    "id": "PT-262",
+    "name": "성동 청년 1인주택(2025 서울건축상)",
+    "category": "유형 모델",
+    "matches": []
+  },
+  {
+    "priority": 1,
+    "id": "PT-354",
+    "name": "창동 주공3단지 대표 주동",
+    "category": "유형 모델",
+    "matches": []
+  },
+  {
+    "priority": 1,
+    "id": "PT-427",
+    "name": "강서기적의도서관",
+    "category": "유형 모델",
+    "matches": []
+  },
+  {
+    "priority": 1,
+    "id": "PT-437",
+    "name": "김포공항 국내선 터미널",
+    "category": "유형 모델",
+    "matches": []
+  },
+  {
+    "priority": 1,
+    "id": "PT-471",
+    "name": "대선제분 영등포공장 대표 건물",
+    "category": "유형 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-244",
+    "name": "용산철도고등학교 본관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-245",
+    "name": "용산역 역사",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-246",
+    "name": "용산공예관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-248",
+    "name": "용산구청 종합행정타운",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-249",
+    "name": "이촌 한강맨션 대표 주동(재건축 상태 확인)",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-250",
+    "name": "한남더힐 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-251",
+    "name": "LS용산타워",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-252",
+    "name": "용산 전자랜드 본관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-256",
+    "name": "성동구청",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-257",
+    "name": "성수동 서울숲 코오롱디지털타워 1차",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-258",
+    "name": "성동구민종합체육센터",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-260",
+    "name": "옥정초등학교 본관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-261",
+    "name": "서울숲 트리마제 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-263",
+    "name": "성수동 에스팩토리 A동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-264",
+    "name": "마장축산물시장 대표 상가동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-266",
+    "name": "한양대학교 역사관(옛 본관)",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-268",
+    "name": "왕십리역 민자역사",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-269",
+    "name": "건국대학교 상허기념도서관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-270",
+    "name": "세종대학교 광개토관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-272",
+    "name": "자양한강도서관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-273",
+    "name": "아차산숲속도서관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-274",
+    "name": "자양동 동서울우편집중국 건물",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-275",
+    "name": "중곡문화체육센터",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-277",
+    "name": "광장 현대파크빌 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-279",
+    "name": "자양 더샵스타시티 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-280",
+    "name": "강변 테크노마트",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-281",
+    "name": "광장동성당",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-282",
+    "name": "동서울종합터미널",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-283",
+    "name": "서울시립대학교 본관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-286",
+    "name": "동대문구정보화도서관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-287",
+    "name": "한국외국어대학교 서울캠퍼스 본관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-288",
+    "name": "장안동 바우하우스 쇼핑몰 건물(현존·용도 확인)",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-289",
+    "name": "동대문구청",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-290",
+    "name": "동대문구민체육센터",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-291",
+    "name": "이문체육문화센터",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-292",
+    "name": "답십리 래미안위브 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-294",
+    "name": "휘경 SK뷰 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-295",
+    "name": "경동시장 본관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-296",
+    "name": "롯데백화점 청량리점",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-297",
+    "name": "전농동성당",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-298",
+    "name": "청량리역 역사",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-301",
+    "name": "중랑구청",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-302",
+    "name": "중랑구민체육센터",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-303",
+    "name": "중랑문화체육관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-304",
+    "name": "신내노인종합복지관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-305",
+    "name": "중랑구립정보도서관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-306",
+    "name": "중랑숲어린이도서관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-307",
+    "name": "상봉동 이마트 상봉점 건물(현존·용도 확인)",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-308",
+    "name": "서울의료원 본관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-309",
+    "name": "신내 6단지 동성아파트 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-310",
+    "name": "홈플러스 면목점 건물",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-312",
+    "name": "코스트코 상봉점",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-314",
+    "name": "서일대학교 배양관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-315",
+    "name": "망우동성당",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-316",
+    "name": "상봉역 역사",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-318",
+    "name": "성북구청",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-319",
+    "name": "성북정보도서관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-320",
+    "name": "아리랑시네센터",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-321",
+    "name": "성신여자대학교 수정관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-322",
+    "name": "길음 뉴타운 8단지 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-323",
+    "name": "동덕여자대학교 본관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-324",
+    "name": "현대백화점 미아점 건물",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-325",
+    "name": "국민대학교 본부관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-326",
+    "name": "한성대학교 상상관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-330",
+    "name": "강북구청 본관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-331",
+    "name": "강북웰빙스포츠센터",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-332",
+    "name": "강북청소년센터",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-333",
+    "name": "강북문화예술회관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-334",
+    "name": "강북구 보건소 본관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-335",
+    "name": "수유역 강북구 우체국 건물",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-337",
+    "name": "강북구 미아동 복합청사(미아문화정보도서관 건물)",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-338",
+    "name": "미아 SK북한산시티 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-339",
+    "name": "번동 주공3단지 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-340",
+    "name": "수유시장 대표 상가동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-341",
+    "name": "롯데백화점 미아점",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-344",
+    "name": "김수영문학관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-346",
+    "name": "도봉산 광륜사 대웅전",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-347",
+    "name": "도봉구청",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-348",
+    "name": "창동문화체육센터",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-349",
+    "name": "도봉구민회관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-351",
+    "name": "쌍문채움도서관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-352",
+    "name": "둘리뮤지엄",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-353",
+    "name": "도봉우체국 건물",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-355",
+    "name": "방학 신동아1단지 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-356",
+    "name": "방학동 홈플러스 방학점 건물",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-357",
+    "name": "덕성여자대학교 대강의동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-358",
+    "name": "도봉산역 역사",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-360",
+    "name": "태릉선수촌 태릉국제스케이트장",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-361",
+    "name": "노원구청",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-362",
+    "name": "노원구민체육센터",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-363",
+    "name": "노원문화예술회관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-364",
+    "name": "노원정보도서관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-365",
+    "name": "인덕대학교 인관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-367",
+    "name": "노원우체국 건물",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-368",
+    "name": "상계 주공7단지 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-370",
+    "name": "이마트 월계점 건물",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-372",
+    "name": "서울과학기술대학교 다산관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-373",
+    "name": "광운대학교 80주년기념관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-374",
+    "name": "수락산 학림사 대웅전",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-375",
+    "name": "삼각산금암미술관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-376",
+    "name": "은평구청",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-377",
+    "name": "은평구민체육센터",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-378",
+    "name": "은평청소년센터",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-379",
+    "name": "은평문화예술회관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-380",
+    "name": "이마트 은평점 건물",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-381",
+    "name": "은뜨락도서관 건물",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-382",
+    "name": "내를건너서숲으로도서관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-383",
+    "name": "은평뉴타운 상림마을 8단지 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-384",
+    "name": "서울특별시 서북병원 본관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-385",
+    "name": "수색 DMC 롯데캐슬 더 퍼스트 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-386",
+    "name": "롯데몰 은평점",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-387",
+    "name": "한국환경산업기술원 본관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-388",
+    "name": "응암동성당",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-389",
+    "name": "연세대학교 스팀슨관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-391",
+    "name": "서대문구청",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-392",
+    "name": "서대문문화체육회관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-393",
+    "name": "서대문구 충정로 동아일보 충정로사옥",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-394",
+    "name": "서대문자연사박물관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-396",
+    "name": "홍제 현대아파트 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-401",
+    "name": "상암 누리꿈스퀘어 비즈니스타워",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-403",
+    "name": "마포아트센터",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-404",
+    "name": "마포 래미안푸르지오 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-405",
+    "name": "상암 DMC 첨단산업센터 본관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-407",
+    "name": "서강대학교 본관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-408",
+    "name": "목동종합운동장 주경기장",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-409",
+    "name": "서서울예술교육센터",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-410",
+    "name": "양천구청",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-411",
+    "name": "양천구민체육센터",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-412",
+    "name": "신월문화체육센터",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-413",
+    "name": "목동문화체육센터",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-414",
+    "name": "서울특별시 서남병원 본관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-416",
+    "name": "양천문화회관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-417",
+    "name": "목동 신시가지 7단지 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-418",
+    "name": "신월 시영아파트 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-419",
+    "name": "신정 이펜하우스 1단지 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-421",
+    "name": "SBS 목동방송센터",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-422",
+    "name": "신정동성당",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-426",
+    "name": "강서구민올림픽체육센터",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-428",
+    "name": "강서구 등촌3동 주민센터",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-429",
+    "name": "마곡 롯데중앙연구소 본관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-430",
+    "name": "마곡 LG CNS 본사 건물(동 식별 확인)",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-431",
+    "name": "홈플러스 가양점 건물",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-432",
+    "name": "마곡엠밸리 7단지 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-434",
+    "name": "NC백화점 강서점",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-438",
+    "name": "구로 글마루한옥어린이도서관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-439",
+    "name": "구로구청",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-440",
+    "name": "구로구민체육센터",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-441",
+    "name": "구로청소년센터",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-442",
+    "name": "궁동종합사회복지관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-443",
+    "name": "구로 지밸리비즈플라자",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-444",
+    "name": "동양미래대학교 본관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-445",
+    "name": "구로 대륭포스트타워 1차",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-447",
+    "name": "천왕 이펜하우스 3단지 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-449",
+    "name": "현대백화점 디큐브시티 건물",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-450",
+    "name": "구로 에이스하이엔드타워1차",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-451",
+    "name": "오류동성당",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-452",
+    "name": "신도림역 역사",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-453",
+    "name": "금천구청 종합청사(금나래아트홀 포함)",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-454",
+    "name": "금천구민문화체육센터",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-455",
+    "name": "금천청소년센터",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-456",
+    "name": "금천노인종합복지관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-457",
+    "name": "독산도서관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-458",
+    "name": "가산 우림라이온스밸리 A동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-459",
+    "name": "가산 대륭포스트타워 6차",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-460",
+    "name": "독산 롯데캐슬 골드파크1차 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-463",
+    "name": "마리오아울렛 1관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-464",
+    "name": "가산 에이스하이엔드타워3차",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-465",
+    "name": "가산 대륭테크노타운 12차",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-466",
+    "name": "시흥동성당",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-467",
+    "name": "금천구청역 역사",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-468",
+    "name": "영등포구청 본관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-469",
+    "name": "영등포아트홀",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-470",
+    "name": "선유도서관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-472",
+    "name": "당산 삼성래미안 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-473",
+    "name": "신길 보라매 SK뷰 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-474",
+    "name": "여의도 한국거래소 서울사옥",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-476",
+    "name": "숭실대학교 한국기독교박물관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-478",
+    "name": "동작구민체육센터",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-479",
+    "name": "흑석체육센터",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-480",
+    "name": "사당종합체육관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-481",
+    "name": "숭실대학교 베어드홀",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-483",
+    "name": "흑석 아크로리버하임 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-484",
+    "name": "상도 더샵 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-485",
+    "name": "사당 우성2단지 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-488",
+    "name": "흑석동성당",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-489",
+    "name": "노량진역 역사",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-490",
+    "name": "서울대학교 규장각한국학연구원",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-491",
+    "name": "서울대학교 수의과대학 본관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-492",
+    "name": "관악구청",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-493",
+    "name": "관악구민종합체육센터",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-494",
+    "name": "신림체육센터",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-496",
+    "name": "관악중앙도서관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-497",
+    "name": "관악구 삼성동 주민센터 건물",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-498",
+    "name": "봉천 관악드림타운 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-499",
+    "name": "신림 푸르지오1차 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-500",
+    "name": "낙성대 현대아파트 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-503",
+    "name": "서울대학교 중앙도서관 본관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-505",
+    "name": "서초구청",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-506",
+    "name": "서초구립반포도서관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-507",
+    "name": "서초구립양재도서관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-508",
+    "name": "내곡동 주민센터 건물",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-509",
+    "name": "반포 래미안퍼스티지 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-511",
+    "name": "서초 네이처힐 3단지 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-513",
+    "name": "방배동성당",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-514",
+    "name": "밀알학교 본관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-516",
+    "name": "개포 래미안블레스티지 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-517",
+    "name": "수서 까치마을아파트 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-518",
+    "name": "현대백화점 무역센터점",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-521",
+    "name": "송파구청",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-522",
+    "name": "잠실 주공5단지 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-523",
+    "name": "문정 올림픽훼밀리타운 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-524",
+    "name": "위례 송파꿈에그린 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-525",
+    "name": "문정 현대지식산업센터",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-526",
+    "name": "오금동성당",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-527",
+    "name": "서울 암사동 유적 전시관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-528",
+    "name": "강동구청",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-529",
+    "name": "온조대왕문화체육관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-530",
+    "name": "강동구민회관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-532",
+    "name": "강동구립 해공도서관",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-533",
+    "name": "성내동 JYP엔터테인먼트 사옥 건물(현존·용도 확인)",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-535",
+    "name": "명일동 이마트 명일점 건물(현존 확인)",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-536",
+    "name": "e편한세상 고덕 어반브릿지 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-537",
+    "name": "강일 리버파크 3단지 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-538",
+    "name": "둔촌 올림픽파크포레온 대표 주동",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 2,
+    "id": "PT-541",
+    "name": "명일동성당",
+    "category": "외곽선 모델",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-001",
+    "name": "경복궁 경회루",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-002",
+    "name": "종묘 정전",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-003",
+    "name": "창덕궁 인정전",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-004",
+    "name": "세종문화회관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-005",
+    "name": "서울도서관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-006",
+    "name": "서울시청 신청사",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-007",
+    "name": "동대문디자인플라자(DDP)",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-008",
+    "name": "서소문성지 역사박물관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-009",
+    "name": "국립중앙박물관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-010",
+    "name": "문화역서울284",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-011",
+    "name": "전쟁기념관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-012",
+    "name": "백범김구기념관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-013",
+    "name": "수도박물관 옛 완속여과지",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-014",
+    "name": "서울새활용플라자",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-015",
+    "name": "서울하수도과학관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-016",
+    "name": "성수문화복지회관(성수아트홀)",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-017",
+    "name": "이화여자대학교 ECC",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-018",
+    "name": "서대문형무소역사관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-019",
+    "name": "독립문",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-020",
+    "name": "국립대한민국임시정부기념관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-021",
+    "name": "문화비축기지 T6",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-022",
+    "name": "서울월드컵경기장",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-023",
+    "name": "마포중앙도서관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-024",
+    "name": "남산서울타워",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-025",
+    "name": "서울상상나라",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-026",
+    "name": "유니버설아트센터",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-027",
+    "name": "광진정보도서관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-028",
+    "name": "롯데월드타워",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-029",
+    "name": "서울한방진흥센터",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-030",
+    "name": "선농단역사문화관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-031",
+    "name": "배봉산 숲속도서관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-032",
+    "name": "광화문",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-033",
+    "name": "중랑망우공간",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-034",
+    "name": "양원숲속도서관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-035",
+    "name": "숭례문",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-036",
+    "name": "파크원·더현대 서울",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-037",
+    "name": "성북선잠박물관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-038",
+    "name": "성북구립 최만린미술관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-039",
+    "name": "심우장",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-040",
+    "name": "길상사 극락전",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-041",
+    "name": "근현대사기념관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-042",
+    "name": "국립4·19민주묘지 유영봉안소",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-043",
+    "name": "윤극영 가옥",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-044",
+    "name": "북서울꿈의숲 전망대",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-045",
+    "name": "서울로봇인공지능과학관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-046",
+    "name": "서울시립 사진미술관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-047",
+    "name": "평화문화진지",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-048",
+    "name": "함석헌기념관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-049",
+    "name": "서울시립 북서울미술관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-050",
+    "name": "서울시립과학관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-051",
+    "name": "옛 화랑대역",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-052",
+    "name": "흥인지문",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-053",
+    "name": "구산동도서관마을",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-054",
+    "name": "은평역사한옥박물관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-055",
+    "name": "은평구립도서관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-056",
+    "name": "진관사 대웅전",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-057",
+    "name": "양천공원 책쉼터",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-058",
+    "name": "양천중앙도서관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-059",
+    "name": "목동아이스링크",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-060",
+    "name": "덕수궁 석조전",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-061",
+    "name": "서울식물원 주제원 온실",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-062",
+    "name": "겸재정선미술관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-063",
+    "name": "허준박물관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-064",
+    "name": "국립항공박물관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-065",
+    "name": "고척스카이돔",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-066",
+    "name": "구로기적의도서관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-067",
+    "name": "구로아트밸리 예술극장",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-068",
+    "name": "국립현대미술관 서울",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-069",
+    "name": "서울시립 서서울미술관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-070",
+    "name": "금천예술공장",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-071",
+    "name": "금천구청·금나래아트홀",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-072",
+    "name": "금천뮤지컬센터",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-073",
+    "name": "국회의사당 본관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-074",
+    "name": "선유도공원 이야기관과 옛 정수장",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-075",
+    "name": "문래예술공장",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-076",
+    "name": "여의도 샛강다리",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-077",
+    "name": "국립서울현충원 현충문",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-078",
+    "name": "김영삼도서관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-079",
+    "name": "까망돌도서관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-080",
+    "name": "사육신역사관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-081",
+    "name": "서울시립 남서울미술관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-082",
+    "name": "서울대학교 미술관 MoA",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-083",
+    "name": "서울대학교 정문",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-084",
+    "name": "관악아트홀",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-085",
+    "name": "예술의전당 오페라하우스",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-086",
+    "name": "국립국악원 예악당",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-087",
+    "name": "국립중앙도서관 본관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-088",
+    "name": "매헌윤봉길의사기념관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-089",
+    "name": "선릉 정자각",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-090",
+    "name": "못골한옥어린이도서관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-091",
+    "name": "도산안창호기념관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-092",
+    "name": "서울무역전시장(SETEC)",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-093",
+    "name": "올림픽공원 평화의문",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-094",
+    "name": "서울올림픽주경기장",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-095",
+    "name": "한성백제박물관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-096",
+    "name": "송파책박물관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-097",
+    "name": "서울 암사동 유적 복원 움집",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-098",
+    "name": "강동아트센터",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-099",
+    "name": "서울도시건축전시관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-100",
+    "name": "63빌딩·퐁피두센터 한화",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-101",
+    "name": "삼일빌딩",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-102",
+    "name": "종로타워",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-103",
+    "name": "교보생명 광화문사옥",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-104",
+    "name": "SK서린빌딩",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-105",
+    "name": "서울파이낸스센터",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-106",
+    "name": "포스코센터",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-107",
+    "name": "트레이드타워",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-108",
+    "name": "강남 교보타워",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-109",
+    "name": "GT타워",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-110",
+    "name": "아모레퍼시픽 본사",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-111",
+    "name": "여의도 IFC 서울",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-112",
+    "name": "경복궁 근정전",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-113",
+    "name": "경복궁 향원정과 취향교",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-114",
+    "name": "창덕궁 돈화문",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-115",
+    "name": "창덕궁 부용정과 부용지",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-116",
+    "name": "창덕궁 낙선재",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-117",
+    "name": "창경궁 명정전",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-118",
+    "name": "창경궁 대온실",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-119",
+    "name": "덕수궁 중화전",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-120",
+    "name": "덕수궁 정관헌",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-121",
+    "name": "경희궁 숭정전",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-122",
+    "name": "숙정문과 한양도성",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-123",
+    "name": "보신각",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-124",
+    "name": "성균관 명륜당",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-125",
+    "name": "한국은행 화폐박물관 본관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-126",
+    "name": "서울중앙우체국 포스트타워",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-127",
+    "name": "서울특별시의회 본관·옛 부민관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-128",
+    "name": "서울시립미술관 서소문본관·옛 대법원 청사 전면",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-129",
+    "name": "국립현대미술관 덕수궁관·석조전 서관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-130",
+    "name": "덕수궁 중명전",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-131",
+    "name": "옛 러시아공사관 탑",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-132",
+    "name": "환구단 황궁우",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-133",
+    "name": "정동제일교회 벧엘예배당",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-134",
+    "name": "대한성공회 서울주교좌성당",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-135",
+    "name": "명동대성당",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-136",
+    "name": "구세군 중앙회관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-137",
+    "name": "배재학당역사박물관·옛 동관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-138",
+    "name": "이화박물관·이화학당 심슨기념관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-139",
+    "name": "서울공예박물관·옛 풍문여고 교사군",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-140",
+    "name": "서울교육박물관·옛 경기고 교사",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-141",
+    "name": "경교장",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-142",
+    "name": "공간사옥·아라리오뮤지엄 인 스페이스",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-143",
+    "name": "아르코미술관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-144",
+    "name": "아르코예술극장",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-145",
+    "name": "경동교회",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-146",
+    "name": "불광동성당",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-147",
+    "name": "절두산순교성지 성당·박물관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-148",
+    "name": "양재동성당",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-149",
+    "name": "웰콤시티",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-150",
+    "name": "쌈지길",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-151",
+    "name": "서울대학교 관정도서관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-152",
+    "name": "리움미술관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-153",
+    "name": "송은",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-154",
+    "name": "국제갤러리 K3",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-155",
+    "name": "부띠크모나코",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-156",
+    "name": "어반하이브",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-157",
+    "name": "청담 하우스 오브 디올",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-158",
+    "name": "성수연방",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-159",
+    "name": "현대카드 디자인 라이브러리",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-160",
+    "name": "국립민속박물관 경복궁 본관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-161",
+    "name": "대한민국역사박물관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-162",
+    "name": "서울역사박물관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-163",
+    "name": "서울시립 미술아카이브 모음동",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-164",
+    "name": "국회도서관 본관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-165",
+    "name": "예술의전당 음악당",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-166",
+    "name": "국립극장 해오름극장",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-167",
+    "name": "명동예술극장",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-168",
+    "name": "국립정동극장 세실",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-169",
+    "name": "LG아트센터 서울",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-170",
+    "name": "노들섬 라이브하우스 일대",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-171",
+    "name": "KBS 본관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-172",
+    "name": "상암 MBC 신사옥",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-173",
+    "name": "장충체육관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-174",
+    "name": "잠실야구장",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-175",
+    "name": "올림픽공원 체조경기장(KSPO DOME)",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-176",
+    "name": "올림픽공원 수영경기장",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-177",
+    "name": "올림픽공원 벨로드롬",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-178",
+    "name": "세운상가 본동",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-179",
+    "name": "낙원상가",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-180",
+    "name": "대림상가와 공중 보행층",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-181",
+    "name": "동대문 평화시장",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-182",
+    "name": "광장시장",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-183",
+    "name": "통인시장",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-184",
+    "name": "가락시장 가락몰",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-185",
+    "name": "노량진수산시장 현대화시장",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-186",
+    "name": "마포농수산물시장",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-187",
+    "name": "신세계백화점 본점 본관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-188",
+    "name": "롯데백화점 본점",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-189",
+    "name": "갤러리아백화점 명품관 WEST",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-190",
+    "name": "코엑스 별마당도서관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-191",
+    "name": "롯데월드 어드벤처 실내 공간",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-192",
+    "name": "웨스틴 조선 서울 본관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-193",
+    "name": "서울신라호텔 영빈관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-194",
+    "name": "그랜드 하얏트 서울",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-195",
+    "name": "워커힐 더글라스 하우스",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-196",
+    "name": "영등포 타임스퀘어 옛 경성방직 사무동",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-197",
+    "name": "문화비축기지 T2 야외무대",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-198",
+    "name": "서울함공원 서울함",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-199",
+    "name": "서울에너지드림센터",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-200",
+    "name": "마포자원회수시설",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-201",
+    "name": "서울화력발전소·당인리발전소",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-202",
+    "name": "성수동 대림창고",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-203",
+    "name": "문화비축기지 T1 파빌리온",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-204",
+    "name": "신촌역 옛 역사",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-205",
+    "name": "서울로7017",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-206",
+    "name": "서울책보고 옛 창고동",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-207",
+    "name": "삼청각 일화당",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-208",
+    "name": "문화비축기지 T4 복합문화공간",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-209",
+    "name": "북촌 백인제가옥",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-210",
+    "name": "북촌문화센터 한옥",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-211",
+    "name": "성북동 수연산방",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-212",
+    "name": "성북동 최순우 옛집",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-213",
+    "name": "윤동주문학관·옛 수도가압장",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-214",
+    "name": "딜쿠샤",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-215",
+    "name": "홍난파 가옥",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-216",
+    "name": "이화장",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-217",
+    "name": "운현궁 노락당·이로당",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-218",
+    "name": "연세대학교 언더우드관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-219",
+    "name": "고려대학교 본관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-220",
+    "name": "이화여자대학교 본관·파이퍼홀",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-221",
+    "name": "경희대학교 평화의전당",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-222",
+    "name": "정릉 교수단지 대표 주택군",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-223",
+    "name": "압구정 현대아파트 대표 주동",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-224",
+    "name": "대치동 은마아파트 대표 주동",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-225",
+    "name": "여의도 시범아파트 대표 주동",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-226",
+    "name": "타워팰리스 대표 주거동",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-227",
+    "name": "한강대교와 노들섬 접속부",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-228",
+    "name": "한강철교",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-229",
+    "name": "반포대교·잠수교",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-230",
+    "name": "성수대교",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-231",
+    "name": "동작대교",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-232",
+    "name": "월드컵대교",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-233",
+    "name": "방화대교",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-234",
+    "name": "양화대교와 선유도 접속부",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-235",
+    "name": "선유교",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-236",
+    "name": "어린이대공원 꿈마루",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-237",
+    "name": "서울어린이대공원 팔각당",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-238",
+    "name": "서울숲 보행가교",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-239",
+    "name": "봉은사 미륵대불과 대웅전 일대",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-240",
+    "name": "인왕산 초소책방",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-241",
+    "name": "한내 지혜의 숲",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-242",
+    "name": "오디움(AUDEUM) 사운드뮤지엄",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 3,
+    "id": "PT-243",
+    "name": "서울고속버스터미널 경부·영동선 본관",
+    "category": "개별 검토 대상",
+    "matches": []
+  },
+  {
+    "priority": 4,
+    "id": "PT-247",
+    "name": "경리계단길(2024 서울건축상)",
+    "category": "사진 대조 기록 있음",
+    "matches": []
+  },
+  {
+    "priority": 4,
+    "id": "PT-259",
+    "name": "마장국민체육센터",
+    "category": "사진 대조 기록 있음",
+    "matches": []
+  },
+  {
+    "priority": 4,
+    "id": "PT-276",
+    "name": "광진구민체육센터",
+    "category": "사진 대조 기록 있음",
+    "matches": []
+  },
+  {
+    "priority": 4,
+    "id": "PT-278",
+    "name": "롯데백화점 건대스타시티점 건물",
+    "category": "사진 대조 기록 있음",
+    "matches": []
+  },
+  {
+    "priority": 4,
+    "id": "PT-284",
+    "name": "경희대학교 본관",
+    "category": "사진 대조 기록 있음",
+    "matches": []
+  },
+  {
+    "priority": 4,
+    "id": "PT-285",
+    "name": "답십리영화미디어아트센터",
+    "category": "사진 대조 기록 있음",
+    "matches": []
+  },
+  {
+    "priority": 4,
+    "id": "PT-299",
+    "name": "망우역사문화공원 중랑망우공간",
+    "category": "사진 대조 기록 있음",
+    "matches": []
+  },
+  {
+    "priority": 4,
+    "id": "PT-329",
+    "name": "봉황각",
+    "category": "사진 대조 기록 있음",
+    "matches": []
+  },
+  {
+    "priority": 4,
+    "id": "PT-342",
+    "name": "화계사 대웅전",
+    "category": "사진 대조 기록 있음",
+    "matches": []
+  },
+  {
+    "priority": 4,
+    "id": "PT-345",
+    "name": "간송옛집",
+    "category": "사진 대조 기록 있음",
+    "matches": []
+  },
+  {
+    "priority": 4,
+    "id": "PT-369",
+    "name": "담연재(2020 서울건축상)",
+    "category": "사진 대조 기록 있음",
+    "matches": []
+  },
+  {
+    "priority": 4,
+    "id": "PT-371",
+    "name": "롯데백화점 노원점",
+    "category": "사진 대조 기록 있음",
+    "matches": []
+  },
+  {
+    "priority": 4,
+    "id": "PT-390",
+    "name": "이화여자대학교 대강당",
+    "category": "사진 대조 기록 있음",
+    "matches": []
+  },
+  {
+    "priority": 4,
+    "id": "PT-420",
+    "name": "현대백화점 목동점",
+    "category": "사진 대조 기록 있음",
+    "matches": []
+  },
+  {
+    "priority": 4,
+    "id": "PT-424",
+    "name": "마곡 코오롱 One&Only타워",
+    "category": "사진 대조 기록 있음",
+    "matches": []
+  },
+  {
+    "priority": 4,
+    "id": "PT-448",
+    "name": "고척 아이파크몰 건물",
+    "category": "사진 대조 기록 있음",
+    "matches": []
+  },
+  {
+    "priority": 4,
+    "id": "PT-462",
+    "name": "현대시티아울렛 가산점 건물",
+    "category": "사진 대조 기록 있음",
+    "matches": []
+  },
+  {
+    "priority": 4,
+    "id": "PT-504",
+    "name": "세빛섬 가빛섬",
+    "category": "사진 대조 기록 있음",
+    "matches": []
+  },
+  {
+    "priority": 4,
+    "id": "PT-512",
+    "name": "신세계백화점 강남점",
+    "category": "사진 대조 기록 있음",
+    "matches": []
+  },
+  {
+    "priority": 4,
+    "id": "PT-520",
+    "name": "소마미술관 제1관",
+    "category": "사진 대조 기록 있음",
+    "matches": []
+  },
+  {
+    "priority": 4,
+    "id": "PT-534",
+    "name": "암사동 주택 – 박스를 쌓고 벽으로 감싸기(2026 서울건축상)",
+    "category": "사진 대조 기록 있음",
+    "matches": []
+  },
+  {
+    "priority": 4,
+    "id": "PT-539",
+    "name": "현대백화점 천호점",
+    "category": "사진 대조 기록 있음",
+    "matches": []
+  }
+]
