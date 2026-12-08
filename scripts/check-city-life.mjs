@@ -1,0 +1,11 @@
+import {VectorTile} from '@mapbox/vector-tile';
+import {PbfReader} from 'pbf';
+import {riverRoutes,roadRoutes,roadGuard,inWater,sampleRoute} from '../apps/web/src/cityRoutes.ts';
+import {writeFileSync} from 'node:fs';
+const config=await (await fetch('https://tiles.openfreemap.org/planet')).json(),z=14,center={longitude:126.934,latitude:37.531},tx=Math.floor((center.longitude+180)/360*2**z),ty=Math.floor((1-Math.asinh(Math.tan(center.latitude*Math.PI/180))/Math.PI)/2*2**z);
+const roads=[],water=[],buildings=[];
+await Promise.all(Array.from({length:9},async(_,i)=>{const x=tx+i%3-1,y=ty+Math.floor(i/3)-1,url=config.tiles[0].replace('{z}',z).replace('{x}',x).replace('{y}',y),r=await fetch(url);if(!r.ok)throw Error(`${r.status} tile`);const tile=new VectorTile(new PbfReader(new Uint8Array(await r.arrayBuffer())));for(const [name,output] of [['transportation',roads],['water',water],['building',buildings]]){const layer=tile.layers[name];if(layer)for(let j=0;j<layer.length;j++)output.push(layer.feature(j).toGeoJSON(x,y,z));}}));
+const river=riverRoutes(water,center);console.log(JSON.stringify({water:water.length,ships:river.map(r=>({length:Math.round(r.length),mid:sampleRoute(r,r.length/2).coordinate})),cars:roadRoutes(roads,'car').length,bikes:roadRoutes(roads,'bike').length},null,2));
+if(!river.length)throw Error('No safe Han routes');for(const route of river)for(let d=0;d<=route.length;d+=3)if(!inWater(sampleRoute(route,d).coordinate,water))throw Error('Ship crossed shore');
+const blocked=roadGuard(roads,center);let rejected=0;for(const f of buildings){const points=f.geometry.type==='Polygon'?f.geometry.coordinates[0]:[];if(!points.length)continue;const c={longitude:points.reduce((s,p)=>s+p[0],0)/points.length,latitude:points.reduce((s,p)=>s+p[1],0)/points.length};if(blocked(c))rejected++;}console.log(`Road buffer excludes ${rejected}/${buildings.length} source building centers before filler creation.`);
+writeFileSync('.local/city-life-fixture.json',JSON.stringify({roads,water,center}));

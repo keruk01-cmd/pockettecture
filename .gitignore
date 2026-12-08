@@ -6,3 +6,5 @@ dist/
 *.log
 *.tsbuildinfo
 outputs/
+# Download bundles are regenerated with scripts/package-reference-studies.mjs.
+apps/web/public/studies/**/*.zip

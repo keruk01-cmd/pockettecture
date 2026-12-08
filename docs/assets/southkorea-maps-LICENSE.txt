@@ -1,0 +1,11 @@
+Source: https://github.com/southkorea/southkorea-maps
+## Copyright and License
+### Contributors
+- Lucy Park ([Team POPONG](/teampopong))
+- [Justin Meyers](mailto:justinelliotmeyers@gmail.com)
+
+### License
+- KOSTAT: Free to share or remix.
+- GADM:  For non-commercial purposes only. Redistribution not allowed.
+- POPONG: <a rel="license" href="http://creativecommons.org/licenses/by/4.0/"><img alt="Creative Commons License" style="border-width:0" src="http://i.creativecommons.org/l/by/4.0/80x15.png" /></a>
+- Wikimedia: [GNU 1.2+](http://commons.wikimedia.org/wiki/File:Administrative_divisions_map_of_South_Korea.svg#Licensing)

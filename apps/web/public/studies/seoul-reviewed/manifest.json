@@ -1,0 +1,541 @@
+[
+  {
+    "id": "PT-002",
+    "number": 2,
+    "district": "종로구",
+    "name": "종묘 정전",
+    "brief": "직사각 담장·넓은 빈 중정·19칸 정전·직각 월랑",
+    "english": "SeoulAsset002",
+    "description": "직사각 담장·넓은 빈 중정·19칸 정전·직각 월랑",
+    "filename": "PT-002_SeoulAsset002_v02",
+    "voxels": 66027,
+    "triangles": 73752,
+    "voxelMeters": 1.5,
+    "dimensions": [
+      175.5,
+      25.5,
+      133.5
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#d4c7ad",
+      "#eee4cd",
+      "#c7c1af",
+      "#725545",
+      "#364449",
+      "#895043",
+      "#505c5c",
+      "#414b4d",
+      "#786953",
+      "#345e51",
+      "#64866a"
+    ],
+    "reviewStatus": "공개 사진·건축 자료 대조 시안 · 실측 아님",
+    "sources": [
+      "https://encykorea.aks.ac.kr/Article/E0052932",
+      "https://m.korea.kr/expertWeb/resources/files/data/document_file/2012/%EC%A2%85%EB%AC%98%20%EA%B0%80%EC%9D%B4%EB%93%9C%EB%B6%81.pdf"
+    ],
+    "revision": 2,
+    "views": [
+      "PT-002_SeoulAsset002_v02-rear.png",
+      "PT-002_SeoulAsset002_v02-top.png"
+    ]
+  },
+  {
+    "id": "PT-006",
+    "number": 6,
+    "district": "중구",
+    "name": "서울시청 신청사",
+    "brief": "파도형 유리 전면·회색 측면 패널·불투명 후면 지붕과 제한된 유리 크라운",
+    "english": "SeoulAsset006",
+    "description": "파도형 유리 전면·회색 측면 패널·불투명 후면 지붕과 제한된 유리 크라운",
+    "filename": "PT-006_SeoulAsset006_v03",
+    "voxels": 116750,
+    "triangles": 139676,
+    "voxelMeters": 1.5,
+    "dimensions": [
+      187.5,
+      78,
+      109.5
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#bcbdb5",
+      "#c3c6bd",
+      "#a1aaa8",
+      "#364449",
+      "#455f64",
+      "#e0e0d8",
+      "#c8cbc6",
+      "#88a6a7",
+      "#a5aaa9",
+      "#eee4cd",
+      "#dadbd3",
+      "#aec6c2",
+      "#a8afab",
+      "#b7bfc1",
+      "#786953",
+      "#345e51",
+      "#64866a"
+    ],
+    "reviewStatus": "공개 사진·건축 자료 대조 시안 · 실측 아님",
+    "sources": [
+      "https://www.archdaily.com/457570/seoul-new-city-hall-iarc-architects"
+    ],
+    "revision": 3,
+    "views": [
+      "PT-006_SeoulAsset006_v03-rear.png",
+      "PT-006_SeoulAsset006_v03-top.png"
+    ]
+  },
+  {
+    "id": "PT-007",
+    "number": 7,
+    "district": "중구",
+    "name": "동대문디자인플라자(DDP)",
+    "brief": "배치도 기반 긴 비대칭 연결 매스·조경 지붕 두 곳·목 부분 하부 통로·동쪽 역사공원",
+    "english": "SeoulAsset007",
+    "description": "배치도 기반 긴 비대칭 연결 매스·조경 지붕 두 곳·목 부분 하부 통로·동쪽 역사공원",
+    "filename": "PT-007_SeoulAsset007_v03",
+    "voxels": 119611,
+    "triangles": 222536,
+    "voxelMeters": 1.5,
+    "dimensions": [
+      208.5,
+      52.5,
+      262.5
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#bcc6c9",
+      "#d1d5d3",
+      "#abb7bc",
+      "#53666b",
+      "#647160",
+      "#7d846c",
+      "#b4b5ab",
+      "#718668",
+      "#d0cbbd",
+      "#9ca8a0"
+    ],
+    "reviewStatus": "공개 사진·건축 자료 대조 시안 · 실측 아님",
+    "sources": [
+      "https://www.archdaily.com/489604/dongdaemun-design-plaza-zaha-hadid-architects"
+    ],
+    "revision": 3,
+    "views": [
+      "PT-007_SeoulAsset007_v03-rear.png",
+      "PT-007_SeoulAsset007_v03-top.png"
+    ]
+  },
+  {
+    "id": "PT-046",
+    "number": 46,
+    "district": "도봉구",
+    "name": "서울시립 사진미술관",
+    "brief": "층별 회전·이동하는 외피·네 면을 감싸는 수평 루버·사선으로 열리는 캐노피",
+    "english": "SeoulAsset046",
+    "description": "층별 회전·이동하는 외피·네 면을 감싸는 수평 루버·사선으로 열리는 캐노피",
+    "filename": "PT-046_SeoulAsset046_v03",
+    "voxels": 58228,
+    "triangles": 128672,
+    "voxelMeters": 1.5,
+    "dimensions": [
+      130.5,
+      73.5,
+      109.5
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#65747b",
+      "#303d45",
+      "#7e8989",
+      "#455f64",
+      "#819b9e",
+      "#a3a9a4",
+      "#d0cbbd"
+    ],
+    "reviewStatus": "공개 사진·건축 자료 대조 시안 · 실측 아님",
+    "sources": [
+      "https://bauleben.co.kr/home/?bmode=view&idx=164689303"
+    ],
+    "revision": 3,
+    "views": [
+      "PT-046_SeoulAsset046_v03-rear.png",
+      "PT-046_SeoulAsset046_v03-top.png"
+    ]
+  },
+  {
+    "id": "PT-049",
+    "number": 49,
+    "district": "노원구",
+    "name": "서울시립 북서울미술관",
+    "brief": "서로 다른 축의 두 전시 매스·녹지 경사면·옥상정원·사선 계단",
+    "english": "SeoulAsset049",
+    "description": "서로 다른 축의 두 전시 매스·녹지 경사면·옥상정원·사선 계단",
+    "filename": "PT-049_SeoulAsset049_v03",
+    "voxels": 106529,
+    "triangles": 57008,
+    "voxelMeters": 1.5,
+    "dimensions": [
+      151.5,
+      48,
+      133.5
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#718668",
+      "#a0a58b",
+      "#786953",
+      "#c9cdc2",
+      "#d0cbbd",
+      "#819b9e",
+      "#e8e7df",
+      "#b8c2be",
+      "#345e51",
+      "#64866a"
+    ],
+    "reviewStatus": "공개 사진·건축 자료 대조 시안 · 실측 아님",
+    "sources": [
+      "https://www.archdaily.com/406753/buk-seoul-museum-of-art-samoo-architects-and-engineers",
+      "https://samoo.com/home/works/view.do?cntntsSn=48"
+    ],
+    "revision": 3,
+    "views": [
+      "PT-049_SeoulAsset049_v03-rear.png",
+      "PT-049_SeoulAsset049_v03-top.png"
+    ]
+  },
+  {
+    "id": "PT-065",
+    "number": 65,
+    "district": "구로구",
+    "name": "고척스카이돔",
+    "brief": "높은 타원형 외벽 띠·낮고 넓은 완전돔·기둥과 유리 로비·분절된 진입 계단",
+    "english": "SeoulAsset065",
+    "description": "높은 타원형 외벽 띠·낮고 넓은 완전돔·기둥과 유리 로비·분절된 진입 계단",
+    "filename": "PT-065_SeoulAsset065_v03",
+    "voxels": 84251,
+    "triangles": 152152,
+    "voxelMeters": 1.5,
+    "dimensions": [
+      184.5,
+      64.5,
+      166.5
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#536c73",
+      "#b5bfc0",
+      "#e6e7de",
+      "#c7cecc",
+      "#a9b5b8",
+      "#cdd2ce",
+      "#364449",
+      "#bac2c4",
+      "#e8e7df",
+      "#d0cbbd"
+    ],
+    "reviewStatus": "공개 사진·건축 자료 대조 시안 · 실측 아님",
+    "sources": [
+      "https://www.guro.go.kr/www/contents.do?key=2973",
+      "https://sisul.or.kr/open_content/skydome/introduce/intro.jsp"
+    ],
+    "revision": 3,
+    "views": [
+      "PT-065_SeoulAsset065_v03-rear.png",
+      "PT-065_SeoulAsset065_v03-top.png"
+    ]
+  },
+  {
+    "id": "PT-082",
+    "number": 82,
+    "district": "관악구",
+    "name": "서울대학교 미술관 MoA",
+    "brief": "길고 낮은 캔틸레버·경사 하부·전면 상하 두 단의 W형 트러스·중앙 코어",
+    "english": "SeoulAsset082",
+    "description": "길고 낮은 캔틸레버·경사 하부·전면 상하 두 단의 W형 트러스·중앙 코어",
+    "filename": "PT-082_SeoulAsset082_v03",
+    "voxels": 83792,
+    "triangles": 102820,
+    "voxelMeters": 1.5,
+    "dimensions": [
+      130.5,
+      66,
+      139.5
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#a5a68d",
+      "#718668",
+      "#d0cbbd",
+      "#bcbdb5",
+      "#444f51",
+      "#9cafad",
+      "#c4ceca",
+      "#829c9f",
+      "#bac2c4",
+      "#ccd5cd",
+      "#d4dcd3",
+      "#c8d4cc"
+    ],
+    "reviewStatus": "공개 사진·건축 자료 대조 시안 · 실측 아님",
+    "sources": [
+      "https://www.oma.com/projects/seoul-national-university-museum-of-art"
+    ],
+    "revision": 3,
+    "views": [
+      "PT-082_SeoulAsset082_v03-rear.png",
+      "PT-082_SeoulAsset082_v03-top.png"
+    ]
+  },
+  {
+    "reviewNumber": 19,
+    "name": "아모레퍼시픽 본사",
+    "id": "PT-110",
+    "existing": false,
+    "existingName": null,
+    "status": "reference-study-ready",
+    "number": 110,
+    "district": "용산구",
+    "english": "SeoulAsset110",
+    "description": "정방형 타워·중앙 중정·서로 다른 높이의 세 개 개구부·촘촘한 수직 핀",
+    "brief": "정방형 타워·중앙 중정·서로 다른 높이의 세 개 개구부·촘촘한 수직 핀",
+    "filename": "PT-110_SeoulAsset110_v02",
+    "voxels": 318410,
+    "triangles": 132272,
+    "voxelMeters": 1.5,
+    "dimensions": [
+      139.5,
+      103.5,
+      139.5
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#88a6a7",
+      "#364449",
+      "#64866a",
+      "#e8e7df",
+      "#b7bfc1",
+      "#786953",
+      "#345e51",
+      "#7fabae",
+      "#eee4cd"
+    ],
+    "reviewStatus": "공개 사진·건축 자료 대조 시안 · 실측 아님",
+    "sources": [
+      "https://davidchipperfield.com/projects/amorepacific-headquarters",
+      "https://www.archdaily.com/915298/amorepacific-headquarters-david-chipperfield-architects"
+    ],
+    "revision": 2,
+    "views": [
+      "PT-110_SeoulAsset110_v02-rear.png",
+      "PT-110_SeoulAsset110_v02-top.png"
+    ]
+  },
+  {
+    "reviewNumber": 61,
+    "name": "공간사옥·아라리오뮤지엄 인 스페이스",
+    "id": "PT-142",
+    "existing": false,
+    "existingName": null,
+    "status": "reference-study-ready",
+    "number": 142,
+    "district": "종로구",
+    "english": "SeoulAsset142",
+    "description": "엇갈린 긴 벽돌 구관·별도 유리 신관·연결부·낮은 한옥과 사이 마당",
+    "brief": "엇갈린 긴 벽돌 구관·별도 유리 신관·연결부·낮은 한옥과 사이 마당",
+    "filename": "PT-142_SeoulAsset142_v03",
+    "voxels": 100242,
+    "triangles": 60776,
+    "voxelMeters": 1.5,
+    "dimensions": [
+      145.5,
+      61.5,
+      112.5
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#574f46",
+      "#364449",
+      "#98aaa3",
+      "#d0cbbd",
+      "#becbc6",
+      "#a0b6b1",
+      "#627d80",
+      "#8a7254",
+      "#819b9e",
+      "#485552",
+      "#786953",
+      "#345e51",
+      "#64866a"
+    ],
+    "reviewStatus": "공개 사진·건축 자료 대조 시안 · 실측 아님",
+    "sources": [
+      "https://vmspace.com/eng/report/report_view.html?base_seq=MTMxOQ%3D%3D",
+      "https://www.artinsight.co.kr/news/view.php?no=18184"
+    ],
+    "revision": 3,
+    "views": [
+      "PT-142_SeoulAsset142_v03-rear.png",
+      "PT-142_SeoulAsset142_v03-top.png"
+    ]
+  },
+  {
+    "reviewNumber": 122,
+    "name": "낙원상가",
+    "id": "PT-179",
+    "existing": false,
+    "existingName": null,
+    "status": "reference-study-ready",
+    "number": 179,
+    "district": "종로구",
+    "english": "SeoulAsset179",
+    "description": "긴 도로 위 필로티 상가·중정형 ㄷ자 아파트·분리된 전면 극장·옥상 테라스",
+    "brief": "긴 도로 위 필로티 상가·중정형 ㄷ자 아파트·분리된 전면 극장·옥상 테라스",
+    "filename": "PT-179_SeoulAsset179_v03",
+    "voxels": 314004,
+    "triangles": 153024,
+    "voxelMeters": 1.5,
+    "dimensions": [
+      148.5,
+      114,
+      169.5
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#596465",
+      "#e9cb69",
+      "#bcbdb5",
+      "#e1dfd3",
+      "#819b9e",
+      "#d9dbd0",
+      "#e8e7df",
+      "#4a83a1",
+      "#a3b9b5",
+      "#b6a28a",
+      "#d0cbbd"
+    ],
+    "reviewStatus": "공개 사진·건축 자료 대조 시안 · 실측 아님",
+    "sources": [
+      "https://futureheritage.seoul.go.kr/futureHeritageMeet/futureHeritage/view.do?htNo=464",
+      "https://encykorea.aks.ac.kr/Article/E0068874",
+      "https://www.hankyung.com/article/2017041414341",
+      "https://enakwon.com/new/introduce_store.html"
+    ],
+    "revision": 3,
+    "views": [
+      "PT-179_SeoulAsset179_v03-rear.png",
+      "PT-179_SeoulAsset179_v03-top.png"
+    ]
+  },
+  {
+    "reviewNumber": 183,
+    "name": "반포대교·잠수교",
+    "id": "PT-229",
+    "existing": false,
+    "existingName": null,
+    "status": "reference-study-ready",
+    "number": 229,
+    "district": "서초구",
+    "english": "SeoulAsset229",
+    "description": "길이 비례 보정·상하 분리된 교면·잠수교의 완만한 융기·쌍기둥과 교좌보·차선과 난간",
+    "brief": "길이 비례 보정·상하 분리된 교면·잠수교의 완만한 융기·쌍기둥과 교좌보·차선과 난간",
+    "filename": "PT-229_SeoulAsset229_v03",
+    "voxels": 89236,
+    "triangles": 131740,
+    "voxelMeters": 1.5,
+    "dimensions": [
+      337.5,
+      60,
+      94.5
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#7cabb0",
+      "#929e9e",
+      "#667575",
+      "#d6dcd4",
+      "#bcbdb5",
+      "#657276",
+      "#e8e7df",
+      "#e2e4d8",
+      "#e5ca7b",
+      "#bac2c4",
+      "#929b92",
+      "#798b8e",
+      "#a8b0aa",
+      "#455f64"
+    ],
+    "reviewStatus": "공개 사진·건축 자료 대조 시안 · 실측 아님",
+    "sources": [
+      "https://mediahub.seoul.go.kr/archives/2002177",
+      "https://futureheritage.seoul.go.kr/futureHeritageMeet/futureHeritage/view.do?htNo=308"
+    ],
+    "revision": 3,
+    "views": [
+      "PT-229_SeoulAsset229_v03-rear.png",
+      "PT-229_SeoulAsset229_v03-top.png"
+    ]
+  },
+  {
+    "reviewNumber": 192,
+    "name": "어린이대공원 꿈마루",
+    "id": "PT-236",
+    "existing": false,
+    "existingName": null,
+    "status": "reference-study-ready",
+    "number": 236,
+    "district": "광진구",
+    "english": "SeoulAsset236",
+    "description": "외부로 드러난 네 기둥·슬래브 밖까지 돌출된 보·노출 장선·깊게 후퇴한 실내",
+    "brief": "외부로 드러난 네 기둥·슬래브 밖까지 돌출된 보·노출 장선·깊게 후퇴한 실내",
+    "filename": "PT-236_SeoulAsset236_v03",
+    "voxels": 74402,
+    "triangles": 123696,
+    "voxelMeters": 1.5,
+    "dimensions": [
+      148.5,
+      64.5,
+      127.5
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#b8b9ad",
+      "#b4b8ac",
+      "#bcbdb5",
+      "#989e93",
+      "#a0a69b",
+      "#a8aea3",
+      "#806456",
+      "#819b9e",
+      "#b9bcaf",
+      "#717d73",
+      "#d0cbbd",
+      "#786953",
+      "#345e51",
+      "#64866a"
+    ],
+    "reviewStatus": "공개 사진·건축 자료 대조 시안 · 실측 아님",
+    "sources": [
+      "https://spaceexperience.kr/project/dreammaru-seoul-children-s-grand-park/"
+    ],
+    "revision": 3,
+    "views": [
+      "PT-236_SeoulAsset236_v03-rear.png",
+      "PT-236_SeoulAsset236_v03-top.png"
+    ]
+  }
+]

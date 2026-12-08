@@ -1,0 +1,1602 @@
+[
+  {
+    "reviewNumber": 1,
+    "name": "남산서울타워(N서울타워)",
+    "id": "PT-024",
+    "existing": true,
+    "existingName": "남산서울타워(N서울타워)",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 2,
+    "name": "롯데월드타워",
+    "id": "PT-028",
+    "existing": true,
+    "existingName": "롯데월드타워",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 3,
+    "name": "파크원·더현대 서울",
+    "id": "PT-036",
+    "existing": true,
+    "existingName": "파크원·더현대 서울",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 4,
+    "name": "63빌딩·퐁피두센터 한화",
+    "id": "PT-100",
+    "existing": true,
+    "existingName": "63빌딩·퐁피두센터 한화",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 5,
+    "name": "국회의사당 본관",
+    "id": "PT-073",
+    "existing": true,
+    "existingName": "국회의사당 본관",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 6,
+    "name": "서울시청 신청사",
+    "id": "PT-006",
+    "existing": true,
+    "existingName": "서울시청 신청사",
+    "status": "reference-study-ready"
+  },
+  {
+    "reviewNumber": 7,
+    "name": "서울도서관·옛 서울시청사",
+    "id": "PT-005",
+    "existing": true,
+    "existingName": "서울도서관(옛 서울시청사)",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 8,
+    "name": "동대문디자인플라자(DDP)",
+    "id": "PT-007",
+    "existing": true,
+    "existingName": "동대문디자인플라자(DDP)",
+    "status": "reference-study-ready"
+  },
+  {
+    "reviewNumber": 9,
+    "name": "세종문화회관",
+    "id": "PT-004",
+    "existing": true,
+    "existingName": "세종문화회관",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 10,
+    "name": "삼일빌딩",
+    "id": "PT-101",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 11,
+    "name": "종로타워",
+    "id": "PT-102",
+    "existing": false,
+    "existingName": null,
+    "status": "reference-study-ready"
+  },
+  {
+    "reviewNumber": 12,
+    "name": "교보생명 광화문사옥",
+    "id": "PT-103",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 13,
+    "name": "SK서린빌딩",
+    "id": "PT-104",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 14,
+    "name": "서울파이낸스센터",
+    "id": "PT-105",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 15,
+    "name": "포스코센터",
+    "id": "PT-106",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 16,
+    "name": "트레이드타워",
+    "id": "PT-107",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 17,
+    "name": "강남 교보타워",
+    "id": "PT-108",
+    "existing": false,
+    "existingName": null,
+    "status": "reference-study-ready"
+  },
+  {
+    "reviewNumber": 18,
+    "name": "강남 GT타워 이스트",
+    "id": "PT-109",
+    "existing": false,
+    "existingName": null,
+    "status": "reference-study-ready"
+  },
+  {
+    "reviewNumber": 19,
+    "name": "아모레퍼시픽 본사",
+    "id": "PT-110",
+    "existing": false,
+    "existingName": null,
+    "status": "reference-study-ready"
+  },
+  {
+    "reviewNumber": 20,
+    "name": "여의도 IFC 서울",
+    "id": "PT-111",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 21,
+    "name": "광화문과 월대",
+    "id": "PT-032",
+    "existing": true,
+    "existingName": "광화문",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 22,
+    "name": "경복궁 근정전",
+    "id": "PT-112",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 23,
+    "name": "경복궁 경회루",
+    "id": "PT-001",
+    "existing": true,
+    "existingName": "경복궁 경회루",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 24,
+    "name": "경복궁 향원정과 취향교",
+    "id": "PT-113",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 25,
+    "name": "창덕궁 돈화문",
+    "id": "PT-114",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 26,
+    "name": "창덕궁 인정전",
+    "id": "PT-003",
+    "existing": true,
+    "existingName": "창덕궁 인정전",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 27,
+    "name": "창덕궁 부용정과 부용지",
+    "id": "PT-115",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 28,
+    "name": "창덕궁 낙선재",
+    "id": "PT-116",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 29,
+    "name": "창경궁 명정전",
+    "id": "PT-117",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 30,
+    "name": "창경궁 대온실",
+    "id": "PT-118",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 31,
+    "name": "덕수궁 중화전",
+    "id": "PT-119",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 32,
+    "name": "덕수궁 석조전",
+    "id": "PT-060",
+    "existing": true,
+    "existingName": "덕수궁 석조전",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 33,
+    "name": "덕수궁 정관헌",
+    "id": "PT-120",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 34,
+    "name": "경희궁 숭정전",
+    "id": "PT-121",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 35,
+    "name": "종묘 정전",
+    "id": "PT-002",
+    "existing": true,
+    "existingName": "종묘 정전",
+    "status": "reference-study-ready"
+  },
+  {
+    "reviewNumber": 36,
+    "name": "숭례문",
+    "id": "PT-035",
+    "existing": true,
+    "existingName": "숭례문",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 37,
+    "name": "흥인지문과 옹성",
+    "id": "PT-052",
+    "existing": true,
+    "existingName": "흥인지문",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 38,
+    "name": "숙정문과 한양도성",
+    "id": "PT-122",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 39,
+    "name": "보신각",
+    "id": "PT-123",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 40,
+    "name": "성균관 명륜당",
+    "id": "PT-124",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 41,
+    "name": "문화역서울284·옛 서울역",
+    "id": "PT-010",
+    "existing": true,
+    "existingName": "문화역서울284",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 42,
+    "name": "한국은행 화폐박물관 본관",
+    "id": "PT-125",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 43,
+    "name": "서울중앙우체국 포스트타워",
+    "id": "PT-126",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 44,
+    "name": "서울특별시의회 본관·옛 부민관",
+    "id": "PT-127",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 45,
+    "name": "서울시립미술관 서소문본관·옛 대법원 청사 전면",
+    "id": "PT-128",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 46,
+    "name": "국립현대미술관 덕수궁관·석조전 서관",
+    "id": "PT-129",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 47,
+    "name": "덕수궁 중명전",
+    "id": "PT-130",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 48,
+    "name": "옛 러시아공사관 탑",
+    "id": "PT-131",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 49,
+    "name": "환구단 황궁우",
+    "id": "PT-132",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 50,
+    "name": "정동제일교회 벧엘예배당",
+    "id": "PT-133",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 51,
+    "name": "대한성공회 서울주교좌성당",
+    "id": "PT-134",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 52,
+    "name": "명동대성당",
+    "id": "PT-135",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 53,
+    "name": "구세군 중앙회관",
+    "id": "PT-136",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 54,
+    "name": "배재학당역사박물관·옛 동관",
+    "id": "PT-137",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 55,
+    "name": "이화박물관·이화학당 심슨기념관",
+    "id": "PT-138",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 56,
+    "name": "서울공예박물관·옛 풍문여고 교사군",
+    "id": "PT-139",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 57,
+    "name": "서울교육박물관·옛 경기고 교사",
+    "id": "PT-140",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 58,
+    "name": "경교장",
+    "id": "PT-141",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 59,
+    "name": "독립문",
+    "id": "PT-019",
+    "existing": true,
+    "existingName": "독립문",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 60,
+    "name": "서대문형무소역사관 중앙사·옥사",
+    "id": "PT-018",
+    "existing": true,
+    "existingName": "서대문형무소역사관",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 61,
+    "name": "공간사옥·아라리오뮤지엄 인 스페이스",
+    "id": "PT-142",
+    "existing": false,
+    "existingName": null,
+    "status": "reference-study-ready"
+  },
+  {
+    "reviewNumber": 62,
+    "name": "아르코미술관",
+    "id": "PT-143",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 63,
+    "name": "아르코예술극장",
+    "id": "PT-144",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 64,
+    "name": "경동교회",
+    "id": "PT-145",
+    "existing": false,
+    "existingName": null,
+    "status": "reference-study-ready"
+  },
+  {
+    "reviewNumber": 65,
+    "name": "불광동성당",
+    "id": "PT-146",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 66,
+    "name": "절두산순교성지 성당·박물관",
+    "id": "PT-147",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 67,
+    "name": "양재동성당",
+    "id": "PT-148",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 68,
+    "name": "웰콤시티",
+    "id": "PT-149",
+    "existing": false,
+    "existingName": null,
+    "status": "reference-study-ready"
+  },
+  {
+    "reviewNumber": 69,
+    "name": "쌈지길",
+    "id": "PT-150",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 70,
+    "name": "이화여자대학교 ECC",
+    "id": "PT-017",
+    "existing": true,
+    "existingName": "이화여자대학교 ECC",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 71,
+    "name": "서울대학교 미술관 MoA",
+    "id": "PT-082",
+    "existing": true,
+    "existingName": "서울대학교 미술관 MoA",
+    "status": "reference-study-ready"
+  },
+  {
+    "reviewNumber": 72,
+    "name": "서울대학교 관정도서관",
+    "id": "PT-151",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 73,
+    "name": "리움미술관",
+    "id": "PT-152",
+    "existing": false,
+    "existingName": null,
+    "status": "reference-study-ready"
+  },
+  {
+    "reviewNumber": 74,
+    "name": "송은 신사옥",
+    "id": "PT-153",
+    "existing": false,
+    "existingName": null,
+    "status": "reference-study-ready"
+  },
+  {
+    "reviewNumber": 75,
+    "name": "국제갤러리 K3",
+    "id": "PT-154",
+    "existing": false,
+    "existingName": null,
+    "status": "reference-study-ready"
+  },
+  {
+    "reviewNumber": 76,
+    "name": "부띠크모나코",
+    "id": "PT-155",
+    "existing": false,
+    "existingName": null,
+    "status": "reference-study-ready"
+  },
+  {
+    "reviewNumber": 77,
+    "name": "어반하이브",
+    "id": "PT-156",
+    "existing": false,
+    "existingName": null,
+    "status": "reference-study-ready"
+  },
+  {
+    "reviewNumber": 78,
+    "name": "청담 하우스 오브 디올",
+    "id": "PT-157",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 79,
+    "name": "성수연방",
+    "id": "PT-158",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 80,
+    "name": "현대카드 디자인 라이브러리",
+    "id": "PT-159",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 81,
+    "name": "국립중앙박물관",
+    "id": "PT-009",
+    "existing": true,
+    "existingName": "국립중앙박물관",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 82,
+    "name": "국립현대미술관 서울",
+    "id": "PT-068",
+    "existing": true,
+    "existingName": "국립현대미술관 서울",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 83,
+    "name": "국립민속박물관 경복궁 본관",
+    "id": "PT-160",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 84,
+    "name": "대한민국역사박물관",
+    "id": "PT-161",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 85,
+    "name": "서울역사박물관",
+    "id": "PT-162",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 86,
+    "name": "한성백제박물관",
+    "id": "PT-095",
+    "existing": true,
+    "existingName": "한성백제박물관",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 87,
+    "name": "전쟁기념관",
+    "id": "PT-011",
+    "existing": true,
+    "existingName": "전쟁기념관",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 88,
+    "name": "국립대한민국임시정부기념관",
+    "id": "PT-020",
+    "existing": true,
+    "existingName": "국립대한민국임시정부기념관",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 89,
+    "name": "서소문성지 역사박물관",
+    "id": "PT-008",
+    "existing": true,
+    "existingName": "서소문성지 역사박물관",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 90,
+    "name": "서울도시건축전시관",
+    "id": "PT-099",
+    "existing": true,
+    "existingName": "서울도시건축전시관",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 91,
+    "name": "서울시립 북서울미술관",
+    "id": "PT-049",
+    "existing": true,
+    "existingName": "서울시립 북서울미술관",
+    "status": "reference-study-ready"
+  },
+  {
+    "reviewNumber": 92,
+    "name": "서울시립 남서울미술관·옛 벨기에영사관",
+    "id": "PT-081",
+    "existing": true,
+    "existingName": "서울시립 남서울미술관",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 93,
+    "name": "서울시립 미술아카이브 모음동",
+    "id": "PT-163",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 94,
+    "name": "서울시립 사진미술관",
+    "id": "PT-046",
+    "existing": true,
+    "existingName": "서울시립 사진미술관",
+    "status": "reference-study-ready"
+  },
+  {
+    "reviewNumber": 95,
+    "name": "서울시립 서서울미술관",
+    "id": "PT-069",
+    "existing": true,
+    "existingName": "서울시립 서서울미술관",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 96,
+    "name": "서울로봇인공지능과학관",
+    "id": "PT-045",
+    "existing": true,
+    "existingName": "서울로봇인공지능과학관",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 97,
+    "name": "국립항공박물관",
+    "id": "PT-064",
+    "existing": true,
+    "existingName": "국립항공박물관",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 98,
+    "name": "국립중앙도서관 본관",
+    "id": "PT-087",
+    "existing": true,
+    "existingName": "국립중앙도서관 본관",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 99,
+    "name": "국회도서관 본관",
+    "id": "PT-164",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 100,
+    "name": "구산동도서관마을",
+    "id": "PT-053",
+    "existing": true,
+    "existingName": "구산동도서관마을",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 101,
+    "name": "예술의전당 오페라하우스",
+    "id": "PT-085",
+    "existing": true,
+    "existingName": "예술의전당 오페라하우스",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 102,
+    "name": "예술의전당 음악당",
+    "id": "PT-165",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 103,
+    "name": "국립국악원 예악당",
+    "id": "PT-086",
+    "existing": true,
+    "existingName": "국립국악원 예악당",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 104,
+    "name": "국립극장 해오름극장",
+    "id": "PT-166",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 105,
+    "name": "명동예술극장",
+    "id": "PT-167",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 106,
+    "name": "국립정동극장 세실",
+    "id": "PT-168",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 107,
+    "name": "LG아트센터 서울",
+    "id": "PT-169",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 108,
+    "name": "노들섬 라이브하우스 일대",
+    "id": "PT-170",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 109,
+    "name": "KBS 본관",
+    "id": "PT-171",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 110,
+    "name": "상암 MBC 신사옥",
+    "id": "PT-172",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 111,
+    "name": "장충체육관",
+    "id": "PT-173",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 112,
+    "name": "서울올림픽주경기장",
+    "id": "PT-094",
+    "existing": true,
+    "existingName": "서울올림픽주경기장",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 113,
+    "name": "잠실야구장",
+    "id": "PT-174",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 114,
+    "name": "서울월드컵경기장",
+    "id": "PT-022",
+    "existing": true,
+    "existingName": "서울월드컵경기장",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 115,
+    "name": "고척스카이돔",
+    "id": "PT-065",
+    "existing": true,
+    "existingName": "고척스카이돔",
+    "status": "reference-study-ready"
+  },
+  {
+    "reviewNumber": 116,
+    "name": "올림픽공원 평화의문",
+    "id": "PT-093",
+    "existing": true,
+    "existingName": "올림픽공원 평화의문",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 117,
+    "name": "올림픽공원 체조경기장(KSPO DOME)",
+    "id": "PT-175",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 118,
+    "name": "올림픽공원 수영경기장",
+    "id": "PT-176",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 119,
+    "name": "올림픽공원 벨로드롬",
+    "id": "PT-177",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 120,
+    "name": "목동아이스링크",
+    "id": "PT-059",
+    "existing": true,
+    "existingName": "목동아이스링크",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 121,
+    "name": "세운상가 본동",
+    "id": "PT-178",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 122,
+    "name": "낙원상가",
+    "id": "PT-179",
+    "existing": false,
+    "existingName": null,
+    "status": "reference-study-ready"
+  },
+  {
+    "reviewNumber": 123,
+    "name": "대림상가와 공중 보행층",
+    "id": "PT-180",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 124,
+    "name": "동대문 평화시장",
+    "id": "PT-181",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 125,
+    "name": "광장시장",
+    "id": "PT-182",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 126,
+    "name": "통인시장",
+    "id": "PT-183",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 127,
+    "name": "서울약령시 서울한방진흥센터",
+    "id": "PT-029",
+    "existing": true,
+    "existingName": "서울한방진흥센터",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 128,
+    "name": "가락시장 가락몰",
+    "id": "PT-184",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 129,
+    "name": "노량진수산시장 현대화시장",
+    "id": "PT-185",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 130,
+    "name": "마포농수산물시장",
+    "id": "PT-186",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 131,
+    "name": "신세계백화점 본점 본관",
+    "id": "PT-187",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 132,
+    "name": "롯데백화점 본점",
+    "id": "PT-188",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 133,
+    "name": "갤러리아백화점 명품관 WEST",
+    "id": "PT-189",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 134,
+    "name": "코엑스 별마당도서관",
+    "id": "PT-190",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 135,
+    "name": "롯데월드 어드벤처 실내 공간",
+    "id": "PT-191",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 136,
+    "name": "웨스틴 조선 서울 본관",
+    "id": "PT-192",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 137,
+    "name": "서울신라호텔 영빈관",
+    "id": "PT-193",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 138,
+    "name": "그랜드 하얏트 서울",
+    "id": "PT-194",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 139,
+    "name": "워커힐 더글라스 하우스",
+    "id": "PT-195",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 140,
+    "name": "영등포 타임스퀘어 옛 경성방직 사무동",
+    "id": "PT-196",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 141,
+    "name": "문화비축기지 T6",
+    "id": "PT-021",
+    "existing": true,
+    "existingName": "문화비축기지 T6",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 142,
+    "name": "문화비축기지 T2 야외무대",
+    "id": "PT-197",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 143,
+    "name": "선유도공원 옛 정수장",
+    "id": "PT-074",
+    "existing": true,
+    "existingName": "선유도공원 이야기관과 옛 정수장",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 144,
+    "name": "수도박물관 옛 완속여과지",
+    "id": "PT-013",
+    "existing": true,
+    "existingName": "수도박물관 옛 완속여과지",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 145,
+    "name": "서울함공원 서울함",
+    "id": "PT-198",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 146,
+    "name": "서울에너지드림센터",
+    "id": "PT-199",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 147,
+    "name": "서울새활용플라자",
+    "id": "PT-014",
+    "existing": true,
+    "existingName": "서울새활용플라자",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 148,
+    "name": "서울하수도과학관",
+    "id": "PT-015",
+    "existing": true,
+    "existingName": "서울하수도과학관",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 149,
+    "name": "마포자원회수시설",
+    "id": "PT-200",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 150,
+    "name": "서울화력발전소·당인리발전소",
+    "id": "PT-201",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 151,
+    "name": "성수동 대림창고",
+    "id": "PT-202",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 152,
+    "name": "문화비축기지 T1 파빌리온",
+    "id": "PT-203",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 153,
+    "name": "금천예술공장",
+    "id": "PT-070",
+    "existing": true,
+    "existingName": "금천예술공장",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 154,
+    "name": "평화문화진지",
+    "id": "PT-047",
+    "existing": true,
+    "existingName": "평화문화진지",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 155,
+    "name": "옛 화랑대역",
+    "id": "PT-051",
+    "existing": true,
+    "existingName": "옛 화랑대역",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 156,
+    "name": "신촌역 옛 역사",
+    "id": "PT-204",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 157,
+    "name": "서울로7017",
+    "id": "PT-205",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 158,
+    "name": "서울책보고 옛 창고동",
+    "id": "PT-206",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 159,
+    "name": "삼청각 일화당",
+    "id": "PT-207",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 160,
+    "name": "문화비축기지 T4 복합문화공간",
+    "id": "PT-208",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 161,
+    "name": "북촌 백인제가옥",
+    "id": "PT-209",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 162,
+    "name": "북촌문화센터 한옥",
+    "id": "PT-210",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 163,
+    "name": "성북동 수연산방",
+    "id": "PT-211",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 164,
+    "name": "성북동 심우장",
+    "id": "PT-039",
+    "existing": true,
+    "existingName": "심우장",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 165,
+    "name": "성북동 최순우 옛집",
+    "id": "PT-212",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 166,
+    "name": "윤동주문학관·옛 수도가압장",
+    "id": "PT-213",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 167,
+    "name": "딜쿠샤",
+    "id": "PT-214",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 168,
+    "name": "홍난파 가옥",
+    "id": "PT-215",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 169,
+    "name": "이화장",
+    "id": "PT-216",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 170,
+    "name": "운현궁 노락당·이로당",
+    "id": "PT-217",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 171,
+    "name": "연세대학교 언더우드관",
+    "id": "PT-218",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 172,
+    "name": "고려대학교 본관",
+    "id": "PT-219",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 173,
+    "name": "이화여자대학교 본관·파이퍼홀",
+    "id": "PT-220",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 174,
+    "name": "경희대학교 평화의전당",
+    "id": "PT-221",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 175,
+    "name": "서울대학교 정문",
+    "id": "PT-083",
+    "existing": true,
+    "existingName": "서울대학교 정문",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 176,
+    "name": "정릉 교수단지 대표 주택군",
+    "id": "PT-222",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 177,
+    "name": "압구정 현대아파트 대표 주동",
+    "id": "PT-223",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 178,
+    "name": "대치동 은마아파트 대표 주동",
+    "id": "PT-224",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 179,
+    "name": "여의도 시범아파트 대표 주동",
+    "id": "PT-225",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 180,
+    "name": "타워팰리스 대표 주거동",
+    "id": "PT-226",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 181,
+    "name": "한강대교와 노들섬 접속부",
+    "id": "PT-227",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 182,
+    "name": "한강철교",
+    "id": "PT-228",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 183,
+    "name": "반포대교·잠수교",
+    "id": "PT-229",
+    "existing": false,
+    "existingName": null,
+    "status": "reference-study-ready"
+  },
+  {
+    "reviewNumber": 184,
+    "name": "성수대교",
+    "id": "PT-230",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 185,
+    "name": "동작대교",
+    "id": "PT-231",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 186,
+    "name": "월드컵대교",
+    "id": "PT-232",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 187,
+    "name": "방화대교",
+    "id": "PT-233",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 188,
+    "name": "양화대교와 선유도 접속부",
+    "id": "PT-234",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 189,
+    "name": "선유교",
+    "id": "PT-235",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 190,
+    "name": "여의도 샛강다리",
+    "id": "PT-076",
+    "existing": true,
+    "existingName": "여의도 샛강다리",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 191,
+    "name": "서울식물원 주제원 온실",
+    "id": "PT-061",
+    "existing": true,
+    "existingName": "서울식물원 주제원 온실",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 192,
+    "name": "어린이대공원 꿈마루",
+    "id": "PT-236",
+    "existing": false,
+    "existingName": null,
+    "status": "reference-study-ready"
+  },
+  {
+    "reviewNumber": 193,
+    "name": "북서울꿈의숲 전망대",
+    "id": "PT-044",
+    "existing": true,
+    "existingName": "북서울꿈의숲 전망대",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 194,
+    "name": "서울어린이대공원 팔각당",
+    "id": "PT-237",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 195,
+    "name": "서울숲 보행가교",
+    "id": "PT-238",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  },
+  {
+    "reviewNumber": 196,
+    "name": "암사동 유적 복원 움집",
+    "id": "PT-097",
+    "existing": true,
+    "existingName": "서울 암사동 유적 복원 움집",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 197,
+    "name": "선릉 정자각과 참도",
+    "id": "PT-089",
+    "existing": true,
+    "existingName": "선릉 정자각",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 198,
+    "name": "국립서울현충원 현충문과 참배축",
+    "id": "PT-077",
+    "existing": true,
+    "existingName": "국립서울현충원 현충문",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 199,
+    "name": "진관사 대웅전과 마당",
+    "id": "PT-056",
+    "existing": true,
+    "existingName": "진관사 대웅전",
+    "status": "legacy-study-needs-reference-review"
+  },
+  {
+    "reviewNumber": 200,
+    "name": "봉은사 미륵대불과 대웅전 일대",
+    "id": "PT-239",
+    "existing": false,
+    "existingName": null,
+    "status": "mass-study-ready-needs-review"
+  }
+]

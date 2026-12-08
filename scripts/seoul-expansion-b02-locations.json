@@ -1,0 +1,78 @@
+[
+  {
+    "id": "PT-108",
+    "longitude": 127.0240401,
+    "latitude": 37.5039551,
+    "source": "https://www.openstreetmap.org/node/7747040",
+    "matchedName": "교보타워",
+    "coordinateNote": "시설 대표점 기반 시안 배치"
+  },
+  {
+    "id": "PT-145",
+    "longitude": 127.0073526,
+    "latitude": 37.5631912,
+    "source": "https://www.openstreetmap.org/way/768494762",
+    "matchedName": "Kyungdong Presbyterian Church",
+    "coordinateNote": "시설 대표점 기반 시안 배치"
+  },
+  {
+    "id": "PT-152",
+    "longitude": 126.998989,
+    "latitude": 37.5383468,
+    "source": "https://www.openstreetmap.org/way/350284406",
+    "matchedName": "Leeum",
+    "coordinateNote": "시설 대표점 기반 시안 배치"
+  },
+  {
+    "id": "PT-154",
+    "longitude": 126.9805261,
+    "latitude": 37.5807535,
+    "source": "https://www.openstreetmap.org/way/313913038",
+    "matchedName": "국제갤러리",
+    "coordinateNote": "국제갤러리 단지 대표점 · K3 개별 측량 좌표 아님"
+  },
+  {
+    "id": "PT-155",
+    "longitude": 127.0245867,
+    "latitude": 37.4974675,
+    "source": "https://www.openstreetmap.org/node/19640833",
+    "matchedName": "부띠크모나코",
+    "coordinateNote": "시설 대표점 기반 시안 배치"
+  },
+  {
+    "id": "PT-156",
+    "longitude": 127.0247423,
+    "latitude": 37.5048851,
+    "source": "https://www.openstreetmap.org/way/304364716",
+    "matchedName": "어반하이브",
+    "coordinateNote": "시설 대표점 기반 시안 배치"
+  },
+  {
+    "id": "PT-102",
+    "longitude": 126.98354851807,
+    "latitude": 37.570712149767,
+    "source": "https://jusoga.com/b/1111012700100700000017545/",
+    "coordinateNote": "공개 건물·주소 대표점 기반 시안 배치"
+  },
+  {
+    "id": "PT-109",
+    "longitude": 127.02583,
+    "latitude": 37.49806,
+    "source": "https://en.wikipedia.org/wiki/Seocho_Garak_Tower_East",
+    "coordinateNote": "공개 건물·주소 대표점 기반 시안 배치"
+  },
+  {
+    "id": "PT-149",
+    "longitude": 127.00361,
+    "latitude": 37.55925,
+    "source": "https://mapcarta.com/W468618520",
+    "coordinateNote": "공개 건물·주소 대표점 기반 시안 배치"
+  },
+  {
+    "id": "PT-153",
+    "longitude": 127.044120642323,
+    "latitude": 37.5241627891516,
+    "source": "https://jusoga.com/b/1168010400100920009000001/",
+    "coordinateNote": "공개 건물·주소 대표점 기반 시안 배치"
+  }
+]

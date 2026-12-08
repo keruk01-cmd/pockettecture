@@ -1,6 +1,12 @@
 export type Position = {longitude:number;latitude:number;accuracy:number;timestamp:number};
 export type Voxel = {x:number;y:number;z:number;color:string};
 export const GRID=16,MAX_BLOCKS=4096;
+export function editVoxel(blocks:Voxel[],point:{x:number;y:number;z:number},tool:'add'|'remove'|'paint',color:string):Voxel[]{
+ if(!validVoxel({...point,color}))return blocks;
+ const at=blocks.findIndex(b=>b.x===point.x&&b.y===point.y&&b.z===point.z);
+ if(tool==='add'){if(at!==-1||blocks.length>=MAX_BLOCKS)return blocks;return [...blocks,{...point,color}];}
+ if(at===-1)return blocks;return tool==='remove'?blocks.filter((_,i)=>i!==at):blocks.map((b,i)=>i===at?{...b,color}:b);
+}
 export function validVoxel(b:Voxel){return !!b&&[b.x,b.y,b.z].every(v=>Number.isInteger(v)&&v>=0&&v<GRID)&&/^#[0-9a-f]{6}$/i.test(b.color);}
 export function sanitizeVoxels(data:unknown):Voxel[]{if(!Array.isArray(data))return [];const seen=new Map<string,Voxel>();for(const b of data.slice(0,MAX_BLOCKS)){if(validVoxel(b))seen.set(`${b.x},${b.y},${b.z}`,{x:b.x,y:b.y,z:b.z,color:b.color});}return [...seen.values()];}
 export function editColumn(blocks:Voxel[],x:number,z:number,tool:'add'|'remove'|'paint',color:string):Voxel[]{

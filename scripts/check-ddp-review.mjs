@@ -1,0 +1,20 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+import * as THREE from 'three';
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+const dir='apps/web/public/studies/ddp-review/',[meta]=JSON.parse(fs.readFileSync(dir+'manifest.json')),data=JSON.parse(fs.readFileSync(dir+meta.filename+'.voxels.json')),measurements=JSON.parse(fs.readFileSync(dir+'review-measurements.json'));
+const cells=new Map(data.cells.map(c=>[`${c.x},${c.y},${c.z}`,c]));assert.equal(cells.size,data.cells.length);assert.ok(data.cells.every(c=>['x','y','z'].every(k=>Number.isInteger(c[k]))));
+const [width,height,length]=measurements.building.size;assert.ok(width>180&&width<195);assert.ok(length>265&&length<285);assert.ok(height>24&&height<30);
+const north=data.cells.filter(c=>c.part==='building'&&c.z< -50),south=data.cells.filter(c=>c.part==='building'&&c.z>50);assert.ok(Math.max(...north.map(c=>c.y))<Math.max(...south.map(c=>c.y))*.6,'Northern tail must remain substantially lower than south mass');
+assert.equal(measurements.roofAreas,3);
+const column=(px,pz)=>{const {origin,pixelsPerMeter,pitch}=measurements.reference;const x=Math.round((px-origin[0])/(pixelsPerMeter*pitch)),z=Math.round((pz-origin[1])/(pixelsPerMeter*pitch));return data.cells.filter(c=>c.x===x&&c.z===z&&c.part==='building');};
+for(const [px,pz] of [[850,750],[750,1000],[850,1160]])assert.ok(column(px,pz).length>2,'Planted roof is a surface, not an empty punched hole');
+const entry=column(578,1160);assert.ok(entry.length>2);assert.ok(Math.min(...entry.map(c=>c.y))>8,'Cantilever passage must have actual clear space');
+const raw=fs.readFileSync(dir+meta.filename+'.glb');const gltf=await new GLTFLoader().parseAsync(raw.buffer.slice(raw.byteOffset,raw.byteOffset+raw.byteLength),'');
+const bounds=new THREE.Box3().setFromObject(gltf.scene).getSize(new THREE.Vector3()).toArray();bounds.forEach((v,i)=>assert.ok(Math.abs(v-meta.dimensions[i])<.01));
+let triangles=0;gltf.scene.traverse(o=>{if(!o.isMesh)return;const {position:p,normal:n}=o.geometry.attributes,index=o.geometry.index;triangles+=index.count/3;
+ for(let i=0;i<index.count;i+=3){const a=new THREE.Vector3().fromBufferAttribute(p,index.getX(i)),b=new THREE.Vector3().fromBufferAttribute(p,index.getX(i+1)),c=new THREE.Vector3().fromBufferAttribute(p,index.getX(i+2)),normal=new THREE.Vector3().fromBufferAttribute(n,index.getX(i));assert.ok(b.sub(a).cross(c.sub(a)).dot(normal)>0);}
+ o.geometry.dispose();o.material.dispose();});assert.equal(triangles,meta.triangles);
+for(const view of [meta.filename+'.png',...meta.views])assert.ok(fs.existsSync(dir+view));
+assert.equal(JSON.parse(fs.readFileSync('apps/web/public/studies/seoul-100/manifest.json')).find(m=>m.id==='PT-007').revision,3,'DDP review must not overwrite the main collection');
+console.log('DDP review: scale range, north/south height order, three solid roof areas, clear undercroft, GLB bounds / normals and isolated collection verified.');

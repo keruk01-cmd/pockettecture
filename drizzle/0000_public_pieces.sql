@@ -1,0 +1,1 @@
+CREATE TABLE public_pieces (id TEXT PRIMARY KEY, owner_hash TEXT NOT NULL, fingerprint TEXT NOT NULL, name TEXT NOT NULL, creator TEXT NOT NULL, longitude REAL NOT NULL, latitude REAL NOT NULL, color TEXT NOT NULL, block_count INTEGER NOT NULL, model_json TEXT NOT NULL, created_at INTEGER NOT NULL, active INTEGER NOT NULL DEFAULT 1, UNIQUE(owner_hash, fingerprint));

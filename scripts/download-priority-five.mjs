@@ -1,0 +1,3 @@
+import fs from 'node:fs';
+const selections={amore:a=>a.filter(u=>u.includes('medium_jpg')).slice(0,3),space:a=>a.filter(u=>u.includes('board_img')).slice(0,3),dream:a=>a.filter(u=>u.includes('DSC_')).slice(0,3),nakwon:a=>a.slice(0,1),banpo:a=>a.filter(u=>u.includes('2021/07')).slice(1,3)};
+await Promise.all(Object.entries(selections).flatMap(([key,pick])=>pick(JSON.parse(fs.readFileSync(`.local/model-references/${key}-images.json`))).map(async(url,i)=>{const r=await fetch(url);if(!r.ok)throw Error(`${r.status} ${url}`);fs.writeFileSync(`.local/model-references/${key}-${i}.jpg`,Buffer.from(await r.arrayBuffer()));})));

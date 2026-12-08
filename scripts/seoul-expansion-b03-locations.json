@@ -1,0 +1,988 @@
+[
+  {
+    "id": "PT-101",
+    "longitude": 126.9871375,
+    "latitude": 37.5685749,
+    "matchedName": "삼일빌딩",
+    "source": "https://www.openstreetmap.org/way/355906424",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-103",
+    "latitude": 37.5709994,
+    "longitude": 126.9780278,
+    "matchedName": "교보생명빌딩",
+    "source": "https://www.openstreetmap.org/way/141957172",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-104",
+    "longitude": 126.9803322,
+    "latitude": 37.5697723,
+    "matchedName": "SK 서린빌딩",
+    "source": "https://www.openstreetmap.org/way/141957173",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-105",
+    "longitude": 126.9782869,
+    "latitude": 37.5684219,
+    "matchedName": "서울파이낸스센터",
+    "source": "https://www.openstreetmap.org/way/332565592",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-106",
+    "longitude": 127.0559028,
+    "latitude": 37.5056814,
+    "matchedName": "포스코센터빌딩 본동",
+    "source": "https://www.openstreetmap.org/way/466291216",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-107",
+    "latitude": 37.51035,
+    "longitude": 127.06104722,
+    "matchedName": "트레이드 타워",
+    "source": "https://ko.wikipedia.org/wiki/%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%93%9C%20%ED%83%80%EC%9B%8C",
+    "coordinateNote": "공개 문서 시설 대표점"
+  },
+  {
+    "id": "PT-111",
+    "latitude": 37.52521944,
+    "longitude": 126.926025,
+    "matchedName": "서울국제금융센터",
+    "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EA%B5%AD%EC%A0%9C%EA%B8%88%EC%9C%B5%EC%84%BC%ED%84%B0",
+    "coordinateNote": "공개 문서 시설 대표점"
+  },
+  {
+    "id": "PT-112",
+    "longitude": 126.9769904,
+    "latitude": 37.5785445,
+    "matchedName": "근정전",
+    "source": "https://www.openstreetmap.org/way/170199428",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-113",
+    "longitude": 126.9770502,
+    "latitude": 37.5823817,
+    "matchedName": "향원정",
+    "source": "https://www.openstreetmap.org/way/842192001",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-114",
+    "longitude": 126.9899805,
+    "latitude": 37.5778607,
+    "matchedName": "돈화문",
+    "source": "https://www.openstreetmap.org/way/170199455",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-115",
+    "longitude": 126.9929556,
+    "latitude": 37.581562,
+    "matchedName": "부용정",
+    "source": "https://www.openstreetmap.org/way/787987137",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-116",
+    "longitude": 126.9935036,
+    "latitude": 37.5787573,
+    "matchedName": "낙선재",
+    "source": "https://www.openstreetmap.org/way/612979926",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-117",
+    "longitude": 126.9949272,
+    "latitude": 37.5787659,
+    "matchedName": "명정전",
+    "source": "https://www.openstreetmap.org/way/380863260",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-118",
+    "longitude": 126.9940418,
+    "latitude": 37.5829841,
+    "matchedName": "대온실",
+    "source": "https://www.openstreetmap.org/way/170403825",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-119",
+    "longitude": 126.9748232,
+    "latitude": 37.5658117,
+    "matchedName": "중화전",
+    "source": "https://www.openstreetmap.org/way/181574577",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-120",
+    "longitude": 126.9756503,
+    "latitude": 37.5664517,
+    "matchedName": "정관헌",
+    "source": "https://www.openstreetmap.org/way/381755268",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-121",
+    "latitude": 37.5714335,
+    "longitude": 126.9680623,
+    "matchedName": "숭정전",
+    "source": "https://www.openstreetmap.org/way/196072052",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-122",
+    "latitude": 37.595525,
+    "longitude": 126.9810911,
+    "matchedName": "숙정문",
+    "source": "https://www.openstreetmap.org/way/607913396",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-123",
+    "longitude": 126.9836102,
+    "latitude": 37.5698518,
+    "matchedName": "보신각",
+    "source": "https://www.openstreetmap.org/way/141957163",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-124",
+    "longitude": 126.995726,
+    "latitude": 37.5861328,
+    "matchedName": "명륜당",
+    "source": "https://www.openstreetmap.org/way/415700719",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-125",
+    "longitude": 126.9805034,
+    "latitude": 37.5620656,
+    "matchedName": "한국은행 화폐박물관",
+    "source": "https://www.openstreetmap.org/way/348489095",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-126",
+    "longitude": 126.9821323,
+    "latitude": 37.5616107,
+    "matchedName": "서울중앙우체국",
+    "source": "https://www.openstreetmap.org/way/775236382",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-127",
+    "longitude": 126.9765657,
+    "latitude": 37.5675494,
+    "matchedName": "서울특별시의회",
+    "source": "https://www.openstreetmap.org/way/223418692",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-128",
+    "longitude": 126.9738078,
+    "latitude": 37.5641598,
+    "matchedName": "서울시립미술관",
+    "source": "https://www.openstreetmap.org/way/626112515",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-129",
+    "longitude": 126.973845,
+    "latitude": 37.5659091,
+    "matchedName": "국립현대미술관 덕수궁관",
+    "source": "https://www.openstreetmap.org/relation/10718798",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-130",
+    "longitude": 126.972523,
+    "latitude": 37.5665535,
+    "matchedName": "중명전",
+    "source": "https://www.openstreetmap.org/relation/10754626",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-131",
+    "latitude": 37.5681,
+    "longitude": 126.9716,
+    "source": "https://travel.makka.co.kr/place/250362/",
+    "coordinateNote": "시설 안내 페이지 지도 좌표"
+  },
+  {
+    "id": "PT-132",
+    "latitude": 37.5650076,
+    "longitude": 126.9796693,
+    "matchedName": "환구단",
+    "source": "https://www.openstreetmap.org/way/487584156",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-133",
+    "longitude": 126.9726922,
+    "latitude": 37.565381,
+    "matchedName": "정동교회",
+    "source": "https://www.openstreetmap.org/way/766091923",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-134",
+    "longitude": 126.9760864,
+    "latitude": 37.5670639,
+    "matchedName": "대한성공회 서울주교좌성당",
+    "source": "https://www.openstreetmap.org/node/13715588483",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-135",
+    "longitude": 126.9871556,
+    "latitude": 37.5631588,
+    "matchedName": "명동대성당",
+    "source": "https://www.openstreetmap.org/way/355630939",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-136",
+    "latitude": 37.56763889,
+    "longitude": 126.97361111,
+    "matchedName": "구세군 중앙회관",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B5%AC%EC%84%B8%EA%B5%B0%20%EC%A4%91%EC%95%99%ED%9A%8C%EA%B4%80",
+    "coordinateNote": "공개 문서 시설 대표점"
+  },
+  {
+    "id": "PT-137",
+    "longitude": 126.9726355,
+    "latitude": 37.5640041,
+    "matchedName": "배재학당 역사박물관",
+    "source": "https://www.openstreetmap.org/way/776579152",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-138",
+    "longitude": 126.9712839,
+    "latitude": 37.566219,
+    "matchedName": "심슨기념관",
+    "source": "https://www.openstreetmap.org/way/640456626",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-139",
+    "latitude": 37.5765519,
+    "longitude": 126.9834467,
+    "matchedName": "서울공예박물관",
+    "source": "https://www.openstreetmap.org/way/237615585",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-140",
+    "longitude": 126.9832856,
+    "latitude": 37.5797536,
+    "matchedName": "서울교육박물관",
+    "source": "https://www.openstreetmap.org/way/301282717",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-141",
+    "longitude": 126.9680165,
+    "latitude": 37.5683861,
+    "matchedName": "경교장",
+    "source": "https://www.openstreetmap.org/way/463189325",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-143",
+    "longitude": 127.0032472,
+    "latitude": 37.5803835,
+    "matchedName": "아르코미술관",
+    "source": "https://www.openstreetmap.org/node/368726120",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-144",
+    "longitude": 127.0029113,
+    "latitude": 37.5811808,
+    "matchedName": "아르코예술극장",
+    "source": "https://www.openstreetmap.org/way/416291717",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-146",
+    "longitude": 126.9263497,
+    "latitude": 37.6152812,
+    "matchedName": "불광동성당",
+    "source": "https://www.openstreetmap.org/node/4580152134",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-147",
+    "latitude": 37.54444444,
+    "longitude": 126.91166667,
+    "matchedName": "서울 양화나루와 잠두봉 유적",
+    "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%20%EC%96%91%ED%99%94%EB%82%98%EB%A3%A8%EC%99%80%20%EC%9E%A0%EB%91%90%EB%B4%89%20%EC%9C%A0%EC%A0%81",
+    "coordinateNote": "공개 문서 시설 대표점"
+  },
+  {
+    "id": "PT-148",
+    "latitude": 37.486785898,
+    "longitude": 127.034184588,
+    "source": "https://catholicmap.net/parish/dogok-yangjaedong",
+    "coordinateNote": "시설 안내 페이지 지도 좌표"
+  },
+  {
+    "id": "PT-150",
+    "longitude": 126.9848198,
+    "latitude": 37.5742559,
+    "matchedName": "쌈지길",
+    "source": "https://www.openstreetmap.org/relation/14280713",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-151",
+    "latitude": 37.4589349,
+    "longitude": 126.952419,
+    "matchedName": "관정도서관",
+    "source": "https://www.openstreetmap.org/way/329398175",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-157",
+    "latitude": 37.524782,
+    "longitude": 127.046502,
+    "source": "https://travel.makka.co.kr/place/2906162/",
+    "coordinateNote": "시설 안내 페이지 지도 좌표"
+  },
+  {
+    "id": "PT-158",
+    "latitude": 37.5414046,
+    "longitude": 127.0569119,
+    "matchedName": "플로렌틴",
+    "source": "https://www.openstreetmap.org/node/13946959303",
+    "coordinateNote": "시설 내 입점 매장의 위치를 사용한 건물 대표점"
+  },
+  {
+    "id": "PT-159",
+    "longitude": 126.9839746,
+    "latitude": 37.5797465,
+    "matchedName": "현대카드 디자인 라이브러리",
+    "source": "https://www.openstreetmap.org/way/909381234",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-160",
+    "latitude": 37.5794832,
+    "longitude": 126.9787619,
+    "matchedName": "국립민속박물관",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EB%A6%BD%EB%AF%BC%EC%86%8D%EB%B0%95%EB%AC%BC%EA%B4%80",
+    "coordinateNote": "공개 문서 시설 대표점"
+  },
+  {
+    "id": "PT-161",
+    "latitude": 37.573834,
+    "longitude": 126.97811,
+    "matchedName": "대한민국역사박물관",
+    "source": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%97%AD%EC%82%AC%EB%B0%95%EB%AC%BC%EA%B4%80",
+    "coordinateNote": "공개 문서 시설 대표점"
+  },
+  {
+    "id": "PT-162",
+    "latitude": 37.570599,
+    "longitude": 126.97056,
+    "matchedName": "서울역사박물관",
+    "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EC%97%AD%EC%82%AC%EB%B0%95%EB%AC%BC%EA%B4%80",
+    "coordinateNote": "공개 문서 시설 대표점"
+  },
+  {
+    "id": "PT-163",
+    "latitude": 37.6080182,
+    "longitude": 126.9720283,
+    "matchedName": "서울시립미술아카이브",
+    "source": "https://www.openstreetmap.org/way/469903426",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-164",
+    "latitude": 37.5312274,
+    "longitude": 126.9171633,
+    "matchedName": "국회도서관",
+    "source": "https://www.openstreetmap.org/way/682332397",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-165",
+    "latitude": 37.4797475,
+    "longitude": 127.0133947,
+    "matchedName": "예술의 전당",
+    "source": "https://www.openstreetmap.org/way/606624825",
+    "coordinateNote": "예술의전당 단지 대표점"
+  },
+  {
+    "id": "PT-166",
+    "latitude": 37.5528577,
+    "longitude": 126.9999139,
+    "matchedName": "국립극장",
+    "source": "https://www.openstreetmap.org/way/486317493",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-167",
+    "latitude": 37.5639768,
+    "longitude": 126.9841424,
+    "matchedName": "명동예술극장",
+    "source": "https://www.openstreetmap.org/way/355626334",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-168",
+    "latitude": 37.56676,
+    "longitude": 126.975934,
+    "matchedName": "세실극장",
+    "source": "https://www.openstreetmap.org/node/368635469",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-169",
+    "latitude": 37.5658383,
+    "longitude": 126.8294147,
+    "matchedName": "LG아트센터 서울",
+    "source": "https://www.openstreetmap.org/way/643261411",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-170",
+    "latitude": 37.5175598,
+    "longitude": 126.9585668,
+    "matchedName": "노들섬",
+    "source": "https://www.openstreetmap.org/way/270343281",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-171",
+    "latitude": 37.5246641,
+    "longitude": 126.9167511,
+    "matchedName": "KBS 본관",
+    "source": "https://www.openstreetmap.org/way/366369502",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-172",
+    "latitude": 37.5810603,
+    "longitude": 126.8905176,
+    "matchedName": "MBC",
+    "source": "https://www.openstreetmap.org/way/691116428",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-173",
+    "latitude": 37.5581698,
+    "longitude": 127.0067954,
+    "matchedName": "장충체육관",
+    "source": "https://www.openstreetmap.org/way/261343879",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-174",
+    "latitude": 37.5121831,
+    "longitude": 127.0726803,
+    "matchedName": "잠실야구장",
+    "source": "https://www.openstreetmap.org/relation/6114542",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-175",
+    "latitude": 37.5192242,
+    "longitude": 127.1274696,
+    "matchedName": "올림픽체조경기장",
+    "source": "https://www.openstreetmap.org/way/75956855",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-176",
+    "latitude": 37.5209011,
+    "longitude": 127.1266415,
+    "matchedName": "올림픽수영경기장",
+    "source": "https://www.openstreetmap.org/way/75956856",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-177",
+    "latitude": 37.5169,
+    "longitude": 127.1233338,
+    "matchedName": "벨로드롬",
+    "source": "https://www.openstreetmap.org/way/75956859",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-178",
+    "latitude": 37.5691286,
+    "longitude": 126.9952773,
+    "matchedName": "세운전자상가",
+    "source": "https://www.openstreetmap.org/way/26658456",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-180",
+    "latitude": 37.5669398,
+    "longitude": 126.9956061,
+    "matchedName": "끽비어컴퍼니",
+    "source": "https://www.openstreetmap.org/node/7018402886",
+    "coordinateNote": "시설 내 입점 매장의 위치를 사용한 건물 대표점"
+  },
+  {
+    "id": "PT-181",
+    "latitude": 37.5693742,
+    "longitude": 127.0045614,
+    "matchedName": "평화시장",
+    "source": "https://www.openstreetmap.org/way/759409643",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-182",
+    "latitude": 37.57,
+    "longitude": 126.999,
+    "matchedName": "광장시장",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B4%91%EC%9E%A5%EC%8B%9C%EC%9E%A5",
+    "coordinateNote": "공개 문서 시설 대표점"
+  },
+  {
+    "id": "PT-183",
+    "latitude": 37.5807552,
+    "longitude": 126.9699963,
+    "matchedName": "통인시장",
+    "source": "https://www.openstreetmap.org/way/307148952",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-184",
+    "latitude": 37.495358,
+    "longitude": 127.115692,
+    "matchedName": "가락몰 업무동",
+    "source": "https://www.openstreetmap.org/node/13890054860",
+    "coordinateNote": "가락몰 업무동 앞 지도 표지 대표점 · 정밀 건물 중심 추가 확인 필요"
+  },
+  {
+    "id": "PT-185",
+    "latitude": 37.51523056,
+    "longitude": 126.94106389,
+    "matchedName": "노량진수산시장",
+    "source": "https://ko.wikipedia.org/wiki/%EB%85%B8%EB%9F%89%EC%A7%84%EC%88%98%EC%82%B0%EC%8B%9C%EC%9E%A5",
+    "coordinateNote": "공개 문서 시설 대표점"
+  },
+  {
+    "id": "PT-186",
+    "latitude": 37.5650253,
+    "longitude": 126.898493,
+    "matchedName": "마포농수산물시장",
+    "source": "https://www.openstreetmap.org/way/38170384",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-187",
+    "latitude": 37.5610519,
+    "longitude": 126.9805722,
+    "matchedName": "신세계백화점 본점 더 헤리티지",
+    "source": "https://www.openstreetmap.org/way/301284814",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-188",
+    "latitude": 37.5648738,
+    "longitude": 126.9817344,
+    "matchedName": "롯데백화점",
+    "source": "https://www.openstreetmap.org/way/233592424",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-189",
+    "latitude": 37.52842434,
+    "longitude": 127.03987108000001,
+    "matchedName": "갤러리아백화점 웨스트",
+    "source": "https://www.openstreetmap.org/way/357034702",
+    "coordinateNote": "OSM 건물 중심 또는 시설 대표점"
+  },
+  {
+    "id": "PT-190",
+    "latitude": 37.5100608,
+    "longitude": 127.0601622,
+    "matchedName": "별마당도서관",
+    "source": "https://www.openstreetmap.org/way/837196099",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-191",
+    "latitude": 37.5110774,
+    "longitude": 127.0981905,
+    "matchedName": "롯데월드 어드벤처",
+    "source": "https://www.openstreetmap.org/node/4792473821",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-192",
+    "latitude": 37.5644569,
+    "longitude": 126.9800495,
+    "matchedName": "웨스틴조선호텔",
+    "source": "https://www.openstreetmap.org/way/223418028",
+    "coordinateNote": "호텔 부지 내 정원 대표점 · 본관 중심 추가 확인 필요"
+  },
+  {
+    "id": "PT-193",
+    "latitude": 37.5558605,
+    "longitude": 127.0051493,
+    "matchedName": "서울신라호텔",
+    "source": "https://www.openstreetmap.org/way/268851642",
+    "coordinateNote": "신라호텔 단지 대표점 · 영빈관 개별 중심 추가 확인 필요"
+  },
+  {
+    "id": "PT-194",
+    "latitude": 37.5395783,
+    "longitude": 126.9976508,
+    "matchedName": "그랜드하얏트 호텔",
+    "source": "https://www.openstreetmap.org/way/228802390",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-195",
+    "latitude": 37.5553271,
+    "longitude": 127.1101533,
+    "matchedName": "그랜드 워커힐 서울",
+    "source": "https://www.openstreetmap.org/node/7066037649",
+    "coordinateNote": "워커힐 단지 대표점 · 더글라스 하우스 개별 중심 추가 확인 필요"
+  },
+  {
+    "id": "PT-196",
+    "latitude": 37.5168695,
+    "longitude": 126.9044022,
+    "matchedName": "오월의종",
+    "source": "https://www.openstreetmap.org/node/12058685803",
+    "coordinateNote": "옛 사무동 내 오월의종 위치"
+  },
+  {
+    "id": "PT-197",
+    "latitude": 37.5715903,
+    "longitude": 126.8937769,
+    "matchedName": "문화비축기지 T2 공연장",
+    "source": "https://www.openstreetmap.org/node/13805210084",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-198",
+    "latitude": 37.5534931,
+    "longitude": 126.8971829,
+    "matchedName": "서울함공원",
+    "source": "https://www.openstreetmap.org/way/583278627",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-199",
+    "latitude": 37.5627476,
+    "longitude": 126.8912017,
+    "matchedName": "서울에너지드림센터",
+    "source": "https://www.openstreetmap.org/way/267915920",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-200",
+    "latitude": 37.5711357,
+    "longitude": 126.880597,
+    "matchedName": "마포자원회수시설",
+    "source": "https://www.openstreetmap.org/way/474190176",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-201",
+    "latitude": 37.5441453,
+    "longitude": 126.9180281,
+    "matchedName": "서울화력발전소",
+    "source": "https://www.openstreetmap.org/way/306198188",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-202",
+    "latitude": 37.5418247,
+    "longitude": 127.0564591,
+    "matchedName": "대림창고",
+    "source": "https://www.openstreetmap.org/node/6333764786",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-203",
+    "latitude": 37.570712,
+    "longitude": 126.895611,
+    "source": "https://fpt.purpleo.co.kr/view/19817",
+    "coordinateNote": "T1 시설 안내에 등록된 대표 좌표 · 실제 탱크 중심 추가 확인 필요"
+  },
+  {
+    "id": "PT-204",
+    "latitude": 37.5593046,
+    "longitude": 126.9421451,
+    "matchedName": "경의선 신촌역 광장",
+    "source": "https://www.openstreetmap.org/way/1471545556",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-205",
+    "latitude": 37.56,
+    "longitude": 126.97,
+    "matchedName": "서울로 7017",
+    "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EB%A1%9C%207017",
+    "coordinateNote": "공개 문서 시설 대표점"
+  },
+  {
+    "id": "PT-206",
+    "latitude": 37.522302,
+    "longitude": 127.104118,
+    "matchedName": "서울책보고",
+    "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EC%B1%85%EB%B3%B4%EA%B3%A0",
+    "coordinateNote": "공개 문서 시설 대표점"
+  },
+  {
+    "id": "PT-207",
+    "latitude": 37.5973997,
+    "longitude": 126.9841405,
+    "matchedName": "삼청각",
+    "source": "https://www.openstreetmap.org/way/415860910",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-208",
+    "latitude": 37.5708,
+    "longitude": 126.8942,
+    "source": "https://ko.wikipedia.org/wiki/문화비축기지",
+    "coordinateNote": "문화비축기지 단지 대표점 · T4 개별 중심 추가 확인 필요"
+  },
+  {
+    "id": "PT-209",
+    "latitude": 37.5823845,
+    "longitude": 126.9821147,
+    "matchedName": "Baek In-je House",
+    "source": "https://www.openstreetmap.org/node/7230569985",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-210",
+    "latitude": 37.579046,
+    "longitude": 126.9863882,
+    "matchedName": "북촌문화센터",
+    "source": "https://www.openstreetmap.org/node/4243714890",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-211",
+    "latitude": 37.5949836,
+    "longitude": 126.994974,
+    "matchedName": "수연산방",
+    "source": "https://www.openstreetmap.org/node/6535540685",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-212",
+    "latitude": 37.5929918,
+    "longitude": 127.0004178,
+    "matchedName": "최순우옛집",
+    "source": "https://www.openstreetmap.org/node/6251301531",
+    "coordinateNote": "OSM 건물 중심 또는 시설 대표점"
+  },
+  {
+    "id": "PT-213",
+    "latitude": 37.5921136,
+    "longitude": 126.9670368,
+    "matchedName": "윤동주문학관",
+    "source": "https://www.openstreetmap.org/way/607913395",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-214",
+    "latitude": 37.57305556,
+    "longitude": 126.96361111,
+    "matchedName": "딜쿠샤",
+    "source": "https://ko.wikipedia.org/wiki/%EB%94%9C%EC%BF%A0%EC%83%A4",
+    "coordinateNote": "공개 문서 시설 대표점"
+  },
+  {
+    "id": "PT-215",
+    "latitude": 37.5716808,
+    "longitude": 126.9651015,
+    "matchedName": "홍난파 가옥",
+    "source": "https://www.openstreetmap.org/way/608947587",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-216",
+    "latitude": 37.57833333,
+    "longitude": 127.00638889,
+    "matchedName": "이화장",
+    "source": "https://ko.wikipedia.org/wiki/%EC%9D%B4%ED%99%94%EC%9E%A5",
+    "coordinateNote": "공개 문서 시설 대표점"
+  },
+  {
+    "id": "PT-217",
+    "latitude": 37.57611111,
+    "longitude": 126.98722222,
+    "matchedName": "운현궁",
+    "source": "https://ko.wikipedia.org/wiki/%EC%9A%B4%ED%98%84%EA%B6%81",
+    "coordinateNote": "공개 문서 시설 대표점"
+  },
+  {
+    "id": "PT-218",
+    "latitude": 37.56633333,
+    "longitude": 126.93875,
+    "matchedName": "연세대학교 언더우드관",
+    "source": "https://ko.wikipedia.org/wiki/%EC%97%B0%EC%84%B8%EB%8C%80%ED%95%99%EA%B5%90%20%EC%96%B8%EB%8D%94%EC%9A%B0%EB%93%9C%EA%B4%80",
+    "coordinateNote": "공개 문서 시설 대표점"
+  },
+  {
+    "id": "PT-219",
+    "latitude": 37.5895321,
+    "longitude": 127.0323605,
+    "matchedName": "본관",
+    "source": "https://www.openstreetmap.org/way/183044140",
+    "coordinateNote": "OSM 본관 대표점"
+  },
+  {
+    "id": "PT-220",
+    "latitude": 37.56261086,
+    "longitude": 126.9475517,
+    "matchedName": "본관",
+    "source": "https://www.openstreetmap.org/way/452610845",
+    "coordinateNote": "OSM 건물 중심 또는 시설 대표점"
+  },
+  {
+    "id": "PT-221",
+    "latitude": 37.5986587,
+    "longitude": 127.0527803,
+    "matchedName": "평화의전당",
+    "source": "https://www.openstreetmap.org/way/261207462",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-222",
+    "latitude": 37.59944,
+    "longitude": 127.00923,
+    "matchedName": "교수단지",
+    "source": "https://www.openstreetmap.org/node/357865070",
+    "coordinateNote": "교수단지 정류장으로 확인한 마을 대표점 · 개별 사유주택 좌표가 아님"
+  },
+  {
+    "id": "PT-223",
+    "latitude": 37.53173105555556,
+    "longitude": 127.0279915,
+    "matchedName": "71동",
+    "source": "https://www.openstreetmap.org/way/192760528",
+    "coordinateNote": "대표 주동 71동 위치"
+  },
+  {
+    "id": "PT-224",
+    "latitude": 37.4975404,
+    "longitude": 127.0653141,
+    "matchedName": "한보은마아파트",
+    "source": "https://www.openstreetmap.org/way/379530474",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-225",
+    "latitude": 37.5200757,
+    "longitude": 126.9354748,
+    "matchedName": "13동",
+    "source": "https://www.openstreetmap.org/way/681797988",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-226",
+    "latitude": 37.4886,
+    "longitude": 127.05296389,
+    "matchedName": "삼성 타워팰리스",
+    "source": "https://ko.wikipedia.org/wiki/%EC%82%BC%EC%84%B1%20%ED%83%80%EC%9B%8C%ED%8C%B0%EB%A6%AC%EC%8A%A4",
+    "coordinateNote": "공개 문서 시설 대표점"
+  },
+  {
+    "id": "PT-227",
+    "latitude": 37.51755556,
+    "longitude": 126.95888889,
+    "matchedName": "한강대교",
+    "source": "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B0%95%EB%8C%80%EA%B5%90",
+    "coordinateNote": "공개 문서 시설 대표점"
+  },
+  {
+    "id": "PT-228",
+    "latitude": 37.5204516,
+    "longitude": 126.9524935,
+    "matchedName": "한강철교",
+    "source": "https://www.openstreetmap.org/relation/11970744",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-230",
+    "latitude": 37.5369491,
+    "longitude": 127.0350147,
+    "matchedName": "성수대교",
+    "source": "https://www.openstreetmap.org/way/1042090895",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-231",
+    "latitude": 37.510895,
+    "longitude": 126.9819234,
+    "matchedName": "동작대교",
+    "source": "https://www.openstreetmap.org/way/870733632",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-232",
+    "latitude": 37.5542706,
+    "longitude": 126.884283,
+    "matchedName": "월드컵대교",
+    "source": "https://www.openstreetmap.org/relation/19843816",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-233",
+    "latitude": 37.5880387,
+    "longitude": 126.8265484,
+    "matchedName": "방화대교",
+    "source": "https://www.openstreetmap.org/way/261477847",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-234",
+    "latitude": 37.5424652,
+    "longitude": 126.9030096,
+    "matchedName": "양화대교",
+    "source": "https://www.openstreetmap.org/way/872068120",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-235",
+    "latitude": 37.5431304,
+    "longitude": 126.8965223,
+    "matchedName": "선유교",
+    "source": "https://www.openstreetmap.org/way/270322121",
+    "coordinateNote": "OSM 시설 또는 단지 대표점"
+  },
+  {
+    "id": "PT-237",
+    "latitude": 37.5498199,
+    "longitude": 127.082449,
+    "matchedName": "팔각당",
+    "source": "https://www.openstreetmap.org/way/629022482",
+    "coordinateNote": "OSM 시설 대표점"
+  },
+  {
+    "id": "PT-238",
+    "latitude": 37.54238892,
+    "longitude": 127.03239441,
+    "source": "https://map.sd.go.kr/trip_new/tMap.jsp",
+    "coordinateNote": "성동구 여행지도 보행가교 위치"
+  },
+  {
+    "id": "PT-239",
+    "latitude": 37.515,
+    "longitude": 127.05777778,
+    "matchedName": "봉은사",
+    "source": "https://ko.wikipedia.org/wiki/%EB%B4%89%EC%9D%80%EC%82%AC",
+    "coordinateNote": "공개 문서 시설 대표점"
+  }
+]

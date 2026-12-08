@@ -1,0 +1,13 @@
+import fs from 'node:fs';
+import {makeDDP,reference,outline,roofs} from './ddp-reviewed-study.mjs';
+import {faces,glb,render} from './voxel-artifacts.mjs';
+const model=makeDDP(),mesh=faces(model),dir='apps/web/public/studies/ddp-review/',filename='PT-007_DDP_v04';
+fs.mkdirSync(dir,{recursive:true});fs.writeFileSync(dir+filename+'.glb',glb(model,mesh));fs.writeFileSync(dir+filename+'.voxels.json',JSON.stringify({id:model.id,pitch:model.pitch,units:'meters',cells:model.cells}));
+const angles=[['',23,315],['-east',0,90],['-west',0,270],['-top',90,0],['-south',0,0],['-rear',23,135]];
+for(const [suffix,elevation,azimuth] of angles)fs.writeFileSync(dir+filename+suffix+'.png',render(mesh,{elevation,azimuth}));
+const bounds=cells=>{const min=[Infinity,Infinity,Infinity],max=[-Infinity,-Infinity,-Infinity];for(const c of cells)for(const [i,k] of ['x','y','z'].entries()){min[i]=Math.min(min[i],c[k]);max[i]=Math.max(max[i],c[k]+1);}return {min,max,size:max.map((v,i)=>(v-min[i])*model.pitch)};};
+const building=bounds(model.cells.filter(c=>c.part==='building')),all=bounds(model.cells);
+const record={id:model.id,number:7,name:model.name,english:model.english,description:model.description,brief:model.description,filename,voxels:model.cells.length,triangles:mesh.length*2,voxelMeters:model.pitch,dimensions:all.size,palette:[...new Set(model.cells.map(c=>c.color))],sources:model.sources,reviewStatus:model.reviewStatus,revision:4,views:[filename+'-rear.png',filename+'-top.png',filename+'-west.png',filename+'-east.png',filename+'-south.png'],viewLabels:['반대편에서 보기','배치도와 같은 방향으로 보기','서측 입면','동측 입면','남측 입면']};
+fs.writeFileSync(dir+'manifest.json',JSON.stringify([record],null,2));
+fs.writeFileSync(dir+'review-measurements.json',JSON.stringify({reference,building,site:all,outline,roofAreas:roofs.length,notes:['축척 막대를 읽은 추정치. 실측 검증 아님.','외피의 상세 패널 분할·곡률 및 지하층은 생략.','본 지도 모델과 분리된 단독 검토 시안.']},null,2));
+console.log(JSON.stringify({building:building.size,site:all.size,voxels:model.cells.length,triangles:mesh.length*2}));

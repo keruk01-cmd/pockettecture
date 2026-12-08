@@ -1,0 +1,12 @@
+import fs from 'node:fs';
+const models=JSON.parse(fs.readFileSync('apps/web/public/studies/seoul-reviewed/manifest.json','utf8'));
+const pictures={6:'cityhall-0',7:'ddp-0',46:'photo-0',49:'buk-0',65:'gocheok-0',82:'moa-0',110:'amore-0',142:'space-1',179:'nakwon-0',229:'banpo-0',236:'dream-0'};
+const escape=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
+const cards=models.map(m=>{
+ const image=pictures[m.number],path=image&&`model-references/${image}.jpg`,photo=path&&fs.existsSync('.local/'+path)?`<img src="${path}" alt="${escape(m.name)} 참고 사진">`:'<p>현장 사진 대조 추가 필요 — 현재 문헌·공개 자료 기반 시안</p>';
+ const extra=(m.views||[]).map((view,i)=>`<figure><img src="../apps/web/public/studies/seoul-reviewed/${escape(view)}" alt="${i===0?'반대편':'배치'}"><figcaption>${i===0?'반대편 입면':'배치 확인'}</figcaption></figure>`).join('');
+ const previous=m.revision===3?`<details><summary>이전 v02와 비교</summary><img src="../apps/web/public/studies/seoul-reviewed/${escape(m.filename.replace('_v03','_v02'))}.png" alt="이전 시안"></details>`:'';
+ return `<article><h2>${escape(m.name)}</h2><div class="pair"><figure>${photo}<figcaption>공개 자료 — 원저작자 권리 유지, 로컬 검토용</figcaption></figure><figure><img src="../apps/web/public/studies/seoul-reviewed/${escape(m.filename)}.png" alt="현재 모델"><figcaption>현재 v0${m.revision} 시안 · 실측 모델 아님</figcaption></figure>${extra}</div>${previous}<p>${escape(m.brief)}</p><p>${m.sources.map((url,i)=>`<a href="${escape(url)}">참고 출처 ${i+1}</a>`).join(' · ')}</p></article>`;
+});
+fs.mkdirSync('.local',{recursive:true});fs.writeFileSync('.local/model-reference-comparison.html',`<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>건물 자료·시안 대조</title><style>body{font:16px system-ui;background:#edf0e9;color:#253a32;max-width:1300px;margin:auto;padding:30px}article{background:white;padding:24px;margin:24px 0;border-radius:16px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:20px}figure{margin:0}img{width:100%;height:420px;object-fit:contain;background:#f5f6f1}figcaption{font-size:13px;margin-top:8px}a{color:#29695a}@media(max-width:700px){.pair{grid-template-columns:1fr}img{height:300px}}</style><h1>건물 자료와 현재 시안 대조</h1><p>105개 중 자료를 참조해 개정·추가한 12개입니다. 이 12개도 정확도 검수가 끝난 완성본이 아니며, 나머지 93개는 개별 자료 대조 개선이 남아 있습니다. 서울시청·DDP 등은 입면과 평면의 추가 보정이 필요합니다.</p>${cards.join('')}</html>`);
+console.log(`Created local comparison for ${models.length} models; photos remain outside public assets.`);

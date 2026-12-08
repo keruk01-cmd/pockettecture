@@ -1,0 +1,386 @@
+[
+  {
+    "id": "PT-102",
+    "name": "종로타워",
+    "english": "Jongno Tower",
+    "pitch": 1.5,
+    "description": "세 코어 · 하부 곡면과 상부 직육면체 · 공중에 뜬 고리와 관통 보이드",
+    "district": "종로구",
+    "brief": "세 코어 · 하부 곡면과 상부 직육면체 · 공중에 뜬 고리와 관통 보이드",
+    "massConcept": "세 코어 · 하부 곡면과 상부 직육면체 · 공중에 뜬 고리와 관통 보이드",
+    "sources": [
+      "https://www.rvapc.com/works/jongno-tower/"
+    ],
+    "revision": 1,
+    "batch": "2026-12-b02",
+    "reviewStatus": "사진·건축 자료 기반 매스 시안 · 비례 단순화 · 실측 아님",
+    "filename": "PT-102_SeoulAsset102_v01",
+    "voxels": 120708,
+    "triangles": 72628,
+    "voxelMeters": 1.5,
+    "dimensions": [
+      103.5,
+      153,
+      82.5
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#445f68",
+      "#729ca6",
+      "#dedfd5",
+      "#343d41"
+    ],
+    "views": [
+      "PT-102_SeoulAsset102_v01-rear.png",
+      "PT-102_SeoulAsset102_v01-top.png"
+    ]
+  },
+  {
+    "id": "PT-108",
+    "name": "강남 교보타워",
+    "english": "Kyobo Tower",
+    "pitch": 1.5,
+    "description": "벽돌 쌍탑 · 뒤로 물러난 연결부 · 상부 유리 브리지",
+    "district": "서초구",
+    "brief": "벽돌 쌍탑 · 뒤로 물러난 연결부 · 상부 유리 브리지",
+    "massConcept": "벽돌 쌍탑 · 뒤로 물러난 연결부 · 상부 유리 브리지",
+    "sources": [
+      "https://www.cja.co.kr/en-gb/projects/kyobo-tower"
+    ],
+    "revision": 1,
+    "batch": "2026-12-b02",
+    "reviewStatus": "사진·건축 자료 기반 매스 시안 · 비례 단순화 · 실측 아님",
+    "filename": "PT-108_SeoulAsset108_v01",
+    "voxels": 211284,
+    "triangles": 74264,
+    "voxelMeters": 1.5,
+    "dimensions": [
+      103.5,
+      130.5,
+      82.5
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#995f4d",
+      "#343d41",
+      "#dedfd5",
+      "#729ca6",
+      "#445f68",
+      "#8b594b"
+    ],
+    "views": [
+      "PT-108_SeoulAsset108_v01-rear.png",
+      "PT-108_SeoulAsset108_v01-top.png"
+    ]
+  },
+  {
+    "id": "PT-109",
+    "name": "GT타워",
+    "english": "GT Tower East",
+    "pitch": 1.5,
+    "description": "대각선 방향 층 이동 · 연속 물결 입면 · 회전하지 않는 층판",
+    "district": "서초구",
+    "brief": "대각선 방향 층 이동 · 연속 물결 입면 · 회전하지 않는 층판",
+    "massConcept": "대각선 방향 층 이동 · 연속 물결 입면 · 회전하지 않는 층판",
+    "sources": [
+      "https://www.arch2o.com/gt-tower-east-architectenconsort/"
+    ],
+    "revision": 1,
+    "batch": "2026-12-b02",
+    "reviewStatus": "사진·건축 자료 기반 매스 시안 · 비례 단순화 · 실측 아님",
+    "filename": "PT-109_SeoulAsset109_v01",
+    "voxels": 114709,
+    "triangles": 42844,
+    "voxelMeters": 1.5,
+    "dimensions": [
+      82.5,
+      138,
+      76.5
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#b7b9b2",
+      "#445f68",
+      "#729ca6",
+      "#537d8c"
+    ],
+    "views": [
+      "PT-109_SeoulAsset109_v01-rear.png",
+      "PT-109_SeoulAsset109_v01-top.png"
+    ]
+  },
+  {
+    "id": "PT-145",
+    "name": "경동교회",
+    "english": "Kyungdong Church",
+    "pitch": 1.5,
+    "description": "접힌 벽돌 덩어리 · 상승하는 지붕 · 측면 진입 계단",
+    "district": "중구",
+    "brief": "접힌 벽돌 덩어리 · 상승하는 지붕 · 측면 진입 계단",
+    "massConcept": "접힌 벽돌 덩어리 · 상승하는 지붕 · 측면 진입 계단",
+    "sources": [
+      "https://www.koreatimes.co.kr/lifestyle/travel-food/20260802/church-without-a-cross-step-into-koreas-most-unusual-place-of-worship"
+    ],
+    "revision": 1,
+    "batch": "2026-12-b02",
+    "reviewStatus": "사진·건축 자료 기반 매스 시안 · 비례 단순화 · 실측 아님",
+    "filename": "PT-145_SeoulAsset145_v01",
+    "voxels": 92710,
+    "triangles": 39132,
+    "voxelMeters": 1.5,
+    "dimensions": [
+      106.5,
+      69,
+      91.5
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#76675d",
+      "#756452",
+      "#8b7462",
+      "#343d41",
+      "#423f3c",
+      "#b7b9b2"
+    ],
+    "views": [
+      "PT-145_SeoulAsset145_v01-rear.png",
+      "PT-145_SeoulAsset145_v01-top.png"
+    ]
+  },
+  {
+    "id": "PT-149",
+    "name": "웰콤시티",
+    "english": "Welcomm City",
+    "pitch": 1.5,
+    "description": "하나의 콘크리트 기단 · 네 코르텐 매스 · 세 개의 열린 틈",
+    "district": "중구",
+    "brief": "하나의 콘크리트 기단 · 네 코르텐 매스 · 세 개의 열린 틈",
+    "massConcept": "하나의 콘크리트 기단 · 네 코르텐 매스 · 세 개의 열린 틈",
+    "sources": [
+      "https://iroje.com/project/welcomm-city/"
+    ],
+    "revision": 1,
+    "batch": "2026-12-b02",
+    "reviewStatus": "사진·건축 자료 기반 매스 시안 · 비례 단순화 · 실측 아님",
+    "filename": "PT-149_SeoulAsset149_v01",
+    "voxels": 92252,
+    "triangles": 45964,
+    "voxelMeters": 1.5,
+    "dimensions": [
+      130.5,
+      58.5,
+      79.5
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#b7b9b2",
+      "#dedfd5",
+      "#88503a",
+      "#343d41",
+      "#935941"
+    ],
+    "views": [
+      "PT-149_SeoulAsset149_v01-rear.png",
+      "PT-149_SeoulAsset149_v01-top.png"
+    ]
+  },
+  {
+    "id": "PT-152",
+    "name": "리움미술관",
+    "english": "Leeum Museum",
+    "pitch": 1.5,
+    "description": "테라코타 원통 · 분절된 검은 전시실 · 낮은 유리 교육동과 공용 마당",
+    "district": "용산구",
+    "brief": "테라코타 원통 · 분절된 검은 전시실 · 낮은 유리 교육동과 공용 마당",
+    "massConcept": "테라코타 원통 · 분절된 검은 전시실 · 낮은 유리 교육동과 공용 마당",
+    "sources": [
+      "https://www.jeannouvel.com/en/projects/musee-leeum/"
+    ],
+    "revision": 1,
+    "batch": "2026-12-b02",
+    "reviewStatus": "사진·건축 자료 기반 매스 시안 · 비례 단순화 · 실측 아님",
+    "filename": "PT-152_SeoulAsset152_v01",
+    "voxels": 126732,
+    "triangles": 65564,
+    "voxelMeters": 1.5,
+    "dimensions": [
+      145.5,
+      54,
+      121.5
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#ad775c",
+      "#a46c53",
+      "#bc8567",
+      "#dedfd5",
+      "#729ca6",
+      "#8f604b",
+      "#445f68",
+      "#343d41",
+      "#353b40",
+      "#434449"
+    ],
+    "views": [
+      "PT-152_SeoulAsset152_v01-rear.png",
+      "PT-152_SeoulAsset152_v01-top.png"
+    ]
+  },
+  {
+    "id": "PT-153",
+    "name": "송은",
+    "english": "SONGEUN",
+    "pitch": 1.5,
+    "description": "높은 도로변 벽 · 주거지로 낮아지는 하나의 경사 매스 · 측면 개구부",
+    "district": "강남구",
+    "brief": "높은 도로변 벽 · 주거지로 낮아지는 하나의 경사 매스 · 측면 개구부",
+    "massConcept": "높은 도로변 벽 · 주거지로 낮아지는 하나의 경사 매스 · 측면 개구부",
+    "sources": [
+      "https://vmspace.com/eng/project/project_view.html?base_seq=MTg3Nw%3D%3D"
+    ],
+    "revision": 1,
+    "batch": "2026-12-b02",
+    "reviewStatus": "사진·건축 자료 기반 매스 시안 · 비례 단순화 · 실측 아님",
+    "filename": "PT-153_SeoulAsset153_v01",
+    "voxels": 73981,
+    "triangles": 31808,
+    "voxelMeters": 1.5,
+    "dimensions": [
+      85.5,
+      99,
+      91.5
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#64866a",
+      "#c2c1b9",
+      "#babbb3",
+      "#343d41",
+      "#729ca6"
+    ],
+    "views": [
+      "PT-153_SeoulAsset153_v01-rear.png",
+      "PT-153_SeoulAsset153_v01-top.png"
+    ]
+  },
+  {
+    "id": "PT-154",
+    "name": "국제갤러리 K3",
+    "english": "Kukje Gallery K3",
+    "pitch": 1.5,
+    "description": "낮은 전시 상자 · 외부 원통 계단과 출입 돌출부 · 연속 은색 외피",
+    "district": "종로구",
+    "brief": "낮은 전시 상자 · 외부 원통 계단과 출입 돌출부 · 연속 은색 외피",
+    "massConcept": "낮은 전시 상자 · 외부 원통 계단과 출입 돌출부 · 연속 은색 외피",
+    "sources": [
+      "https://divisare.com/projects/303895-so-il-iwan-baan-kukje-gallery-k3"
+    ],
+    "revision": 1,
+    "batch": "2026-12-b02",
+    "reviewStatus": "사진·건축 자료 기반 매스 시안 · 비례 단순화 · 실측 아님",
+    "filename": "PT-154_SeoulAsset154_v01",
+    "voxels": 40978,
+    "triangles": 23760,
+    "voxelMeters": 1.5,
+    "dimensions": [
+      91.5,
+      40.5,
+      88.5
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#bec5c2",
+      "#cdd0c9",
+      "#b7b9b2",
+      "#343d41",
+      "#dedfd5"
+    ],
+    "views": [
+      "PT-154_SeoulAsset154_v01-rear.png",
+      "PT-154_SeoulAsset154_v01-top.png"
+    ]
+  },
+  {
+    "id": "PT-155",
+    "name": "부띠크모나코",
+    "english": "Boutique Monaco",
+    "pitch": 1.5,
+    "description": "C형 평면 · 수직으로 열린 중정 · 불규칙하게 파인 정원 보이드",
+    "district": "서초구",
+    "brief": "C형 평면 · 수직으로 열린 중정 · 불규칙하게 파인 정원 보이드",
+    "massConcept": "C형 평면 · 수직으로 열린 중정 · 불규칙하게 파인 정원 보이드",
+    "sources": [
+      "https://bldgblog.com/2007/11/study-in-mass/"
+    ],
+    "revision": 1,
+    "batch": "2026-12-b02",
+    "reviewStatus": "사진·건축 자료 기반 매스 시안 · 비례 단순화 · 실측 아님",
+    "filename": "PT-155_SeoulAsset155_v01",
+    "voxels": 150364,
+    "triangles": 58812,
+    "voxelMeters": 1.5,
+    "dimensions": [
+      97.5,
+      120,
+      88.5
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#445f68",
+      "#729ca6",
+      "#343d41",
+      "#64866a",
+      "#dedfd5"
+    ],
+    "views": [
+      "PT-155_SeoulAsset155_v01-rear.png",
+      "PT-155_SeoulAsset155_v01-top.png"
+    ]
+  },
+  {
+    "id": "PT-156",
+    "name": "어반하이브",
+    "english": "Urban Hive",
+    "pitch": 1.5,
+    "description": "후퇴한 유리 코어 · 관통 원형 구멍의 독립 외피 · 하부 사선 진입",
+    "district": "강남구",
+    "brief": "후퇴한 유리 코어 · 관통 원형 구멍의 독립 외피 · 하부 사선 진입",
+    "massConcept": "후퇴한 유리 코어 · 관통 원형 구멍의 독립 외피 · 하부 사선 진입",
+    "sources": [
+      "https://www.archdaily.com/498056/urban-hive-archium"
+    ],
+    "revision": 1,
+    "batch": "2026-12-b02",
+    "reviewStatus": "사진·건축 자료 기반 매스 시안 · 비례 단순화 · 실측 아님",
+    "filename": "PT-156_SeoulAsset156_v01",
+    "voxels": 108410,
+    "triangles": 86280,
+    "voxelMeters": 1.5,
+    "dimensions": [
+      76.5,
+      123,
+      76.5
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#445f68",
+      "#729ca6",
+      "#dedfd5",
+      "#343d41"
+    ],
+    "views": [
+      "PT-156_SeoulAsset156_v01-rear.png",
+      "PT-156_SeoulAsset156_v01-top.png"
+    ]
+  }
+]

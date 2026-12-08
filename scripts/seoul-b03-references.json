@@ -1,0 +1,934 @@
+[
+  {
+    "id": "PT-101",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%82%BC%EC%9D%BC%EB%B9%8C%EB%94%A9"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-103",
+    "sources": [
+      "https://openab.seoul.go.kr/build/detail.do?mgmBldrgstPk=1002129899",
+      "https://news.kyobo.com/medialibrary/company-building/",
+      "https://news.kyobo.com/%EA%B5%90%EB%B3%B4%EB%B9%8C%EB%94%A9-%EC%97%AD%EC%82%AC/"
+    ],
+    "referenceStatus": "공개 검색·시설 자료 참고"
+  },
+  {
+    "id": "PT-104",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/SK%EC%84%9C%EB%A6%B0%EB%B9%8C%EB%94%A9"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-105",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%ED%8C%8C%EC%9D%B4%EB%82%B8%EC%8A%A4%EC%84%BC%ED%84%B0"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-106",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%ED%8F%AC%EC%8A%A4%EC%BD%94%EC%84%BC%ED%84%B0"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-107",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%93%9C%20%ED%83%80%EC%9B%8C"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-111",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EA%B5%AD%EC%A0%9C%EA%B8%88%EC%9C%B5%EC%84%BC%ED%84%B0"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-112",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EA%B7%BC%EC%A0%95%EC%A0%84"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-113",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%ED%96%A5%EC%9B%90%EC%A0%95"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-114",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%8F%88%ED%99%94%EB%AC%B8"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-115",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%B6%80%EC%9A%A9%EC%A0%95"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-116",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%82%99%EC%84%A0%EC%9E%AC"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-117",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%AA%85%EC%A0%95%EC%A0%84"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-118",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%B0%BD%EA%B2%BD%EA%B6%81%20%EB%8C%80%EC%98%A8%EC%8B%A4"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-119",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%A4%91%ED%99%94%EC%A0%84%20%EB%B0%8F%20%EC%A4%91%ED%99%94%EB%AC%B8"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-120",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%A0%95%EA%B4%80%ED%97%8C"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-121",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%88%AD%EC%A0%95%EC%A0%84"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-122",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%88%99%EC%A0%95%EB%AC%B8"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-123",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%B3%B4%EC%8B%A0%EA%B0%81"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-124",
+    "sources": [
+      "https://encykorea.aks.ac.kr/Article/E0018255",
+      "https://digital.khs.go.kr/heri/heriDetail.do?ctptUid=13898859667928200187",
+      "https://contents.history.go.kr/mobile/km/view.do?levelId=km_039_0060_0030_0020"
+    ],
+    "referenceStatus": "공개 검색·시설 자료 참고"
+  },
+  {
+    "id": "PT-125",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%ED%99%94%ED%8F%90%EB%B0%95%EB%AC%BC%EA%B4%80"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-126",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EC%A4%91%EC%95%99%EC%9A%B0%EC%B2%B4%EA%B5%AD"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-127",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%EC%9D%98%ED%9A%8C"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-128",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EC%8B%9C%EB%A6%BD%EB%AF%B8%EC%88%A0%EA%B4%80"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-129",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EA%B5%AD%EB%A6%BD%ED%98%84%EB%8C%80%EB%AF%B8%EC%88%A0%EA%B4%80%20%EB%8D%95%EC%88%98%EA%B6%81%EA%B4%80"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-130",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%A4%91%EB%AA%85%EC%A0%84"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-131",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%20%EA%B5%AC%20%EB%9F%AC%EC%8B%9C%EC%95%84%20%EA%B3%B5%EC%82%AC%EA%B4%80"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-132",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%ED%99%A9%EA%B6%81%EC%9A%B0"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-133",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%A0%95%EB%8F%99%EC%A0%9C%EC%9D%BC%EA%B5%90%ED%9A%8C"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-134",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EC%A3%BC%EA%B5%90%EC%A2%8C%EC%84%B1%EB%8B%B9"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-135",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%AA%85%EB%8F%99%EC%84%B1%EB%8B%B9"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-136",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EA%B5%AC%EC%84%B8%EA%B5%B0%20%EC%A4%91%EC%95%99%ED%9A%8C%EA%B4%80"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-137",
+    "sources": [
+      "https://www.much.go.kr/cooperation/net/app.do",
+      "https://appenzeller.pcu.ac.kr/appenzeller/contents/298",
+      "https://korean.visitseoul.net/attractions/%EB%B0%B0%EC%9E%AC%ED%95%99%EB%8B%B9%EC%97%AD%EC%82%AC%EB%B0%95%EB%AC%BC%EA%B4%80/KOP006430"
+    ],
+    "referenceStatus": "공개 검색·시설 자료 참고"
+  },
+  {
+    "id": "PT-138",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%20%EC%9D%B4%ED%99%94%EC%97%AC%EC%9E%90%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90%20%EC%8B%AC%EC%8A%A8%EA%B8%B0%EB%85%90%EA%B4%80"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-139",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EA%B3%B5%EC%98%88%EB%B0%95%EB%AC%BC%EA%B4%80"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-140",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EA%B5%90%EC%9C%A1%EB%B0%95%EB%AC%BC%EA%B4%80"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-141",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EA%B2%BD%EA%B5%90%EC%9E%A5"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-143",
+    "sources": [
+      "https://www.arko.or.kr/artcenter/assets/download/2025_arko_art_center.pdf#page=5",
+      "https://www.arko.or.kr/artcenter/assets/download/2026_arko_art_center.pdf#page=6",
+      "https://www.arko.or.kr/artcenter/assets/download/2022_arko_art_center.pdf#page=6"
+    ],
+    "referenceStatus": "공개 검색·시설 자료 참고"
+  },
+  {
+    "id": "PT-144",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%95%84%EB%A5%B4%EC%BD%94%EC%98%88%EC%88%A0%EA%B7%B9%EC%9E%A5"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-146",
+    "sources": [
+      "https://futureheritage.seoul.go.kr/futureHeritageMeet/futureHeritage/view.do?htNo=295",
+      "https://www.bulgwang.or.kr/",
+      "https://www.bulgwang.or.kr/history"
+    ],
+    "referenceStatus": "공개 검색·시설 자료 참고"
+  },
+  {
+    "id": "PT-147",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%20%EC%96%91%ED%99%94%EB%82%98%EB%A3%A8%EC%99%80%20%EC%9E%A0%EB%91%90%EB%B4%89%20%EC%9C%A0%EC%A0%81"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-148",
+    "sources": [
+      "https://yangjae.kocd.co.kr/about/introduce.html",
+      "https://yangjae.kocd.co.kr/index.html",
+      "https://poi.catholic.or.kr/jubo/2025/2025-12-21.pdf#page=1"
+    ],
+    "referenceStatus": "공개 검색·시설 자료 참고"
+  },
+  {
+    "id": "PT-150",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%82%AC%EB%8F%99%20%EC%8C%88%EC%A7%80%EA%B8%B8"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-151",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EB%8C%80%ED%95%99%EA%B5%90%20%EC%A4%91%EC%95%99%EB%8F%84%EC%84%9C%EA%B4%80"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-157",
+    "sources": [
+      "https://www.2portzamparc.com/en/projects/house-of-dior-seoul/",
+      "https://petracast.com/case-study/house-of-dior-seoul/",
+      "https://www.archdaily.com/775902/house-of-dior-seoul-christian-de-portzamparc"
+    ],
+    "referenceStatus": "공개 검색·시설 자료 참고"
+  },
+  {
+    "id": "PT-158",
+    "sources": [
+      "https://korean.visitseoul.net/area/%EC%84%B1%EC%88%98%EC%97%B0%EB%B0%A9/KOP028794",
+      "https://www.seoulpi.io/cityfolio/article/00587553915207954432",
+      "https://korean.visitseoul.net/entertainment/%EC%84%B1%EC%88%98%EC%97%B0%EB%B0%A9_/28794"
+    ],
+    "referenceStatus": "공개 검색·시설 자료 참고"
+  },
+  {
+    "id": "PT-159",
+    "sources": [
+      "https://card.hyundaicard.com/magazine/%ED%98%84%EB%8C%80%EC%B9%B4%EB%93%9C-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%EB%B0%A9%EB%AC%B8-%EC%A0%84-%ED%95%84%EB%8F%85-%EC%9E%85%EC%9E%A5-%EA%B8%B0%EC%A4%80-%EC%B6%94%EC%B2%9C-%EC%BD%94%EC%8A%A4.hdc",
+      "https://dive.hyundaicard.com/web/designlibrary/spaceInfo.hdc?deviceApp=Y",
+      "https://www.hyundaicard.com/upload/ir/event/2025%20Hyundai%20Card%C2%B7Hyundai%20Commercial_%EA%B5%AD%EB%AC%B8_KOR.pdf#page=30"
+    ],
+    "referenceStatus": "공개 검색·시설 자료 참고"
+  },
+  {
+    "id": "PT-160",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EA%B5%AD%EB%A6%BD%EB%AF%BC%EC%86%8D%EB%B0%95%EB%AC%BC%EA%B4%80"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-161",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%97%AD%EC%82%AC%EB%B0%95%EB%AC%BC%EA%B4%80"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-162",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EC%97%AD%EC%82%AC%EB%B0%95%EB%AC%BC%EA%B4%80"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-163",
+    "sources": [
+      "https://mediahub.seoul.go.kr/archives/2013295",
+      "https://sema.seoul.go.kr/semaaa/front/info/sub0602.jsp",
+      "https://sema.seoul.go.kr/kr/visit/art_archive"
+    ],
+    "referenceStatus": "공개 검색·시설 자료 참고"
+  },
+  {
+    "id": "PT-164",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EA%B5%AD%ED%9A%8C%EB%8F%84%EC%84%9C%EA%B4%80"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-165",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%98%88%EC%88%A0%EC%9D%98%EC%A0%84%EB%8B%B9"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-166",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EA%B5%AD%EB%A6%BD%EA%B7%B9%EC%9E%A5"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-167",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%AA%85%EB%8F%99%EC%98%88%EC%88%A0%EA%B7%B9%EC%9E%A5"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-168",
+    "sources": [
+      "https://ms.smc.seoul.kr/attach/record/SEOUL/appendix/a10/A0048356.pdf?time=20260414181315#page=20",
+      "https://news.seoul.go.kr/citybuild/archives/507040",
+      "https://mediahub.seoul.go.kr/archives/1267758"
+    ],
+    "referenceStatus": "공개 검색·시설 자료 참고"
+  },
+  {
+    "id": "PT-169",
+    "sources": [
+      "https://lgart.com/home/en/display/region/content/JSVFZDhSajNaVXZHN1VWL2F6SGZQV2Y5aVpOdXNpaldFNjY4ckpKV2tuTVZUVT0%3D",
+      "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=111469",
+      "https://m.lgart.com/home/en/display/region/content/JSVFZDhSajNaVXZHN1VWL2F6SGZQV2Y5aVpOdXNpaldFNjY4ckpKV2tuTVZUVT0%3D"
+    ],
+    "referenceStatus": "공개 검색·시설 자료 참고"
+  },
+  {
+    "id": "PT-170",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%85%B8%EB%93%A4%EC%84%AC"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-171",
+    "sources": [
+      "https://kbsarchive.com/contact/",
+      "https://open.kbs.co.kr/index.html?sname=kbs&stype=location",
+      "https://about.kbs.co.kr/index.html?sname=kbs&stype=location"
+    ],
+    "referenceStatus": "공개 검색·시설 자료 참고"
+  },
+  {
+    "id": "PT-172",
+    "sources": [
+      "https://with.mbc.co.kr/m/public/environment/",
+      "https://korean.visitseoul.net/entertainment/MBC/KOPnw1hit",
+      "https://www.shownprove.co.kr/works/mbc-sangam"
+    ],
+    "referenceStatus": "공개 검색·시설 자료 참고"
+  },
+  {
+    "id": "PT-173",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%9E%A5%EC%B6%A9%EC%B2%B4%EC%9C%A1%EA%B4%80"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-174",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EC%A2%85%ED%95%A9%EC%9A%B4%EB%8F%99%EC%9E%A5%20%EC%95%BC%EA%B5%AC%EC%9E%A5"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-175",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/KSPO%20DOME"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-176",
+    "sources": [
+      "https://www.ksponco.or.kr/olympicpark/"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-177",
+    "sources": [
+      "https://www.ksponco.or.kr/olympicpark/menu.es?mid=a10405060800",
+      "https://www.ksponco.or.kr/menu.es?mid=a10405060800",
+      "https://www.mcst.go.kr/servlets/eduport/front/upload/UplDownloadFile?pFileName=%280814%29%EB%AC%B8%EC%B2%B4%EB%B6%80%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C-%EC%98%AC%EB%A6%BC%ED%94%BD%EA%B3%B5%EC%9B%90_%EB%B3%B5%ED%95%A9%EB%AC%B8%ED%99%94%EC%98%88%EC%88%A0%EA%B3%B5%EA%B0%84%EC%9C%BC%EB%A1%9C_%ED%99%9C%EC%84%B1%ED%99%94_%EB%B0%A9%EC%95%88_%EB%85%BC%EC%9D%98.pdf&pPath=0302000000&pRealName=20240814082056658396766489_PRESS20240814082056245065.pdf#page=2"
+    ],
+    "referenceStatus": "공개 검색·시설 자료 참고"
+  },
+  {
+    "id": "PT-178",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%B8%EC%9A%B4%EC%83%81%EA%B0%80"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-180",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%B8%EC%9A%B4%EC%83%81%EA%B0%80"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-181",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%ED%8F%89%ED%99%94%EC%8B%9C%EC%9E%A5"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-182",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EA%B4%91%EC%9E%A5%EC%8B%9C%EC%9E%A5"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-183",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%ED%86%B5%EC%9D%B8%EC%8B%9C%EC%9E%A5"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-184",
+    "sources": [
+      "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01629613&bidPbancOrd=000&fileSeq=4&fileType=&prcmBsneSeCd=01#page=23",
+      "https://www.seoul.go.kr/news/news_notice.do?nttNo=470699",
+      "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=20240537750&bidPbancOrd=000&fileSeq=22&fileType=&prcmBsneSeCd=01#page=15"
+    ],
+    "referenceStatus": "공개 검색·시설 자료 참고"
+  },
+  {
+    "id": "PT-185",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%85%B8%EB%9F%89%EC%A7%84%EC%88%98%EC%82%B0%EC%8B%9C%EC%9E%A5"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-186",
+    "sources": [
+      "https://access.visitkorea.or.kr/ms/detail.do?cotId=ebdc50b3-1205-4126-bdb8-7e5e9b24c020",
+      "https://www.mfmc.or.kr/view/market/menu1.php",
+      "https://mas.smc.seoul.kr/attach/record/SEOUL/appendix/a11/A0064620.pdf?time=20260410213330#page=28"
+    ],
+    "referenceStatus": "공개 검색·시설 자료 참고"
+  },
+  {
+    "id": "PT-187",
+    "sources": [
+      "https://www.news1.kr/industry/distribution/5434940",
+      "https://www.gurupin.net/post_file_download.cm?c=YTo1OntzOjEwOiJib2FyZF9jb2RlIjtzOjIyOiJiMjAyMzA0MTc4ZmY5NGEyYmNkZjBhIjtzOjk6InBvc3RfY29kZSI7czoyMjoicDIwMjQwNjA0YTU3MTM3ZjFjMzA5YSI7czo5OiJmaWxlX2NvZGUiO3M6MjI6InAyMDI0MDYwNGZiYmQ3MGFlNWRhMjYiO3M6MTk6InBvc3RfZG93bmxvYWRfdG9rZW4iO3M6MTM6IjY5Zjc2NGVmNjEyNWIiO3M6MTE6Im1lbWJlcl9jb2RlIjtOO30%3D#page=32",
+      "https://www.yna.co.kr/view/AKR20250312149700030"
+    ],
+    "referenceStatus": "공개 검색·시설 자료 참고"
+  },
+  {
+    "id": "PT-188",
+    "sources": [
+      "https://kind.krx.co.kr/external/2024/06/24/000169/20240621000116/%EB%A1%AF%EB%8D%B0%EC%87%BC%ED%95%91%202023%20%EC%A7%80%EC%86%8D%EA%B0%80%EB%8A%A5%EA%B2%BD%EC%98%81%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf#page=22",
+      "https://v.daum.net/v/3MKdPwEo1U",
+      "https://story.lotteon.com/wp-content/uploads/2024/06/%EB%A1%AF%EB%8D%B0%EC%87%BC%ED%95%91-2023-%EC%A7%80%EC%86%8D%EA%B0%80%EB%8A%A5%EA%B2%BD%EC%98%81%EB%B3%B4%EA%B3%A0%EC%84%9C_%EC%A0%80%EC%9A%A9%EB%9F%89.pdf#page=22"
+    ],
+    "referenceStatus": "공개 검색·시설 자료 참고"
+  },
+  {
+    "id": "PT-189",
+    "sources": [
+      "https://www.unstudio.com/projects/further/galleria-department-store-facade/",
+      "https://www.unstudio.com/projects/further/galleria-department-store-interior/",
+      "https://pbc.gda.pl/Content/62984/phd_zyczkowska_karolina.pdf#page=299"
+    ],
+    "referenceStatus": "공개 검색·시설 자료 참고"
+  },
+  {
+    "id": "PT-190",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%B3%84%EB%A7%88%EB%8B%B9%EB%8F%84%EC%84%9C%EA%B4%80"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-191",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%A1%AF%EB%8D%B0%EC%9B%94%EB%93%9C"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-192",
+    "sources": [
+      "https://www.marriott.com/ko/hotels/selwi-the-westin-josun-seoul/photos/",
+      "https://commons.wikimedia.org/wiki/File%3AThe_Westin_Josun_Seoul_Exterior.jpg",
+      "https://m.hanacard.co.kr/leaflet/02/02767_20260403.pdf#page=40"
+    ],
+    "referenceStatus": "공개 검색·시설 자료 참고"
+  },
+  {
+    "id": "PT-193",
+    "sources": [
+      "https://www.shillahotels.com/ko/theshilla/seoul/meetingEvent/event/yeongbingwan.do",
+      "https://search.newspim.com/news/view/20260825000029",
+      "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202608240323"
+    ],
+    "referenceStatus": "공개 검색·시설 자료 참고"
+  },
+  {
+    "id": "PT-194",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EA%B7%B8%EB%9E%9C%EB%93%9C%20%ED%95%98%EC%96%8F%ED%8A%B8%20%EC%84%9C%EC%9A%B8"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-195",
+    "sources": [
+      "https://app.walkerhill.com/en/about/Map",
+      "https://www.dmaa.at/downloads/Portfolios-New-Look/DMAA_Portfolio_Hotel-SPA/DMAA_Portfolio-HotelSPA.pdf#page=4",
+      "https://app.walkerhill.com/grandwalkerhillseoul/jp/douglas/Facility"
+    ],
+    "referenceStatus": "공개 검색·시설 자료 참고"
+  },
+  {
+    "id": "PT-196",
+    "sources": [
+      "https://digital.khs.go.kr/heri/heriDetail.do?ctptNo=4411101350000&ctptUid=13898859680787301281",
+      "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?VdkVgwKey=79%2C01350000%2C11&pageNo=1_1_1_1",
+      "https://mediahub.seoul.go.kr/archives/2006585"
+    ],
+    "referenceStatus": "공개 검색·시설 자료 참고"
+  },
+  {
+    "id": "PT-197",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B9%84%EC%B6%95%EA%B8%B0%EC%A7%80"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-198",
+    "sources": [
+      "https://hangang.seoul.go.kr/www/contents/803.do?mid=527",
+      "https://korean.visitseoul.net/attractions/hanriverhamsangpark/KOP023466",
+      "https://korean.visitseoul.net/nature/hanriverhamsangpark/KOP023466"
+    ],
+    "referenceStatus": "공개 검색·시설 자료 참고"
+  },
+  {
+    "id": "PT-199",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EC%97%90%EB%84%88%EC%A7%80%EB%93%9C%EB%A6%BC%EC%84%BC%ED%84%B0"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-200",
+    "sources": [
+      "https://www.seoul.go.kr/news/news_report.do?nttNo=453278",
+      "https://ms.smc.seoul.kr/attach/record/SEOUL/appendix/a11/A0062438.pdf?time=20260528095403#page=6",
+      "https://rrf.seoul.go.kr/content1/kproj1101.do"
+    ],
+    "referenceStatus": "공개 검색·시설 자료 참고"
+  },
+  {
+    "id": "PT-201",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%ED%99%94%EB%A0%A5%EB%B0%9C%EC%A0%84%EC%86%8C"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-202",
+    "sources": [
+      "https://www.diningcode.com/profile.php?rid=TpMlBoL70Tge",
+      "https://heyzip.kr/building/1120011500103220032",
+      "https://hanzhong.ii.re.kr/storage/report/BB0000005760.pdf#page=49"
+    ],
+    "referenceStatus": "공개 검색·시설 자료 참고"
+  },
+  {
+    "id": "PT-203",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B9%84%EC%B6%95%EA%B8%B0%EC%A7%80"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-204",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%8B%A0%EC%B4%8C%EC%97%AD%20(%EA%B2%BD%EC%9D%98%EC%84%A0)"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-205",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EB%A1%9C%207017"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-206",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EC%B1%85%EB%B3%B4%EA%B3%A0"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-207",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%82%BC%EC%B2%AD%EA%B0%81"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-208",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B9%84%EC%B6%95%EA%B8%B0%EC%A7%80"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-209",
+    "sources": [
+      "https://museum.seoul.go.kr/www/intro/annexIntro/annex_22/annex_22_02.jsp?sso=ok",
+      "https://museum.seoul.go.kr/www/guide/vis/BIJHShow/BIJHIntro.jsp?sso=ok",
+      "https://museum.seoul.go.kr/www/guide/vis/BIJHShow/BIJHHistory.jsp?sso=ok"
+    ],
+    "referenceStatus": "공개 검색·시설 자료 참고"
+  },
+  {
+    "id": "PT-210",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%B6%81%EC%B4%8C%EB%AC%B8%ED%99%94%EC%84%BC%ED%84%B0"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-211",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%88%98%EC%97%B0%EC%82%B0%EB%B0%A9"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-212",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%B5%9C%EC%88%9C%EC%9A%B0%20%EC%98%9B%EC%A7%91"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-213",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%9C%A4%EB%8F%99%EC%A3%BC%EB%AC%B8%ED%95%99%EA%B4%80"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-214",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%94%9C%EC%BF%A0%EC%83%A4"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-215",
+    "sources": [
+      "https://digital.khs.go.kr/heri/heriDetail.do?ctptNo=4411100900000&ctptUid=13898859680296301238",
+      "https://openab.seoul.go.kr/build/detail.do?mgmBldrgstPk=1002119865",
+      "https://encykorea.aks.ac.kr/Article/E0077604"
+    ],
+    "referenceStatus": "공개 검색·시설 자료 참고"
+  },
+  {
+    "id": "PT-216",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%9D%B4%ED%99%94%EC%9E%A5"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-217",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%9A%B4%ED%98%84%EA%B6%81"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-218",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%97%B0%EC%84%B8%EB%8C%80%ED%95%99%EA%B5%90%20%EC%96%B8%EB%8D%94%EC%9A%B0%EB%93%9C%EA%B4%80"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-219",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EA%B3%A0%EB%A0%A4%EB%8C%80%ED%95%99%EA%B5%90%20%EB%B3%B8%EA%B4%80"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-220",
+    "sources": [
+      "https://digital.khs.go.kr/heri/heriDetail.do?ctptNo=4411100140000&ctptUid=13898859679648301181",
+      "https://www.heritage.go.kr/heri/cul/culSelectDetail.do%3Bjsessionid%3DMIOoflUuQEytAhXCOVav4FJKa7phw3HGDx3PX1FZMLzBMZqYTrbs5SNzCE4FgH6J.cpawas_servlet_engine1?VdkVgwKey=79%2C00140000%2C11&pageNo=1_1_1_1",
+      "https://sdmcc.co.kr/history/heritage.php?boardid=heritage&idx=9&mNum=2&mode=view&sNum=4"
+    ],
+    "referenceStatus": "공개 검색·시설 자료 참고"
+  },
+  {
+    "id": "PT-221",
+    "sources": [
+      "https://khugpp.khu.ac.kr/bbs/board.php?bo_table=place&campus=seoul&wr_id=1",
+      "https://com.khu.ac.kr/khugpp/user/contents/view.do?menuNo=6900006",
+      "https://kia.or.kr/m/data/works.php?code=works&idx=14039&page=103&ptype=view"
+    ],
+    "referenceStatus": "공개 검색·시설 자료 참고"
+  },
+  {
+    "id": "PT-222",
+    "sources": [
+      "https://www.hankookilbo.com/news/article/A2024042416570004063",
+      "https://koreamountain.one/heritage-place/83",
+      "https://archive.sb.go.kr/story/491?returnTo=%2Fstory%3FsearchType%3DNAME%26types%3DC00001%26page%3D8%26size%3D100%26sort%3DCREATED_AT%26direction%3DDESC%26view%3Dlist"
+    ],
+    "referenceStatus": "공개 검색·시설 자료 참고"
+  },
+  {
+    "id": "PT-223",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%95%95%EA%B5%AC%EC%A0%95%20%ED%98%84%EB%8C%80%EC%95%84%ED%8C%8C%ED%8A%B8"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-224",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%9D%80%EB%A7%88%EC%95%84%ED%8C%8C%ED%8A%B8"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-225",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%8B%9C%EB%B2%94%EC%95%84%ED%8C%8C%ED%8A%B8"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-226",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%82%BC%EC%84%B1%20%ED%83%80%EC%9B%8C%ED%8C%B0%EB%A6%AC%EC%8A%A4"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-227",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B0%95%EB%8C%80%EA%B5%90"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-228",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B0%95%EC%B2%A0%EA%B5%90"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-230",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%B1%EC%88%98%EB%8C%80%EA%B5%90"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-231",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%8F%99%EC%9E%91%EB%8C%80%EA%B5%90"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-232",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%9B%94%EB%93%9C%EC%BB%B5%EB%8C%80%EA%B5%90"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-233",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%B0%A9%ED%99%94%EB%8C%80%EA%B5%90"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-234",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%96%91%ED%99%94%EB%8C%80%EA%B5%90"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-235",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%A0%EC%9C%A0%EB%8F%84%EA%B3%B5%EC%9B%90"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-237",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EC%96%B4%EB%A6%B0%EC%9D%B4%EB%8C%80%EA%B3%B5%EC%9B%90"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-238",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EC%88%B2"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  },
+  {
+    "id": "PT-239",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%B4%89%EC%9D%80%EC%82%AC"
+    ],
+    "referenceStatus": "공개 시설 자료 참고"
+  }
+]

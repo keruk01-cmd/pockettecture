@@ -1,0 +1,173 @@
+[
+  {
+    "id": "PT-005",
+    "name": "서울도서관",
+    "english": "Seoul Metropolitan Library",
+    "description": "중앙 시계 · 대칭 날개 · 녹청색 지붕",
+    "filename": "PT-005_SeoulMetropolitanLibrary_v01",
+    "voxels": 29124,
+    "triangles": 27096,
+    "voxelMeters": 1.6,
+    "dimensions": [
+      113.6,
+      44.8,
+      72
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#d4c7ad",
+      "#eee4cd",
+      "#36545b",
+      "#e1e9e7",
+      "#587c78",
+      "#64866a",
+      "#786953",
+      "#345e51"
+    ]
+  },
+  {
+    "id": "PT-006",
+    "number": 6,
+    "district": "중구",
+    "name": "서울시청 신청사",
+    "brief": "파도형 유리 전면·회색 측면 패널·불투명 후면 지붕과 제한된 유리 크라운",
+    "english": "SeoulAsset006",
+    "description": "파도형 유리 전면·회색 측면 패널·불투명 후면 지붕과 제한된 유리 크라운",
+    "filename": "PT-006_SeoulAsset006_v03",
+    "voxels": 116750,
+    "triangles": 139676,
+    "voxelMeters": 1.5,
+    "dimensions": [
+      187.5,
+      78,
+      109.5
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#bcbdb5",
+      "#c3c6bd",
+      "#a1aaa8",
+      "#364449",
+      "#455f64",
+      "#e0e0d8",
+      "#c8cbc6",
+      "#88a6a7",
+      "#a5aaa9",
+      "#eee4cd",
+      "#dadbd3",
+      "#aec6c2",
+      "#a8afab",
+      "#b7bfc1",
+      "#786953",
+      "#345e51",
+      "#64866a"
+    ],
+    "reviewStatus": "공개 사진·건축 자료 대조 시안 · 실측 아님",
+    "sources": [
+      "https://www.archdaily.com/457570/seoul-new-city-hall-iarc-architects"
+    ],
+    "revision": 3,
+    "views": [
+      "PT-006_SeoulAsset006_v03-rear.png",
+      "PT-006_SeoulAsset006_v03-top.png"
+    ]
+  },
+  {
+    "id": "PT-007",
+    "number": 7,
+    "district": "중구",
+    "name": "동대문디자인플라자(DDP)",
+    "brief": "배치도 기반 긴 비대칭 연결 매스·조경 지붕 두 곳·목 부분 하부 통로·동쪽 역사공원",
+    "english": "SeoulAsset007",
+    "description": "배치도 기반 긴 비대칭 연결 매스·조경 지붕 두 곳·목 부분 하부 통로·동쪽 역사공원",
+    "filename": "PT-007_SeoulAsset007_v03",
+    "voxels": 119611,
+    "triangles": 222536,
+    "voxelMeters": 1.5,
+    "dimensions": [
+      208.5,
+      52.5,
+      262.5
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#bcc6c9",
+      "#d1d5d3",
+      "#abb7bc",
+      "#53666b",
+      "#647160",
+      "#7d846c",
+      "#b4b5ab",
+      "#718668",
+      "#d0cbbd",
+      "#9ca8a0"
+    ],
+    "reviewStatus": "공개 사진·건축 자료 대조 시안 · 실측 아님",
+    "sources": [
+      "https://www.archdaily.com/489604/dongdaemun-design-plaza-zaha-hadid-architects"
+    ],
+    "revision": 3,
+    "views": [
+      "PT-007_SeoulAsset007_v03-rear.png",
+      "PT-007_SeoulAsset007_v03-top.png"
+    ]
+  },
+  {
+    "id": "PT-024",
+    "name": "남산서울타워",
+    "english": "N Seoul Tower",
+    "description": "단으로 깎은 남산 · 가는 타워 축 · 전망대와 안테나",
+    "filename": "PT-024_NSeoulTower_v01",
+    "voxels": 21501,
+    "triangles": 21156,
+    "voxelMeters": 3,
+    "dimensions": [
+      153,
+      291,
+      141
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#345e51",
+      "#786953",
+      "#64866a",
+      "#eee4cd",
+      "#d4c7ad",
+      "#e1e9e7",
+      "#b9c9cf",
+      "#427985",
+      "#b9614c"
+    ]
+  },
+  {
+    "id": "PT-028",
+    "name": "롯데월드타워",
+    "english": "Lotte World Tower",
+    "description": "가늘어지는 유리 몸체 · 세로 리듬 · 갈라진 정상부",
+    "filename": "PT-028_LotteWorldTower_v01",
+    "voxels": 28353,
+    "triangles": 20780,
+    "voxelMeters": 5.5,
+    "dimensions": [
+      236.5,
+      599.5,
+      214.5
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#eee4cd",
+      "#b9c9cf",
+      "#427985",
+      "#e1e9e7",
+      "#83bfc8",
+      "#786953",
+      "#345e51",
+      "#64866a"
+    ]
+  }
+]

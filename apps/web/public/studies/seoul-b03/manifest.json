@@ -1,0 +1,5435 @@
+[
+  {
+    "id": "PT-101",
+    "name": "삼일빌딩",
+    "english": "PT-101",
+    "district": "종로구",
+    "description": "수직 철골 격자 · 단일 직육면체 · 후퇴한 1층",
+    "brief": "수직 철골 격자 · 단일 직육면체 · 후퇴한 1층",
+    "massConcept": "수직 철골 격자 · 단일 직육면체 · 후퇴한 1층",
+    "filename": "PT-101_SeoulAsset101_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 10,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%82%BC%EC%9D%BC%EB%B9%8C%EB%94%A9"
+    ],
+    "voxels": 100209,
+    "triangles": 42496,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      63.75,
+      112.5,
+      53.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#46616c",
+      "#4d6469",
+      "#3c494d"
+    ],
+    "views": [
+      "PT-101_SeoulAsset101_v01-rear.png",
+      "PT-101_SeoulAsset101_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-103",
+    "name": "교보생명 광화문사옥",
+    "english": "PT-103",
+    "district": "종로구",
+    "description": "넓은 수평 본체 · 반복 격자 입면 · 중앙 저층 진입",
+    "brief": "넓은 수평 본체 · 반복 격자 입면 · 중앙 저층 진입",
+    "massConcept": "넓은 수평 본체 · 반복 격자 입면 · 중앙 저층 진입",
+    "filename": "PT-103_SeoulAsset103_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 12,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 검색·시설 자료 참고",
+    "sources": [
+      "https://openab.seoul.go.kr/build/detail.do?mgmBldrgstPk=1002129899",
+      "https://news.kyobo.com/medialibrary/company-building/",
+      "https://news.kyobo.com/%EA%B5%90%EB%B3%B4%EB%B9%8C%EB%94%A9-%EC%97%AD%EC%82%AC/"
+    ],
+    "voxels": 157038,
+    "triangles": 48688,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      101.25,
+      82.5,
+      56.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#b7a58b",
+      "#83aab1",
+      "#cec7b5",
+      "#3c494d"
+    ],
+    "views": [
+      "PT-103_SeoulAsset103_v01-rear.png",
+      "PT-103_SeoulAsset103_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-104",
+    "name": "SK서린빌딩",
+    "english": "PT-104",
+    "district": "종로구",
+    "description": "격자 유리 타워 · 사선으로 잘린 상부 · 저층 공개공지",
+    "brief": "격자 유리 타워 · 사선으로 잘린 상부 · 저층 공개공지",
+    "massConcept": "격자 유리 타워 · 사선으로 잘린 상부 · 저층 공개공지",
+    "filename": "PT-104_SeoulAsset104_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 13,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/SK%EC%84%9C%EB%A6%B0%EB%B9%8C%EB%94%A9"
+    ],
+    "voxels": 120544,
+    "triangles": 44420,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      73.75,
+      108.75,
+      63.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#46616c",
+      "#638a93",
+      "#83aab1",
+      "#cec7b5"
+    ],
+    "views": [
+      "PT-104_SeoulAsset104_v01-rear.png",
+      "PT-104_SeoulAsset104_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-105",
+    "name": "서울파이낸스센터",
+    "english": "PT-105",
+    "district": "중구",
+    "description": "긴 유리 본체 · 양끝 석재 벽체 · 수평 저층 기단",
+    "brief": "긴 유리 본체 · 양끝 석재 벽체 · 수평 저층 기단",
+    "massConcept": "긴 유리 본체 · 양끝 석재 벽체 · 수평 저층 기단",
+    "filename": "PT-105_SeoulAsset105_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 14,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%ED%8C%8C%EC%9D%B4%EB%82%B8%EC%8A%A4%EC%84%BC%ED%84%B0"
+    ],
+    "voxels": 156760,
+    "triangles": 46140,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      88.75,
+      102.5,
+      61.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#83aab1",
+      "#46616c",
+      "#6a9da3",
+      "#e3e1d5",
+      "#3c494d"
+    ],
+    "views": [
+      "PT-105_SeoulAsset105_v01-rear.png",
+      "PT-105_SeoulAsset105_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-106",
+    "name": "포스코센터",
+    "english": "PT-106",
+    "district": "강남구",
+    "description": "높이가 다른 두 타워 · 중앙 유리 아트리움 · 공용 기단",
+    "brief": "높이가 다른 두 타워 · 중앙 유리 아트리움 · 공용 기단",
+    "massConcept": "높이가 다른 두 타워 · 중앙 유리 아트리움 · 공용 기단",
+    "filename": "PT-106_SeoulAsset106_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 15,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%ED%8F%AC%EC%8A%A4%EC%BD%94%EC%84%BC%ED%84%B0"
+    ],
+    "voxels": 153996,
+    "triangles": 51928,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      106.25,
+      90,
+      68.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#46616c",
+      "#83aab1",
+      "#e3e1d5",
+      "#9ab9b9"
+    ],
+    "views": [
+      "PT-106_SeoulAsset106_v01-rear.png",
+      "PT-106_SeoulAsset106_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-107",
+    "name": "트레이드타워",
+    "english": "PT-107",
+    "district": "강남구",
+    "description": "층단처럼 꺾인 상부 윤곽 · 수직 유리 격자 · 넓은 발치",
+    "brief": "층단처럼 꺾인 상부 윤곽 · 수직 유리 격자 · 넓은 발치",
+    "massConcept": "층단처럼 꺾인 상부 윤곽 · 수직 유리 격자 · 넓은 발치",
+    "filename": "PT-107_SeoulAsset107_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 16,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%93%9C%20%ED%83%80%EC%9B%8C"
+    ],
+    "voxels": 137181,
+    "triangles": 52840,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      73.75,
+      132.5,
+      61.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#83aab1",
+      "#bdc9ca",
+      "#46616c",
+      "#cec7b5"
+    ],
+    "views": [
+      "PT-107_SeoulAsset107_v01-rear.png",
+      "PT-107_SeoulAsset107_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-111",
+    "name": "여의도 IFC 서울",
+    "english": "PT-111",
+    "district": "영등포구",
+    "description": "서로 높이가 다른 세 유리 타워 · 분리된 배치 · 지하몰 위 광장",
+    "brief": "서로 높이가 다른 세 유리 타워 · 분리된 배치 · 지하몰 위 광장",
+    "massConcept": "서로 높이가 다른 세 유리 타워 · 분리된 배치 · 지하몰 위 광장",
+    "filename": "PT-111_SeoulAsset111_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 20,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EA%B5%AD%EC%A0%9C%EA%B8%88%EC%9C%B5%EC%84%BC%ED%84%B0"
+    ],
+    "voxels": 194025,
+    "triangles": 91724,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      123.75,
+      142.5,
+      101.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#46616c",
+      "#83aab1",
+      "#789374",
+      "#bdc9ca"
+    ],
+    "views": [
+      "PT-111_SeoulAsset111_v01-rear.png",
+      "PT-111_SeoulAsset111_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-112",
+    "name": "경복궁 근정전",
+    "english": "PT-112",
+    "district": "종로구",
+    "description": "이중 월대 · 중층 정전 · 정면 삼도와 넓은 전정",
+    "brief": "이중 월대 · 중층 정전 · 정면 삼도와 넓은 전정",
+    "massConcept": "이중 월대 · 중층 정전 · 정면 삼도와 넓은 전정",
+    "filename": "PT-112_SeoulAsset112_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 22,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EA%B7%BC%EC%A0%95%EC%A0%84"
+    ],
+    "voxels": 52812,
+    "triangles": 43640,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      108.75,
+      43.75,
+      91.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#e3e1d5",
+      "#816347",
+      "#8c443b",
+      "#3c494d",
+      "#48565b"
+    ],
+    "views": [
+      "PT-112_SeoulAsset112_v01-rear.png",
+      "PT-112_SeoulAsset112_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-113",
+    "name": "경복궁 향원정과 취향교",
+    "english": "PT-113",
+    "district": "종로구",
+    "description": "연못 속 육각 중층 정자 · 북측 취향교 · 수목 둔덕",
+    "brief": "연못 속 육각 중층 정자 · 북측 취향교 · 수목 둔덕",
+    "massConcept": "연못 속 육각 중층 정자 · 북측 취향교 · 수목 둔덕",
+    "filename": "PT-113_SeoulAsset113_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 24,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%ED%96%A5%EC%9B%90%EC%A0%95"
+    ],
+    "voxels": 18827,
+    "triangles": 24644,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      86.25,
+      33.75,
+      76.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#83b9bd",
+      "#789374",
+      "#786953",
+      "#816347",
+      "#8c443b",
+      "#48565b",
+      "#345e51",
+      "#64866a"
+    ],
+    "views": [
+      "PT-113_SeoulAsset113_v01-rear.png",
+      "PT-113_SeoulAsset113_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-114",
+    "name": "창덕궁 돈화문",
+    "english": "PT-114",
+    "district": "종로구",
+    "description": "중층 문루 · 세 통로 · 높은 석축 없는 지상 진입",
+    "brief": "중층 문루 · 세 통로 · 높은 석축 없는 지상 진입",
+    "massConcept": "중층 문루 · 세 통로 · 높은 석축 없는 지상 진입",
+    "filename": "PT-114_SeoulAsset114_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 25,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%8F%88%ED%99%94%EB%AC%B8"
+    ],
+    "voxels": 25936,
+    "triangles": 29980,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      78.75,
+      37.5,
+      63.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#816347",
+      "#8c443b",
+      "#3c494d",
+      "#48565b"
+    ],
+    "views": [
+      "PT-114_SeoulAsset114_v01-rear.png",
+      "PT-114_SeoulAsset114_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-115",
+    "name": "창덕궁 부용정과 부용지",
+    "english": "PT-115",
+    "district": "종로구",
+    "description": "십자 평면 작은 정자 · 두 기둥이 연못에 닿는 배치 · 원형 섬",
+    "brief": "십자 평면 작은 정자 · 두 기둥이 연못에 닿는 배치 · 원형 섬",
+    "massConcept": "십자 평면 작은 정자 · 두 기둥이 연못에 닿는 배치 · 원형 섬",
+    "filename": "PT-115_SeoulAsset115_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 27,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%B6%80%EC%9A%A9%EC%A0%95"
+    ],
+    "voxels": 22038,
+    "triangles": 28180,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      91.25,
+      25,
+      76.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#83b9bd",
+      "#cec7b5",
+      "#789374",
+      "#816347",
+      "#8c443b",
+      "#3c494d",
+      "#48565b",
+      "#786953",
+      "#345e51",
+      "#64866a"
+    ],
+    "views": [
+      "PT-115_SeoulAsset115_v01-rear.png",
+      "PT-115_SeoulAsset115_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-116",
+    "name": "창덕궁 낙선재",
+    "english": "PT-116",
+    "district": "종로구",
+    "description": "낙선재·석복헌·수강재의 연속된 한옥 · 담장으로 나뉜 마당",
+    "brief": "낙선재·석복헌·수강재의 연속된 한옥 · 담장으로 나뉜 마당",
+    "massConcept": "낙선재·석복헌·수강재의 연속된 한옥 · 담장으로 나뉜 마당",
+    "filename": "PT-116_SeoulAsset116_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 28,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%82%99%EC%84%A0%EC%9E%AC"
+    ],
+    "voxels": 37161,
+    "triangles": 49244,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      113.75,
+      22.5,
+      76.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#816347",
+      "#8c443b",
+      "#48565b",
+      "#3c494d",
+      "#786953",
+      "#345e51",
+      "#64866a"
+    ],
+    "views": [
+      "PT-116_SeoulAsset116_v01-rear.png",
+      "PT-116_SeoulAsset116_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-117",
+    "name": "창경궁 명정전",
+    "english": "PT-117",
+    "district": "종로구",
+    "description": "단층 정전 · 긴 팔작지붕 · 월대와 전정",
+    "brief": "단층 정전 · 긴 팔작지붕 · 월대와 전정",
+    "massConcept": "단층 정전 · 긴 팔작지붕 · 월대와 전정",
+    "filename": "PT-117_SeoulAsset117_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 29,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%AA%85%EC%A0%95%EC%A0%84"
+    ],
+    "voxels": 42572,
+    "triangles": 41208,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      93.75,
+      31.25,
+      73.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#816347",
+      "#8c443b",
+      "#3c494d",
+      "#48565b"
+    ],
+    "views": [
+      "PT-117_SeoulAsset117_v01-rear.png",
+      "PT-117_SeoulAsset117_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-118",
+    "name": "창경궁 대온실",
+    "english": "PT-118",
+    "district": "종로구",
+    "description": "긴 백색 온실 · 높은 중앙 유리 지붕 · 낮은 좌우 날개",
+    "brief": "긴 백색 온실 · 높은 중앙 유리 지붕 · 낮은 좌우 날개",
+    "massConcept": "긴 백색 온실 · 높은 중앙 유리 지붕 · 낮은 좌우 날개",
+    "filename": "PT-118_SeoulAsset118_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 30,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%B0%BD%EA%B2%BD%EA%B6%81%20%EB%8C%80%EC%98%A8%EC%8B%A4"
+    ],
+    "voxels": 41361,
+    "triangles": 43576,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      103.75,
+      33.75,
+      63.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#46616c",
+      "#b2cbca",
+      "#83aab1",
+      "#e3e1d5",
+      "#965b49"
+    ],
+    "views": [
+      "PT-118_SeoulAsset118_v01-rear.png",
+      "PT-118_SeoulAsset118_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-119",
+    "name": "덕수궁 중화전",
+    "english": "PT-119",
+    "district": "중구",
+    "description": "단층 중화전 · 이중 석조 월대 · 정면 계단",
+    "brief": "단층 중화전 · 이중 석조 월대 · 정면 계단",
+    "massConcept": "단층 중화전 · 이중 석조 월대 · 정면 계단",
+    "filename": "PT-119_SeoulAsset119_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 31,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%A4%91%ED%99%94%EC%A0%84%20%EB%B0%8F%20%EC%A4%91%ED%99%94%EB%AC%B8"
+    ],
+    "voxels": 32276,
+    "triangles": 28736,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      88.75,
+      32.5,
+      71.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#e3e1d5",
+      "#816347",
+      "#8c443b",
+      "#3c494d",
+      "#48565b"
+    ],
+    "views": [
+      "PT-119_SeoulAsset119_v01-rear.png",
+      "PT-119_SeoulAsset119_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-120",
+    "name": "덕수궁 정관헌",
+    "english": "PT-120",
+    "district": "중구",
+    "description": "동서양 혼합 정자 · 외곽 열주 회랑 · 단층 넓은 지붕",
+    "brief": "동서양 혼합 정자 · 외곽 열주 회랑 · 단층 넓은 지붕",
+    "massConcept": "동서양 혼합 정자 · 외곽 열주 회랑 · 단층 넓은 지붕",
+    "filename": "PT-120_SeoulAsset120_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 33,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%A0%95%EA%B4%80%ED%97%8C"
+    ],
+    "voxels": 32174,
+    "triangles": 31848,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      81.25,
+      28.75,
+      61.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#965b49",
+      "#816347",
+      "#6a6b62"
+    ],
+    "views": [
+      "PT-120_SeoulAsset120_v01-rear.png",
+      "PT-120_SeoulAsset120_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-121",
+    "name": "경희궁 숭정전",
+    "english": "PT-121",
+    "district": "종로구",
+    "description": "단층 숭정전 · 높인 월대 · 회랑이 둘러싼 전정",
+    "brief": "단층 숭정전 · 높인 월대 · 회랑이 둘러싼 전정",
+    "massConcept": "단층 숭정전 · 높인 월대 · 회랑이 둘러싼 전정",
+    "filename": "PT-121_SeoulAsset121_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 34,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%88%AD%EC%A0%95%EC%A0%84"
+    ],
+    "voxels": 49991,
+    "triangles": 52260,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      98.75,
+      30,
+      83.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#816347",
+      "#8c443b",
+      "#3c494d",
+      "#48565b"
+    ],
+    "views": [
+      "PT-121_SeoulAsset121_v01-rear.png",
+      "PT-121_SeoulAsset121_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-122",
+    "name": "숙정문과 한양도성",
+    "english": "PT-122",
+    "district": "종로구",
+    "description": "능선을 따라 꺾인 성벽 · 아치문 · 단층 문루",
+    "brief": "능선을 따라 꺾인 성벽 · 아치문 · 단층 문루",
+    "massConcept": "능선을 따라 꺾인 성벽 · 아치문 · 단층 문루",
+    "filename": "PT-122_SeoulAsset122_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 38,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%88%99%EC%A0%95%EB%AC%B8"
+    ],
+    "voxels": 27003,
+    "triangles": 31660,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      108.75,
+      38.75,
+      61.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#e3e1d5",
+      "#816347",
+      "#8c443b",
+      "#3c494d",
+      "#48565b"
+    ],
+    "views": [
+      "PT-122_SeoulAsset122_v01-rear.png",
+      "PT-122_SeoulAsset122_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-123",
+    "name": "보신각",
+    "english": "PT-123",
+    "district": "종로구",
+    "description": "중층 종루 · 사방 열린 열주 · 중앙 종",
+    "brief": "중층 종루 · 사방 열린 열주 · 중앙 종",
+    "massConcept": "중층 종루 · 사방 열린 열주 · 중앙 종",
+    "filename": "PT-123_SeoulAsset123_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 39,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%B3%B4%EC%8B%A0%EA%B0%81"
+    ],
+    "voxels": 29852,
+    "triangles": 32108,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      73.75,
+      38.75,
+      61.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#816347",
+      "#8c443b",
+      "#3c494d",
+      "#48565b",
+      "#786d42"
+    ],
+    "views": [
+      "PT-123_SeoulAsset123_v01-rear.png",
+      "PT-123_SeoulAsset123_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-124",
+    "name": "성균관 명륜당",
+    "english": "PT-124",
+    "district": "종로구",
+    "description": "중앙 높은 대청 · 좌우 낮은 익사 · 열린 앞마당",
+    "brief": "중앙 높은 대청 · 좌우 낮은 익사 · 열린 앞마당",
+    "massConcept": "중앙 높은 대청 · 좌우 낮은 익사 · 열린 앞마당",
+    "filename": "PT-124_SeoulAsset124_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 40,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 검색·시설 자료 참고",
+    "sources": [
+      "https://encykorea.aks.ac.kr/Article/E0018255",
+      "https://digital.khs.go.kr/heri/heriDetail.do?ctptUid=13898859667928200187",
+      "https://contents.history.go.kr/mobile/km/view.do?levelId=km_039_0060_0030_0020"
+    ],
+    "voxels": 36174,
+    "triangles": 41364,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      108.75,
+      27.5,
+      73.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#8c443b",
+      "#816347",
+      "#3c494d",
+      "#48565b",
+      "#786953",
+      "#345e51",
+      "#64866a"
+    ],
+    "views": [
+      "PT-124_SeoulAsset124_v01-rear.png",
+      "PT-124_SeoulAsset124_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-125",
+    "name": "한국은행 화폐박물관 본관",
+    "english": "PT-125",
+    "district": "중구",
+    "description": "석조 르네상스 본관 · 대칭 날개 · 양끝 둥근 지붕",
+    "brief": "석조 르네상스 본관 · 대칭 날개 · 양끝 둥근 지붕",
+    "massConcept": "석조 르네상스 본관 · 대칭 날개 · 양끝 둥근 지붕",
+    "filename": "PT-125_SeoulAsset125_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 42,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%ED%99%94%ED%8F%90%EB%B0%95%EB%AC%BC%EA%B4%80"
+    ],
+    "voxels": 64490,
+    "triangles": 39664,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      106.25,
+      41.25,
+      71.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#83aab1",
+      "#48565b",
+      "#536e6c",
+      "#e3e1d5"
+    ],
+    "views": [
+      "PT-125_SeoulAsset125_v01-rear.png",
+      "PT-125_SeoulAsset125_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-126",
+    "name": "서울중앙우체국 포스트타워",
+    "english": "PT-126",
+    "district": "중구",
+    "description": "중앙 틈으로 분리된 쌍탑 · 상부 연결 · 하단 우체국",
+    "brief": "중앙 틈으로 분리된 쌍탑 · 상부 연결 · 하단 우체국",
+    "massConcept": "중앙 틈으로 분리된 쌍탑 · 상부 연결 · 하단 우체국",
+    "filename": "PT-126_SeoulAsset126_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 43,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EC%A4%91%EC%95%99%EC%9A%B0%EC%B2%B4%EA%B5%AD"
+    ],
+    "voxels": 143106,
+    "triangles": 59464,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      93.75,
+      100,
+      68.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#46616c",
+      "#709da5",
+      "#e3e1d5",
+      "#3c494d"
+    ],
+    "views": [
+      "PT-126_SeoulAsset126_v01-rear.png",
+      "PT-126_SeoulAsset126_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-127",
+    "name": "서울특별시의회 본관·옛 부민관",
+    "english": "PT-127",
+    "district": "중구",
+    "description": "긴 저층 의사당 · 한쪽 모서리 높은 시계탑 · 수평 창띠",
+    "brief": "긴 저층 의사당 · 한쪽 모서리 높은 시계탑 · 수평 창띠",
+    "massConcept": "긴 저층 의사당 · 한쪽 모서리 높은 시계탑 · 수평 창띠",
+    "filename": "PT-127_SeoulAsset127_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 44,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%EC%9D%98%ED%9A%8C"
+    ],
+    "voxels": 51605,
+    "triangles": 28664,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      98.75,
+      46.25,
+      66.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#83aab1",
+      "#3c494d",
+      "#e3e1d5"
+    ],
+    "views": [
+      "PT-127_SeoulAsset127_v01-rear.png",
+      "PT-127_SeoulAsset127_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-128",
+    "name": "서울시립미술관 서소문본관·옛 대법원 청사 전면",
+    "english": "PT-128",
+    "district": "중구",
+    "description": "보존된 석조 정면 · 중앙 아치 진입 · 후면 현대 전시동",
+    "brief": "보존된 석조 정면 · 중앙 아치 진입 · 후면 현대 전시동",
+    "massConcept": "보존된 석조 정면 · 중앙 아치 진입 · 후면 현대 전시동",
+    "filename": "PT-128_SeoulAsset128_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 45,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EC%8B%9C%EB%A6%BD%EB%AF%B8%EC%88%A0%EA%B4%80"
+    ],
+    "voxels": 55297,
+    "triangles": 33428,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      96.25,
+      35,
+      73.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#83aab1",
+      "#e3e1d5"
+    ],
+    "views": [
+      "PT-128_SeoulAsset128_v01-rear.png",
+      "PT-128_SeoulAsset128_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-129",
+    "name": "국립현대미술관 덕수궁관·석조전 서관",
+    "english": "PT-129",
+    "district": "중구",
+    "description": "서양식 석조 미술관 · 정면 열주 · 대칭 장방형 전시동",
+    "brief": "서양식 석조 미술관 · 정면 열주 · 대칭 장방형 전시동",
+    "massConcept": "서양식 석조 미술관 · 정면 열주 · 대칭 장방형 전시동",
+    "filename": "PT-129_SeoulAsset129_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 46,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EA%B5%AD%EB%A6%BD%ED%98%84%EB%8C%80%EB%AF%B8%EC%88%A0%EA%B4%80%20%EB%8D%95%EC%88%98%EA%B6%81%EA%B4%80"
+    ],
+    "voxels": 65394,
+    "triangles": 49796,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      98.75,
+      37.5,
+      68.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#83aab1",
+      "#e3e1d5"
+    ],
+    "views": [
+      "PT-129_SeoulAsset129_v01-rear.png",
+      "PT-129_SeoulAsset129_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-130",
+    "name": "덕수궁 중명전",
+    "english": "PT-130",
+    "district": "중구",
+    "description": "붉은 벽돌 2층 · 백색 아치 창 · 사방 베란다",
+    "brief": "붉은 벽돌 2층 · 백색 아치 창 · 사방 베란다",
+    "massConcept": "붉은 벽돌 2층 · 백색 아치 창 · 사방 베란다",
+    "filename": "PT-130_SeoulAsset130_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 47,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%A4%91%EB%AA%85%EC%A0%84"
+    ],
+    "voxels": 41388,
+    "triangles": 32668,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      78.75,
+      32.5,
+      61.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#965b49",
+      "#83aab1",
+      "#e3e1d5",
+      "#69766e",
+      "#3c494d"
+    ],
+    "views": [
+      "PT-130_SeoulAsset130_v01-rear.png",
+      "PT-130_SeoulAsset130_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-131",
+    "name": "옛 러시아공사관 탑",
+    "english": "PT-131",
+    "district": "중구",
+    "description": "남은 백색 3층 탑 · 사각 아치 창 · 낮은 유구",
+    "brief": "남은 백색 3층 탑 · 사각 아치 창 · 낮은 유구",
+    "massConcept": "남은 백색 3층 탑 · 사각 아치 창 · 낮은 유구",
+    "filename": "PT-131_SeoulAsset131_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 48,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%20%EA%B5%AC%20%EB%9F%AC%EC%8B%9C%EC%95%84%20%EA%B3%B5%EC%82%AC%EA%B4%80"
+    ],
+    "voxels": 21763,
+    "triangles": 21676,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      73.75,
+      53.75,
+      63.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#e3e1d5",
+      "#cec7b5",
+      "#3c494d",
+      "#a27560",
+      "#786953",
+      "#345e51",
+      "#64866a"
+    ],
+    "views": [
+      "PT-131_SeoulAsset131_v01-rear.png",
+      "PT-131_SeoulAsset131_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-132",
+    "name": "환구단 황궁우",
+    "english": "PT-132",
+    "district": "중구",
+    "description": "팔각 삼층 황궁우 · 원형 석단 · 둘레 난간",
+    "brief": "팔각 삼층 황궁우 · 원형 석단 · 둘레 난간",
+    "massConcept": "팔각 삼층 황궁우 · 원형 석단 · 둘레 난간",
+    "filename": "PT-132_SeoulAsset132_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 49,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%ED%99%A9%EA%B6%81%EC%9A%B0"
+    ],
+    "voxels": 23095,
+    "triangles": 25256,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      76.25,
+      42.5,
+      68.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#8c443b",
+      "#48565b"
+    ],
+    "views": [
+      "PT-132_SeoulAsset132_v01-rear.png",
+      "PT-132_SeoulAsset132_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-133",
+    "name": "정동제일교회 벧엘예배당",
+    "english": "PT-133",
+    "district": "중구",
+    "description": "붉은 벽돌 십자 평면 · 경사지붕 · 전면 사각 종탑",
+    "brief": "붉은 벽돌 십자 평면 · 경사지붕 · 전면 사각 종탑",
+    "massConcept": "붉은 벽돌 십자 평면 · 경사지붕 · 전면 사각 종탑",
+    "filename": "PT-133_SeoulAsset133_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 50,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%A0%95%EB%8F%99%EC%A0%9C%EC%9D%BC%EA%B5%90%ED%9A%8C"
+    ],
+    "voxels": 45435,
+    "triangles": 37252,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      86.25,
+      46.25,
+      77.5
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#965b49",
+      "#83aab1",
+      "#48565b",
+      "#cec7b5"
+    ],
+    "views": [
+      "PT-133_SeoulAsset133_v01-rear.png",
+      "PT-133_SeoulAsset133_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-134",
+    "name": "대한성공회 서울주교좌성당",
+    "english": "PT-134",
+    "district": "중구",
+    "description": "라틴 십자 평면 · 낮은 로마네스크 지붕 · 교차부 탑",
+    "brief": "라틴 십자 평면 · 낮은 로마네스크 지붕 · 교차부 탑",
+    "massConcept": "라틴 십자 평면 · 낮은 로마네스크 지붕 · 교차부 탑",
+    "filename": "PT-134_SeoulAsset134_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 51,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EC%A3%BC%EA%B5%90%EC%A2%8C%EC%84%B1%EB%8B%B9"
+    ],
+    "voxels": 60532,
+    "triangles": 45984,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      91.25,
+      62.5,
+      88.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#965b49",
+      "#cec7b5",
+      "#83aab1",
+      "#b97054",
+      "#3c494d",
+      "#e3e1d5"
+    ],
+    "views": [
+      "PT-134_SeoulAsset134_v01-rear.png",
+      "PT-134_SeoulAsset134_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-135",
+    "name": "명동대성당",
+    "english": "PT-135",
+    "district": "중구",
+    "description": "긴 고딕 성당 · 중앙 첨탑 · 양측 버트레스와 낮은 측랑",
+    "brief": "긴 고딕 성당 · 중앙 첨탑 · 양측 버트레스와 낮은 측랑",
+    "massConcept": "긴 고딕 성당 · 중앙 첨탑 · 양측 버트레스와 낮은 측랑",
+    "filename": "PT-135_SeoulAsset135_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 52,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%AA%85%EB%8F%99%EC%84%B1%EB%8B%B9"
+    ],
+    "voxels": 67572,
+    "triangles": 59000,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      86.25,
+      87.5,
+      102.5
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#965b49",
+      "#83aab1",
+      "#48565b",
+      "#cec7b5",
+      "#3c494d",
+      "#e3e1d5"
+    ],
+    "views": [
+      "PT-135_SeoulAsset135_v01-rear.png",
+      "PT-135_SeoulAsset135_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-136",
+    "name": "구세군 중앙회관",
+    "english": "PT-136",
+    "district": "중구",
+    "description": "대칭 벽돌 회관 · 거대한 중앙 열주 포치 · 삼각 박공",
+    "brief": "대칭 벽돌 회관 · 거대한 중앙 열주 포치 · 삼각 박공",
+    "massConcept": "대칭 벽돌 회관 · 거대한 중앙 열주 포치 · 삼각 박공",
+    "filename": "PT-136_SeoulAsset136_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 53,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EA%B5%AC%EC%84%B8%EA%B5%B0%20%EC%A4%91%EC%95%99%ED%9A%8C%EA%B4%80"
+    ],
+    "voxels": 57430,
+    "triangles": 38680,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      86.25,
+      42.5,
+      63.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#965b49",
+      "#83aab1",
+      "#e3e1d5",
+      "#48565b",
+      "#cec7b5"
+    ],
+    "views": [
+      "PT-136_SeoulAsset136_v01-rear.png",
+      "PT-136_SeoulAsset136_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-137",
+    "name": "배재학당역사박물관·옛 동관",
+    "english": "PT-137",
+    "district": "중구",
+    "description": "긴 붉은 벽돌 교사 · 돌출 중앙부 · 박공과 창의 리듬",
+    "brief": "긴 붉은 벽돌 교사 · 돌출 중앙부 · 박공과 창의 리듬",
+    "massConcept": "긴 붉은 벽돌 교사 · 돌출 중앙부 · 박공과 창의 리듬",
+    "filename": "PT-137_SeoulAsset137_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 54,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 검색·시설 자료 참고",
+    "sources": [
+      "https://www.much.go.kr/cooperation/net/app.do",
+      "https://appenzeller.pcu.ac.kr/appenzeller/contents/298",
+      "https://korean.visitseoul.net/attractions/%EB%B0%B0%EC%9E%AC%ED%95%99%EB%8B%B9%EC%97%AD%EC%82%AC%EB%B0%95%EB%AC%BC%EA%B4%80/KOP006430"
+    ],
+    "voxels": 49798,
+    "triangles": 27332,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      91.25,
+      38.75,
+      61.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#965b49",
+      "#83aab1",
+      "#48565b",
+      "#cec7b5",
+      "#3c494d"
+    ],
+    "views": [
+      "PT-137_SeoulAsset137_v01-rear.png",
+      "PT-137_SeoulAsset137_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-138",
+    "name": "이화박물관·이화학당 심슨기념관",
+    "english": "PT-138",
+    "district": "중구",
+    "description": "벽돌 교사군 · 돌출 중앙 계단실 · 높은 박공 지붕",
+    "brief": "벽돌 교사군 · 돌출 중앙 계단실 · 높은 박공 지붕",
+    "massConcept": "벽돌 교사군 · 돌출 중앙 계단실 · 높은 박공 지붕",
+    "filename": "PT-138_SeoulAsset138_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 55,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%20%EC%9D%B4%ED%99%94%EC%97%AC%EC%9E%90%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90%20%EC%8B%AC%EC%8A%A8%EA%B8%B0%EB%85%90%EA%B4%80"
+    ],
+    "voxels": 57172,
+    "triangles": 31436,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      93.75,
+      42.5,
+      68.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#965b49",
+      "#83aab1",
+      "#48565b",
+      "#3c494d",
+      "#cec7b5"
+    ],
+    "views": [
+      "PT-138_SeoulAsset138_v01-rear.png",
+      "PT-138_SeoulAsset138_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-139",
+    "name": "서울공예박물관·옛 풍문여고 교사군",
+    "english": "PT-139",
+    "district": "종로구",
+    "description": "옛 교사 여러 동 · 비워 둔 중앙 공예마당 · 연결 통로",
+    "brief": "옛 교사 여러 동 · 비워 둔 중앙 공예마당 · 연결 통로",
+    "massConcept": "옛 교사 여러 동 · 비워 둔 중앙 공예마당 · 연결 통로",
+    "filename": "PT-139_SeoulAsset139_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 56,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EA%B3%B5%EC%98%88%EB%B0%95%EB%AC%BC%EA%B4%80"
+    ],
+    "voxels": 59266,
+    "triangles": 44336,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      116.25,
+      31.25,
+      91.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#83aab1",
+      "#46616c",
+      "#e3e1d5",
+      "#786953",
+      "#345e51",
+      "#64866a"
+    ],
+    "views": [
+      "PT-139_SeoulAsset139_v01-rear.png",
+      "PT-139_SeoulAsset139_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-140",
+    "name": "서울교육박물관·옛 경기고 교사",
+    "english": "PT-140",
+    "district": "종로구",
+    "description": "옛 교사 장방형 매스 · 중앙 입구 · 낮은 기와 지붕",
+    "brief": "옛 교사 장방형 매스 · 중앙 입구 · 낮은 기와 지붕",
+    "massConcept": "옛 교사 장방형 매스 · 중앙 입구 · 낮은 기와 지붕",
+    "filename": "PT-140_SeoulAsset140_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 57,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EA%B5%90%EC%9C%A1%EB%B0%95%EB%AC%BC%EA%B4%80"
+    ],
+    "voxels": 44336,
+    "triangles": 25312,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      91.25,
+      28.75,
+      63.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#83aab1",
+      "#48565b",
+      "#e3e1d5",
+      "#3c494d"
+    ],
+    "views": [
+      "PT-140_SeoulAsset140_v01-rear.png",
+      "PT-140_SeoulAsset140_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-141",
+    "name": "경교장",
+    "english": "PT-141",
+    "district": "종로구",
+    "description": "2층 석조 주택 · 비대칭 현관 포치 · 완만한 지붕",
+    "brief": "2층 석조 주택 · 비대칭 현관 포치 · 완만한 지붕",
+    "massConcept": "2층 석조 주택 · 비대칭 현관 포치 · 완만한 지붕",
+    "filename": "PT-141_SeoulAsset141_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 58,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EA%B2%BD%EA%B5%90%EC%9E%A5"
+    ],
+    "voxels": 42913,
+    "triangles": 23628,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      76.25,
+      33.75,
+      63.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#83aab1",
+      "#e3e1d5",
+      "#48565b"
+    ],
+    "views": [
+      "PT-141_SeoulAsset141_v01-rear.png",
+      "PT-141_SeoulAsset141_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-143",
+    "name": "아르코미술관",
+    "english": "PT-143",
+    "district": "종로구",
+    "description": "벽돌 전시 매스의 높이 차 · 연결 틈 · 열린 진입마당",
+    "brief": "벽돌 전시 매스의 높이 차 · 연결 틈 · 열린 진입마당",
+    "massConcept": "벽돌 전시 매스의 높이 차 · 연결 틈 · 열린 진입마당",
+    "filename": "PT-143_SeoulAsset143_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 62,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 검색·시설 자료 참고",
+    "sources": [
+      "https://www.arko.or.kr/artcenter/assets/download/2025_arko_art_center.pdf#page=5",
+      "https://www.arko.or.kr/artcenter/assets/download/2026_arko_art_center.pdf#page=6",
+      "https://www.arko.or.kr/artcenter/assets/download/2022_arko_art_center.pdf#page=6"
+    ],
+    "voxels": 51625,
+    "triangles": 30080,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      91.25,
+      35,
+      73.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#965b49",
+      "#83aab1",
+      "#cec7b5",
+      "#3c494d"
+    ],
+    "views": [
+      "PT-143_SeoulAsset143_v01-rear.png",
+      "PT-143_SeoulAsset143_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-144",
+    "name": "아르코예술극장",
+    "english": "PT-144",
+    "district": "종로구",
+    "description": "대극장 높은 벽돌 덩어리 · 낮은 로비 · 분절된 전면",
+    "brief": "대극장 높은 벽돌 덩어리 · 낮은 로비 · 분절된 전면",
+    "massConcept": "대극장 높은 벽돌 덩어리 · 낮은 로비 · 분절된 전면",
+    "filename": "PT-144_SeoulAsset144_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 63,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%95%84%EB%A5%B4%EC%BD%94%EC%98%88%EC%88%A0%EA%B7%B9%EC%9E%A5"
+    ],
+    "voxels": 80698,
+    "triangles": 36408,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      101.25,
+      43.75,
+      76.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#965b49",
+      "#83aab1",
+      "#3c494d",
+      "#cec7b5"
+    ],
+    "views": [
+      "PT-144_SeoulAsset144_v01-rear.png",
+      "PT-144_SeoulAsset144_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-146",
+    "name": "불광동성당",
+    "english": "PT-146",
+    "district": "은평구",
+    "description": "칼로 나눈 듯 분절된 벽돌 성전 · 어긋난 벽체 · 우회 진입",
+    "brief": "칼로 나눈 듯 분절된 벽돌 성전 · 어긋난 벽체 · 우회 진입",
+    "massConcept": "칼로 나눈 듯 분절된 벽돌 성전 · 어긋난 벽체 · 우회 진입",
+    "filename": "PT-146_SeoulAsset146_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 65,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 검색·시설 자료 참고",
+    "sources": [
+      "https://futureheritage.seoul.go.kr/futureHeritageMeet/futureHeritage/view.do?htNo=295",
+      "https://www.bulgwang.or.kr/",
+      "https://www.bulgwang.or.kr/history"
+    ],
+    "voxels": 65622,
+    "triangles": 46060,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      88.75,
+      60,
+      73.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#965b49",
+      "#cec7b5",
+      "#e3e1d5"
+    ],
+    "views": [
+      "PT-146_SeoulAsset146_v01-rear.png",
+      "PT-146_SeoulAsset146_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-147",
+    "name": "절두산순교성지 성당·박물관",
+    "english": "PT-147",
+    "district": "마포구",
+    "description": "언덕 위 둥근 순교성당 · 넓게 들린 지붕 · 낮은 박물관",
+    "brief": "언덕 위 둥근 순교성당 · 넓게 들린 지붕 · 낮은 박물관",
+    "massConcept": "언덕 위 둥근 순교성당 · 넓게 들린 지붕 · 낮은 박물관",
+    "filename": "PT-147_SeoulAsset147_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 66,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%20%EC%96%91%ED%99%94%EB%82%98%EB%A3%A8%EC%99%80%20%EC%9E%A0%EB%91%90%EB%B4%89%20%EC%9C%A0%EC%A0%81"
+    ],
+    "voxels": 60747,
+    "triangles": 35496,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      98.75,
+      53.75,
+      78.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#b2b7b2",
+      "#e3e1d5",
+      "#83aab1"
+    ],
+    "views": [
+      "PT-147_SeoulAsset147_v01-rear.png",
+      "PT-147_SeoulAsset147_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-148",
+    "name": "양재동성당",
+    "english": "PT-148",
+    "district": "강남구",
+    "description": "긴 적벽돌 성전과 반복 첨두창 · 진입마당을 감싼 별동",
+    "brief": "긴 적벽돌 성전과 반복 첨두창 · 진입마당을 감싼 별동",
+    "massConcept": "긴 적벽돌 성전과 반복 첨두창 · 진입마당을 감싼 별동",
+    "filename": "PT-148_SeoulAsset148_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 67,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 검색·시설 자료 참고",
+    "sources": [
+      "https://yangjae.kocd.co.kr/about/introduce.html",
+      "https://yangjae.kocd.co.kr/index.html",
+      "https://poi.catholic.or.kr/jubo/2025/2025-12-21.pdf#page=1"
+    ],
+    "voxels": 52517,
+    "triangles": 36720,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      96.25,
+      45,
+      76.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#965b49",
+      "#3c494d",
+      "#83aab1",
+      "#48565b",
+      "#e3e1d5",
+      "#786953",
+      "#345e51",
+      "#64866a"
+    ],
+    "views": [
+      "PT-148_SeoulAsset148_v01-rear.png",
+      "PT-148_SeoulAsset148_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-150",
+    "name": "쌈지길",
+    "english": "PT-150",
+    "district": "종로구",
+    "description": "중앙 마당 · 외곽 연속 경사 보행로 · 계단처럼 이어진 상가",
+    "brief": "중앙 마당 · 외곽 연속 경사 보행로 · 계단처럼 이어진 상가",
+    "massConcept": "중앙 마당 · 외곽 연속 경사 보행로 · 계단처럼 이어진 상가",
+    "filename": "PT-150_SeoulAsset150_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 69,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%82%AC%EB%8F%99%20%EC%8C%88%EC%A7%80%EA%B8%B8"
+    ],
+    "voxels": 43687,
+    "triangles": 34256,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      86.25,
+      31.25,
+      73.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#965b49",
+      "#83aab1",
+      "#cec7b5"
+    ],
+    "views": [
+      "PT-150_SeoulAsset150_v01-rear.png",
+      "PT-150_SeoulAsset150_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-151",
+    "name": "서울대학교 관정도서관",
+    "english": "PT-151",
+    "district": "관악구",
+    "description": "기존 도서관을 감싸는 거대한 상부 상자 · 긴 필로티 · 유리 띠",
+    "brief": "기존 도서관을 감싸는 거대한 상부 상자 · 긴 필로티 · 유리 띠",
+    "massConcept": "기존 도서관을 감싸는 거대한 상부 상자 · 긴 필로티 · 유리 띠",
+    "filename": "PT-151_SeoulAsset151_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 72,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EB%8C%80%ED%95%99%EA%B5%90%20%EC%A4%91%EC%95%99%EB%8F%84%EC%84%9C%EA%B4%80"
+    ],
+    "voxels": 87355,
+    "triangles": 69336,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      108.75,
+      51.25,
+      83.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#b2b7b2",
+      "#83aab1",
+      "#3c494d",
+      "#46616c",
+      "#a5b6ad",
+      "#cec7b5"
+    ],
+    "views": [
+      "PT-151_SeoulAsset151_v01-rear.png",
+      "PT-151_SeoulAsset151_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-157",
+    "name": "청담 하우스 오브 디올",
+    "english": "PT-157",
+    "district": "강남구",
+    "description": "꽃잎처럼 겹치는 백색 곡면 · 열린 틈 · 안쪽 유리 볼륨",
+    "brief": "꽃잎처럼 겹치는 백색 곡면 · 열린 틈 · 안쪽 유리 볼륨",
+    "massConcept": "꽃잎처럼 겹치는 백색 곡면 · 열린 틈 · 안쪽 유리 볼륨",
+    "filename": "PT-157_SeoulAsset157_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 78,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 검색·시설 자료 참고",
+    "sources": [
+      "https://www.2portzamparc.com/en/projects/house-of-dior-seoul/",
+      "https://petracast.com/case-study/house-of-dior-seoul/",
+      "https://www.archdaily.com/775902/house-of-dior-seoul-christian-de-portzamparc"
+    ],
+    "voxels": 44970,
+    "triangles": 36796,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      73.75,
+      55,
+      63.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#46616c",
+      "#e3e1d5",
+      "#a4b9b4"
+    ],
+    "views": [
+      "PT-157_SeoulAsset157_v01-rear.png",
+      "PT-157_SeoulAsset157_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-158",
+    "name": "성수연방",
+    "english": "PT-158",
+    "district": "성동구",
+    "description": "옛 공장 두 날개 · 가운데 긴 야외 마당 · 철골 브리지",
+    "brief": "옛 공장 두 날개 · 가운데 긴 야외 마당 · 철골 브리지",
+    "massConcept": "옛 공장 두 날개 · 가운데 긴 야외 마당 · 철골 브리지",
+    "filename": "PT-158_SeoulAsset158_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 79,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 검색·시설 자료 참고",
+    "sources": [
+      "https://korean.visitseoul.net/area/%EC%84%B1%EC%88%98%EC%97%B0%EB%B0%A9/KOP028794",
+      "https://www.seoulpi.io/cityfolio/article/00587553915207954432",
+      "https://korean.visitseoul.net/entertainment/%EC%84%B1%EC%88%98%EC%97%B0%EB%B0%A9_/28794"
+    ],
+    "voxels": 46365,
+    "triangles": 33680,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      101.25,
+      28.75,
+      73.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#965b49",
+      "#83aab1",
+      "#3c494d",
+      "#cec7b5",
+      "#786953",
+      "#345e51",
+      "#64866a"
+    ],
+    "views": [
+      "PT-158_SeoulAsset158_v01-rear.png",
+      "PT-158_SeoulAsset158_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-159",
+    "name": "현대카드 디자인 라이브러리",
+    "english": "PT-159",
+    "district": "종로구",
+    "description": "한옥과 현대 벽체의 결합 · 중정 · 목재 루버 입면",
+    "brief": "한옥과 현대 벽체의 결합 · 중정 · 목재 루버 입면",
+    "massConcept": "한옥과 현대 벽체의 결합 · 중정 · 목재 루버 입면",
+    "filename": "PT-159_SeoulAsset159_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 80,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 검색·시설 자료 참고",
+    "sources": [
+      "https://card.hyundaicard.com/magazine/%ED%98%84%EB%8C%80%EC%B9%B4%EB%93%9C-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%EB%B0%A9%EB%AC%B8-%EC%A0%84-%ED%95%84%EB%8F%85-%EC%9E%85%EC%9E%A5-%EA%B8%B0%EC%A4%80-%EC%B6%94%EC%B2%9C-%EC%BD%94%EC%8A%A4.hdc",
+      "https://dive.hyundaicard.com/web/designlibrary/spaceInfo.hdc?deviceApp=Y",
+      "https://www.hyundaicard.com/upload/ir/event/2025%20Hyundai%20Card%C2%B7Hyundai%20Commercial_%EA%B5%AD%EB%AC%B8_KOR.pdf#page=30"
+    ],
+    "voxels": 32399,
+    "triangles": 28252,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      76.25,
+      28.75,
+      63.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#83aab1",
+      "#816347",
+      "#46616c",
+      "#8c443b",
+      "#3c494d",
+      "#48565b",
+      "#786953",
+      "#345e51",
+      "#64866a"
+    ],
+    "views": [
+      "PT-159_SeoulAsset159_v01-rear.png",
+      "PT-159_SeoulAsset159_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-160",
+    "name": "국립민속박물관 경복궁 본관",
+    "english": "PT-160",
+    "district": "종로구",
+    "description": "높은 다층 전통 탑 · 긴 낮은 전시동 · 정면 계단",
+    "brief": "높은 다층 전통 탑 · 긴 낮은 전시동 · 정면 계단",
+    "massConcept": "높은 다층 전통 탑 · 긴 낮은 전시동 · 정면 계단",
+    "filename": "PT-160_SeoulAsset160_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 83,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EA%B5%AD%EB%A6%BD%EB%AF%BC%EC%86%8D%EB%B0%95%EB%AC%BC%EA%B4%80"
+    ],
+    "voxels": 87285,
+    "triangles": 61312,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      108.75,
+      90,
+      81.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#816347",
+      "#8c443b",
+      "#3c494d",
+      "#48565b"
+    ],
+    "views": [
+      "PT-160_SeoulAsset160_v01-rear.png",
+      "PT-160_SeoulAsset160_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-161",
+    "name": "대한민국역사박물관",
+    "english": "PT-161",
+    "district": "종로구",
+    "description": "정방형 근대 업무동 · 반복 격자 · 비워진 옥상 정원",
+    "brief": "정방형 근대 업무동 · 반복 격자 · 비워진 옥상 정원",
+    "massConcept": "정방형 근대 업무동 · 반복 격자 · 비워진 옥상 정원",
+    "filename": "PT-161_SeoulAsset161_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 84,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%97%AD%EC%82%AC%EB%B0%95%EB%AC%BC%EA%B4%80"
+    ],
+    "voxels": 75203,
+    "triangles": 29308,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      81.25,
+      48.75,
+      68.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#e3e1d5",
+      "#83aab1",
+      "#cec7b5",
+      "#789374",
+      "#46616c"
+    ],
+    "views": [
+      "PT-161_SeoulAsset161_v01-rear.png",
+      "PT-161_SeoulAsset161_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-162",
+    "name": "서울역사박물관",
+    "english": "PT-162",
+    "district": "종로구",
+    "description": "넓은 낮은 박물관 · 중앙 원통형 로비 · 후면 긴 전시 매스",
+    "brief": "넓은 낮은 박물관 · 중앙 원통형 로비 · 후면 긴 전시 매스",
+    "massConcept": "넓은 낮은 박물관 · 중앙 원통형 로비 · 후면 긴 전시 매스",
+    "filename": "PT-162_SeoulAsset162_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 85,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EC%97%AD%EC%82%AC%EB%B0%95%EB%AC%BC%EA%B4%80"
+    ],
+    "voxels": 77982,
+    "triangles": 37864,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      116.25,
+      30,
+      78.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#83aab1",
+      "#e3e1d5",
+      "#46616c"
+    ],
+    "views": [
+      "PT-162_SeoulAsset162_v01-rear.png",
+      "PT-162_SeoulAsset162_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-163",
+    "name": "서울시립 미술아카이브 모음동",
+    "english": "PT-163",
+    "district": "종로구",
+    "description": "경사지에 놓인 분절된 전시·보존동 · 낮은 연결부 · 돌출 상자",
+    "brief": "경사지에 놓인 분절된 전시·보존동 · 낮은 연결부 · 돌출 상자",
+    "massConcept": "경사지에 놓인 분절된 전시·보존동 · 낮은 연결부 · 돌출 상자",
+    "filename": "PT-163_SeoulAsset163_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 93,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 검색·시설 자료 참고",
+    "sources": [
+      "https://mediahub.seoul.go.kr/archives/2013295",
+      "https://sema.seoul.go.kr/semaaa/front/info/sub0602.jsp",
+      "https://sema.seoul.go.kr/kr/visit/art_archive"
+    ],
+    "voxels": 55952,
+    "triangles": 43264,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      98.75,
+      38.75,
+      76.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#e3e1d5",
+      "#46616c",
+      "#83aab1",
+      "#b2b7b2"
+    ],
+    "views": [
+      "PT-163_SeoulAsset163_v01-rear.png",
+      "PT-163_SeoulAsset163_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-164",
+    "name": "국회도서관 본관",
+    "english": "PT-164",
+    "district": "영등포구",
+    "description": "넓은 도서관 본관 · 깊은 열주형 정면 · 중앙 출입 계단",
+    "brief": "넓은 도서관 본관 · 깊은 열주형 정면 · 중앙 출입 계단",
+    "massConcept": "넓은 도서관 본관 · 깊은 열주형 정면 · 중앙 출입 계단",
+    "filename": "PT-164_SeoulAsset164_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 99,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EA%B5%AD%ED%9A%8C%EB%8F%84%EC%84%9C%EA%B4%80"
+    ],
+    "voxels": 99684,
+    "triangles": 57768,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      108.75,
+      42.5,
+      78.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#83aab1",
+      "#e3e1d5",
+      "#3c494d"
+    ],
+    "views": [
+      "PT-164_SeoulAsset164_v01-rear.png",
+      "PT-164_SeoulAsset164_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-165",
+    "name": "예술의전당 음악당",
+    "english": "PT-165",
+    "district": "서초구",
+    "description": "부채꼴 음악당 · 휘어진 전면 · 뒤쪽 높은 공연장",
+    "brief": "부채꼴 음악당 · 휘어진 전면 · 뒤쪽 높은 공연장",
+    "massConcept": "부채꼴 음악당 · 휘어진 전면 · 뒤쪽 높은 공연장",
+    "filename": "PT-165_SeoulAsset165_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 102,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%98%88%EC%88%A0%EC%9D%98%EC%A0%84%EB%8B%B9"
+    ],
+    "voxels": 86581,
+    "triangles": 41184,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      108.75,
+      48.75,
+      81.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#e3e1d5",
+      "#3c494d",
+      "#b2b7b2"
+    ],
+    "views": [
+      "PT-165_SeoulAsset165_v01-rear.png",
+      "PT-165_SeoulAsset165_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-166",
+    "name": "국립극장 해오름극장",
+    "english": "PT-166",
+    "district": "중구",
+    "description": "높은 무대 상자 · 긴 전면 열주 · 넓은 계단과 마당",
+    "brief": "높은 무대 상자 · 긴 전면 열주 · 넓은 계단과 마당",
+    "massConcept": "높은 무대 상자 · 긴 전면 열주 · 넓은 계단과 마당",
+    "filename": "PT-166_SeoulAsset166_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 104,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EA%B5%AD%EB%A6%BD%EA%B7%B9%EC%9E%A5"
+    ],
+    "voxels": 101620,
+    "triangles": 58744,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      108.75,
+      56.25,
+      83.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#e3e1d5",
+      "#3c494d"
+    ],
+    "views": [
+      "PT-166_SeoulAsset166_v01-rear.png",
+      "PT-166_SeoulAsset166_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-167",
+    "name": "명동예술극장",
+    "english": "PT-167",
+    "district": "중구",
+    "description": "곡선 모서리의 옛 극장 · 수직 창 · 둥근 중앙 전면",
+    "brief": "곡선 모서리의 옛 극장 · 수직 창 · 둥근 중앙 전면",
+    "massConcept": "곡선 모서리의 옛 극장 · 수직 창 · 둥근 중앙 전면",
+    "filename": "PT-167_SeoulAsset167_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 105,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%AA%85%EB%8F%99%EC%98%88%EC%88%A0%EA%B7%B9%EC%9E%A5"
+    ],
+    "voxels": 64026,
+    "triangles": 26584,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      78.75,
+      42.5,
+      66.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#83aab1",
+      "#3c494d",
+      "#e3e1d5"
+    ],
+    "views": [
+      "PT-167_SeoulAsset167_v01-rear.png",
+      "PT-167_SeoulAsset167_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-168",
+    "name": "국립정동극장 세실",
+    "english": "PT-168",
+    "district": "중구",
+    "description": "낮은 극장 매스 · 옥상 전망 데크 · 외부 수직 동선",
+    "brief": "낮은 극장 매스 · 옥상 전망 데크 · 외부 수직 동선",
+    "massConcept": "낮은 극장 매스 · 옥상 전망 데크 · 외부 수직 동선",
+    "filename": "PT-168_SeoulAsset168_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 106,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 검색·시설 자료 참고",
+    "sources": [
+      "https://ms.smc.seoul.kr/attach/record/SEOUL/appendix/a10/A0048356.pdf?time=20260414181315#page=20",
+      "https://news.seoul.go.kr/citybuild/archives/507040",
+      "https://mediahub.seoul.go.kr/archives/1267758"
+    ],
+    "voxels": 42665,
+    "triangles": 23068,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      81.25,
+      33.75,
+      61.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#46616c",
+      "#83aab1",
+      "#c2c7b7",
+      "#3c494d",
+      "#b2b7b2"
+    ],
+    "views": [
+      "PT-168_SeoulAsset168_v01-rear.png",
+      "PT-168_SeoulAsset168_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-169",
+    "name": "LG아트센터 서울",
+    "english": "PT-169",
+    "district": "강서구",
+    "description": "정방형 저층 기단 · 높은 공연장 상자 · 대각선 관통 튜브",
+    "brief": "정방형 저층 기단 · 높은 공연장 상자 · 대각선 관통 튜브",
+    "massConcept": "정방형 저층 기단 · 높은 공연장 상자 · 대각선 관통 튜브",
+    "filename": "PT-169_SeoulAsset169_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 107,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 검색·시설 자료 참고",
+    "sources": [
+      "https://lgart.com/home/en/display/region/content/JSVFZDhSajNaVXZHN1VWL2F6SGZQV2Y5aVpOdXNpaldFNjY4ckpKV2tuTVZUVT0%3D",
+      "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=111469",
+      "https://m.lgart.com/home/en/display/region/content/JSVFZDhSajNaVXZHN1VWL2F6SGZQV2Y5aVpOdXNpaldFNjY4ckpKV2tuTVZUVT0%3D"
+    ],
+    "voxels": 133860,
+    "triangles": 62456,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      108.75,
+      51.25,
+      98.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#46616c",
+      "#83aab1",
+      "#e3e1d5",
+      "#b2b7b2",
+      "#cec7b5"
+    ],
+    "views": [
+      "PT-169_SeoulAsset169_v01-rear.png",
+      "PT-169_SeoulAsset169_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-170",
+    "name": "노들섬 라이브하우스 일대",
+    "english": "PT-170",
+    "district": "용산구",
+    "description": "낮게 흩어진 문화동 · 중앙 마당 · 층단형 라이브하우스",
+    "brief": "낮게 흩어진 문화동 · 중앙 마당 · 층단형 라이브하우스",
+    "massConcept": "낮게 흩어진 문화동 · 중앙 마당 · 층단형 라이브하우스",
+    "filename": "PT-170_SeoulAsset170_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 108,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%85%B8%EB%93%A4%EC%84%AC"
+    ],
+    "voxels": 55472,
+    "triangles": 41568,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      116.25,
+      28.75,
+      91.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#789374",
+      "#b2b7b2",
+      "#c2c7b7",
+      "#46616c",
+      "#965b49",
+      "#83aab1",
+      "#e3e1d5"
+    ],
+    "views": [
+      "PT-170_SeoulAsset170_v01-rear.png",
+      "PT-170_SeoulAsset170_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-171",
+    "name": "KBS 본관",
+    "english": "PT-171",
+    "district": "영등포구",
+    "description": "넓은 방송국 본관 · 중앙 높은 코어 · 낮은 스튜디오 동",
+    "brief": "넓은 방송국 본관 · 중앙 높은 코어 · 낮은 스튜디오 동",
+    "massConcept": "넓은 방송국 본관 · 중앙 높은 코어 · 낮은 스튜디오 동",
+    "filename": "PT-171_SeoulAsset171_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 109,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 검색·시설 자료 참고",
+    "sources": [
+      "https://kbsarchive.com/contact/",
+      "https://open.kbs.co.kr/index.html?sname=kbs&stype=location",
+      "https://about.kbs.co.kr/index.html?sname=kbs&stype=location"
+    ],
+    "voxels": 92141,
+    "triangles": 41968,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      113.75,
+      73.75,
+      81.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#b2b7b2",
+      "#83aab1",
+      "#e3e1d5",
+      "#cec7b5",
+      "#3c494d",
+      "#bdc9ca"
+    ],
+    "views": [
+      "PT-171_SeoulAsset171_v01-rear.png",
+      "PT-171_SeoulAsset171_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-172",
+    "name": "상암 MBC 신사옥",
+    "english": "PT-172",
+    "district": "마포구",
+    "description": "높은 업무 타워 · 넓은 제작 스튜디오 · 유리 연결 로비",
+    "brief": "높은 업무 타워 · 넓은 제작 스튜디오 · 유리 연결 로비",
+    "massConcept": "높은 업무 타워 · 넓은 제작 스튜디오 · 유리 연결 로비",
+    "filename": "PT-172_SeoulAsset172_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 110,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 검색·시설 자료 참고",
+    "sources": [
+      "https://with.mbc.co.kr/m/public/environment/",
+      "https://korean.visitseoul.net/entertainment/MBC/KOPnw1hit",
+      "https://www.shownprove.co.kr/works/mbc-sangam"
+    ],
+    "voxels": 143595,
+    "triangles": 58452,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      118.75,
+      101.25,
+      86.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#46616c",
+      "#719aa4",
+      "#cec7b5",
+      "#83aab1",
+      "#e3e1d5"
+    ],
+    "views": [
+      "PT-172_SeoulAsset172_v01-rear.png",
+      "PT-172_SeoulAsset172_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-173",
+    "name": "장충체육관",
+    "english": "PT-173",
+    "district": "중구",
+    "description": "낮은 원형 경기장 · 얕은 돔 · 돌출 출입구",
+    "brief": "낮은 원형 경기장 · 얕은 돔 · 돌출 출입구",
+    "massConcept": "낮은 원형 경기장 · 얕은 돔 · 돌출 출입구",
+    "filename": "PT-173_SeoulAsset173_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 111,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%9E%A5%EC%B6%A9%EC%B2%B4%EC%9C%A1%EA%B4%80"
+    ],
+    "voxels": 56260,
+    "triangles": 48236,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      98.75,
+      31.25,
+      86.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#e3e1d5",
+      "#83aab1",
+      "#bdc9ca"
+    ],
+    "views": [
+      "PT-173_SeoulAsset173_v01-rear.png",
+      "PT-173_SeoulAsset173_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-174",
+    "name": "잠실야구장",
+    "english": "PT-174",
+    "district": "송파구",
+    "description": "야구 다이아몬드 · 부채꼴 관람석 · 열린 외야",
+    "brief": "야구 다이아몬드 · 부채꼴 관람석 · 열린 외야",
+    "massConcept": "야구 다이아몬드 · 부채꼴 관람석 · 열린 외야",
+    "filename": "PT-174_SeoulAsset174_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 113,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EC%A2%85%ED%95%A9%EC%9A%B4%EB%8F%99%EC%9E%A5%20%EC%95%BC%EA%B5%AC%EC%9E%A5"
+    ],
+    "voxels": 41304,
+    "triangles": 42440,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      111.25,
+      41.25,
+      98.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#789374",
+      "#3c494d",
+      "#c1a078",
+      "#cec7b5",
+      "#e3e1d5"
+    ],
+    "views": [
+      "PT-174_SeoulAsset174_v01-rear.png",
+      "PT-174_SeoulAsset174_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-175",
+    "name": "올림픽공원 체조경기장(KSPO DOME)",
+    "english": "PT-175",
+    "district": "송파구",
+    "description": "원형 경기장 · 케이블 돔 지붕 · 방사형 외곽 지지",
+    "brief": "원형 경기장 · 케이블 돔 지붕 · 방사형 외곽 지지",
+    "massConcept": "원형 경기장 · 케이블 돔 지붕 · 방사형 외곽 지지",
+    "filename": "PT-175_SeoulAsset175_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 117,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/KSPO%20DOME"
+    ],
+    "voxels": 65637,
+    "triangles": 54432,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      98.75,
+      30,
+      91.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#83aab1",
+      "#e3e1d5",
+      "#bdc9ca",
+      "#b2b7b2"
+    ],
+    "views": [
+      "PT-175_SeoulAsset175_v01-rear.png",
+      "PT-175_SeoulAsset175_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-176",
+    "name": "올림픽공원 수영경기장",
+    "english": "PT-176",
+    "district": "송파구",
+    "description": "장방형 수영장 · 완만한 대공간 지붕 · 길게 열린 유리 측면",
+    "brief": "장방형 수영장 · 완만한 대공간 지붕 · 길게 열린 유리 측면",
+    "massConcept": "장방형 수영장 · 완만한 대공간 지붕 · 길게 열린 유리 측면",
+    "filename": "PT-176_SeoulAsset176_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 118,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://www.ksponco.or.kr/olympicpark/"
+    ],
+    "voxels": 72543,
+    "triangles": 51468,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      106.25,
+      33.75,
+      78.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#46616c",
+      "#83aab1",
+      "#e3e1d5",
+      "#b2b7b2",
+      "#cec7b5"
+    ],
+    "views": [
+      "PT-176_SeoulAsset176_v01-rear.png",
+      "PT-176_SeoulAsset176_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-177",
+    "name": "올림픽공원 벨로드롬",
+    "english": "PT-177",
+    "district": "송파구",
+    "description": "열린 타원형 사이클 트랙 · 경사진 관람석 · 한쪽 덮개",
+    "brief": "열린 타원형 사이클 트랙 · 경사진 관람석 · 한쪽 덮개",
+    "massConcept": "열린 타원형 사이클 트랙 · 경사진 관람석 · 한쪽 덮개",
+    "filename": "PT-177_SeoulAsset177_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 119,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 검색·시설 자료 참고",
+    "sources": [
+      "https://www.ksponco.or.kr/olympicpark/menu.es?mid=a10405060800",
+      "https://www.ksponco.or.kr/menu.es?mid=a10405060800",
+      "https://www.mcst.go.kr/servlets/eduport/front/upload/UplDownloadFile?pFileName=%280814%29%EB%AC%B8%EC%B2%B4%EB%B6%80%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C-%EC%98%AC%EB%A6%BC%ED%94%BD%EA%B3%B5%EC%9B%90_%EB%B3%B5%ED%95%A9%EB%AC%B8%ED%99%94%EC%98%88%EC%88%A0%EA%B3%B5%EA%B0%84%EC%9C%BC%EB%A1%9C_%ED%99%9C%EC%84%B1%ED%99%94_%EB%B0%A9%EC%95%88_%EB%85%BC%EC%9D%98.pdf&pPath=0302000000&pRealName=20240814082056658396766489_PRESS20240814082056245065.pdf#page=2"
+    ],
+    "voxels": 42122,
+    "triangles": 43148,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      113.75,
+      22.5,
+      86.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#789374",
+      "#3c494d",
+      "#b2b7b2",
+      "#cec7b5",
+      "#bfac85",
+      "#e3e1d5"
+    ],
+    "views": [
+      "PT-177_SeoulAsset177_v01-rear.png",
+      "PT-177_SeoulAsset177_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-178",
+    "name": "세운상가 본동",
+    "english": "PT-178",
+    "district": "종로구",
+    "description": "긴 세운상가 · 높은 주거부 · 열린 지상 필로티와 보행 데크",
+    "brief": "긴 세운상가 · 높은 주거부 · 열린 지상 필로티와 보행 데크",
+    "massConcept": "긴 세운상가 · 높은 주거부 · 열린 지상 필로티와 보행 데크",
+    "filename": "PT-178_SeoulAsset178_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 121,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%B8%EC%9A%B4%EC%83%81%EA%B0%80"
+    ],
+    "voxels": 118154,
+    "triangles": 63592,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      73.75,
+      58.75,
+      121.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#b2b7b2",
+      "#c2c7b7",
+      "#83aab1",
+      "#e3e1d5"
+    ],
+    "views": [
+      "PT-178_SeoulAsset178_v01-rear.png",
+      "PT-178_SeoulAsset178_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-180",
+    "name": "대림상가와 공중 보행층",
+    "english": "PT-180",
+    "district": "중구",
+    "description": "긴 대림상가 · 양옆 공중 보행층 · 남북으로 이어지는 연결교",
+    "brief": "긴 대림상가 · 양옆 공중 보행층 · 남북으로 이어지는 연결교",
+    "massConcept": "긴 대림상가 · 양옆 공중 보행층 · 남북으로 이어지는 연결교",
+    "filename": "PT-180_SeoulAsset180_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 123,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%B8%EC%9A%B4%EC%83%81%EA%B0%80"
+    ],
+    "voxels": 99382,
+    "triangles": 45372,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      68.75,
+      38.75,
+      123.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#83aab1",
+      "#b2b7b2",
+      "#e3e1d5"
+    ],
+    "views": [
+      "PT-180_SeoulAsset180_v01-rear.png",
+      "PT-180_SeoulAsset180_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-181",
+    "name": "동대문 평화시장",
+    "english": "PT-181",
+    "district": "중구",
+    "description": "매우 긴 저층 시장 · 반복 출입구 · 옥상 수평선",
+    "brief": "매우 긴 저층 시장 · 반복 출입구 · 옥상 수평선",
+    "massConcept": "매우 긴 저층 시장 · 반복 출입구 · 옥상 수평선",
+    "filename": "PT-181_SeoulAsset181_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 124,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%ED%8F%89%ED%99%94%EC%8B%9C%EC%9E%A5"
+    ],
+    "voxels": 55600,
+    "triangles": 28620,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      123.75,
+      25,
+      53.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#83aab1",
+      "#3c494d",
+      "#e3e1d5"
+    ],
+    "views": [
+      "PT-181_SeoulAsset181_v01-rear.png",
+      "PT-181_SeoulAsset181_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-182",
+    "name": "광장시장",
+    "english": "PT-182",
+    "district": "종로구",
+    "description": "여러 시장 통로가 만나는 교차부 · 덮인 아케이드 · 외곽 상가",
+    "brief": "여러 시장 통로가 만나는 교차부 · 덮인 아케이드 · 외곽 상가",
+    "massConcept": "여러 시장 통로가 만나는 교차부 · 덮인 아케이드 · 외곽 상가",
+    "filename": "PT-182_SeoulAsset182_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 125,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EA%B4%91%EC%9E%A5%EC%8B%9C%EC%9E%A5"
+    ],
+    "voxels": 58212,
+    "triangles": 37752,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      106.25,
+      20,
+      83.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#83aab1",
+      "#bdc9ca",
+      "#965b49",
+      "#3c494d",
+      "#b28258"
+    ],
+    "views": [
+      "PT-182_SeoulAsset182_v01-rear.png",
+      "PT-182_SeoulAsset182_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-183",
+    "name": "통인시장",
+    "english": "PT-183",
+    "district": "종로구",
+    "description": "좁고 긴 골목 시장 · 투명 아치 캐노피 · 양옆 작은 점포",
+    "brief": "좁고 긴 골목 시장 · 투명 아치 캐노피 · 양옆 작은 점포",
+    "massConcept": "좁고 긴 골목 시장 · 투명 아치 캐노피 · 양옆 작은 점포",
+    "filename": "PT-183_SeoulAsset183_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 126,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%ED%86%B5%EC%9D%B8%EC%8B%9C%EC%9E%A5"
+    ],
+    "voxels": 31140,
+    "triangles": 31508,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      56.25,
+      21.25,
+      113.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#83aab1",
+      "#3c494d",
+      "#e3e1d5"
+    ],
+    "views": [
+      "PT-183_SeoulAsset183_v01-rear.png",
+      "PT-183_SeoulAsset183_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-184",
+    "name": "가락시장 가락몰",
+    "english": "PT-184",
+    "district": "송파구",
+    "description": "넓은 시장 기단 · 높이 다른 판매·업무동 · 상부 녹지",
+    "brief": "넓은 시장 기단 · 높이 다른 판매·업무동 · 상부 녹지",
+    "massConcept": "넓은 시장 기단 · 높이 다른 판매·업무동 · 상부 녹지",
+    "filename": "PT-184_SeoulAsset184_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 128,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 검색·시설 자료 참고",
+    "sources": [
+      "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01629613&bidPbancOrd=000&fileSeq=4&fileType=&prcmBsneSeCd=01#page=23",
+      "https://www.seoul.go.kr/news/news_notice.do?nttNo=470699",
+      "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=20240537750&bidPbancOrd=000&fileSeq=22&fileType=&prcmBsneSeCd=01#page=15"
+    ],
+    "voxels": 131132,
+    "triangles": 53316,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      118.75,
+      68.75,
+      88.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#83aab1",
+      "#789374",
+      "#e3e1d5",
+      "#46616c"
+    ],
+    "views": [
+      "PT-184_SeoulAsset184_v01-rear.png",
+      "PT-184_SeoulAsset184_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-185",
+    "name": "노량진수산시장 현대화시장",
+    "english": "PT-185",
+    "district": "동작구",
+    "description": "긴 현대 수산시장 · 여러 지붕 채광띠 · 열린 판매층",
+    "brief": "긴 현대 수산시장 · 여러 지붕 채광띠 · 열린 판매층",
+    "massConcept": "긴 현대 수산시장 · 여러 지붕 채광띠 · 열린 판매층",
+    "filename": "PT-185_SeoulAsset185_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 129,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%85%B8%EB%9F%89%EC%A7%84%EC%88%98%EC%82%B0%EC%8B%9C%EC%9E%A5"
+    ],
+    "voxels": 102143,
+    "triangles": 43232,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      121.25,
+      30,
+      81.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#83aab1",
+      "#46616c",
+      "#bdc9ca",
+      "#3c494d"
+    ],
+    "views": [
+      "PT-185_SeoulAsset185_v01-rear.png",
+      "PT-185_SeoulAsset185_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-186",
+    "name": "마포농수산물시장",
+    "english": "PT-186",
+    "district": "마포구",
+    "description": "낮은 창고형 시장 · 긴 박공지붕 · 반복된 상점 출입",
+    "brief": "낮은 창고형 시장 · 긴 박공지붕 · 반복된 상점 출입",
+    "massConcept": "낮은 창고형 시장 · 긴 박공지붕 · 반복된 상점 출입",
+    "filename": "PT-186_SeoulAsset186_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 130,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 검색·시설 자료 참고",
+    "sources": [
+      "https://access.visitkorea.or.kr/ms/detail.do?cotId=ebdc50b3-1205-4126-bdb8-7e5e9b24c020",
+      "https://www.mfmc.or.kr/view/market/menu1.php",
+      "https://mas.smc.seoul.kr/attach/record/SEOUL/appendix/a11/A0064620.pdf?time=20260410213330#page=28"
+    ],
+    "voxels": 54846,
+    "triangles": 49168,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      111.25,
+      26.25,
+      71.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#83aab1",
+      "#3c494d",
+      "#965b49"
+    ],
+    "views": [
+      "PT-186_SeoulAsset186_v01-rear.png",
+      "PT-186_SeoulAsset186_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-187",
+    "name": "신세계백화점 본점 본관",
+    "english": "PT-187",
+    "district": "중구",
+    "description": "석조 백화점 본관 · 코너를 도는 창 리듬 · 옥상 테라스",
+    "brief": "석조 백화점 본관 · 코너를 도는 창 리듬 · 옥상 테라스",
+    "massConcept": "석조 백화점 본관 · 코너를 도는 창 리듬 · 옥상 테라스",
+    "filename": "PT-187_SeoulAsset187_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 131,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 검색·시설 자료 참고",
+    "sources": [
+      "https://www.news1.kr/industry/distribution/5434940",
+      "https://www.gurupin.net/post_file_download.cm?c=YTo1OntzOjEwOiJib2FyZF9jb2RlIjtzOjIyOiJiMjAyMzA0MTc4ZmY5NGEyYmNkZjBhIjtzOjk6InBvc3RfY29kZSI7czoyMjoicDIwMjQwNjA0YTU3MTM3ZjFjMzA5YSI7czo5OiJmaWxlX2NvZGUiO3M6MjI6InAyMDI0MDYwNGZiYmQ3MGFlNWRhMjYiO3M6MTk6InBvc3RfZG93bmxvYWRfdG9rZW4iO3M6MTM6IjY5Zjc2NGVmNjEyNWIiO3M6MTE6Im1lbWJlcl9jb2RlIjtOO30%3D#page=32",
+      "https://www.yna.co.kr/view/AKR20250312149700030"
+    ],
+    "voxels": 85760,
+    "triangles": 31348,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      86.25,
+      43.75,
+      71.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#83aab1",
+      "#e3e1d5",
+      "#789374",
+      "#3c494d"
+    ],
+    "views": [
+      "PT-187_SeoulAsset187_v01-rear.png",
+      "PT-187_SeoulAsset187_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-188",
+    "name": "롯데백화점 본점",
+    "english": "PT-188",
+    "district": "중구",
+    "description": "넓은 백화점 기단 · 상부 호텔 타워 · 수평 띠 입면",
+    "brief": "넓은 백화점 기단 · 상부 호텔 타워 · 수평 띠 입면",
+    "massConcept": "넓은 백화점 기단 · 상부 호텔 타워 · 수평 띠 입면",
+    "filename": "PT-188_SeoulAsset188_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 132,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 검색·시설 자료 참고",
+    "sources": [
+      "https://kind.krx.co.kr/external/2024/06/24/000169/20240621000116/%EB%A1%AF%EB%8D%B0%EC%87%BC%ED%95%91%202023%20%EC%A7%80%EC%86%8D%EA%B0%80%EB%8A%A5%EA%B2%BD%EC%98%81%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf#page=22",
+      "https://v.daum.net/v/3MKdPwEo1U",
+      "https://story.lotteon.com/wp-content/uploads/2024/06/%EB%A1%AF%EB%8D%B0%EC%87%BC%ED%95%91-2023-%EC%A7%80%EC%86%8D%EA%B0%80%EB%8A%A5%EA%B2%BD%EC%98%81%EB%B3%B4%EA%B3%A0%EC%84%9C_%EC%A0%80%EC%9A%A9%EB%9F%89.pdf#page=22"
+    ],
+    "voxels": 159227,
+    "triangles": 50548,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      108.75,
+      97.5,
+      81.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#83aab1",
+      "#46616c",
+      "#737f89",
+      "#e3e1d5",
+      "#3c494d"
+    ],
+    "views": [
+      "PT-188_SeoulAsset188_v01-rear.png",
+      "PT-188_SeoulAsset188_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-189",
+    "name": "갤러리아백화점 명품관 WEST",
+    "english": "PT-189",
+    "district": "강남구",
+    "description": "단순 장방형 매스 · 원형 유리 디스크의 연속 외피 · 낮은 출입구",
+    "brief": "단순 장방형 매스 · 원형 유리 디스크의 연속 외피 · 낮은 출입구",
+    "massConcept": "단순 장방형 매스 · 원형 유리 디스크의 연속 외피 · 낮은 출입구",
+    "filename": "PT-189_SeoulAsset189_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 133,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 검색·시설 자료 참고",
+    "sources": [
+      "https://www.unstudio.com/projects/further/galleria-department-store-facade/",
+      "https://www.unstudio.com/projects/further/galleria-department-store-interior/",
+      "https://pbc.gda.pl/Content/62984/phd_zyczkowska_karolina.pdf#page=299"
+    ],
+    "voxels": 69094,
+    "triangles": 30588,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      93.75,
+      35,
+      63.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#a6bab0",
+      "#b8c3ad",
+      "#86aaa8",
+      "#3c494d",
+      "#9ab6b1"
+    ],
+    "views": [
+      "PT-189_SeoulAsset189_v01-rear.png",
+      "PT-189_SeoulAsset189_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-190",
+    "name": "코엑스 별마당도서관",
+    "english": "PT-190",
+    "district": "강남구",
+    "description": "실내 도서관 단면 모형 · 거대한 곡선 책장 세 개 · 중앙 오픈홀",
+    "brief": "실내 도서관 단면 모형 · 거대한 곡선 책장 세 개 · 중앙 오픈홀",
+    "massConcept": "실내 도서관 단면 모형 · 거대한 곡선 책장 세 개 · 중앙 오픈홀",
+    "filename": "PT-190_SeoulAsset190_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 134,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%B3%84%EB%A7%88%EB%8B%B9%EB%8F%84%EC%84%9C%EA%B4%80"
+    ],
+    "voxels": 30414,
+    "triangles": 57884,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      101.25,
+      45,
+      81.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#816347",
+      "#e0cfad",
+      "#c1a883",
+      "#e3e1d5"
+    ],
+    "views": [
+      "PT-190_SeoulAsset190_v01-rear.png",
+      "PT-190_SeoulAsset190_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-191",
+    "name": "롯데월드 어드벤처 실내 공간",
+    "english": "PT-191",
+    "district": "송파구",
+    "description": "실내 놀이공원 단면 · 중앙 아이스링크 · 다층 회랑과 높은 유리 지붕",
+    "brief": "실내 놀이공원 단면 · 중앙 아이스링크 · 다층 회랑과 높은 유리 지붕",
+    "massConcept": "실내 놀이공원 단면 · 중앙 아이스링크 · 다층 회랑과 높은 유리 지붕",
+    "filename": "PT-191_SeoulAsset191_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 135,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%A1%AF%EB%8D%B0%EC%9B%94%EB%93%9C"
+    ],
+    "voxels": 32836,
+    "triangles": 57112,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      113.75,
+      57.5,
+      91.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#c3dfe1",
+      "#e3e1d5",
+      "#8a9bba"
+    ],
+    "views": [
+      "PT-191_SeoulAsset191_v01-rear.png",
+      "PT-191_SeoulAsset191_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-192",
+    "name": "웨스틴 조선 서울 본관",
+    "english": "PT-192",
+    "district": "중구",
+    "description": "넓은 호텔 판상 타워 · 낮은 연회장 기단 · 중앙 수직 띠",
+    "brief": "넓은 호텔 판상 타워 · 낮은 연회장 기단 · 중앙 수직 띠",
+    "massConcept": "넓은 호텔 판상 타워 · 낮은 연회장 기단 · 중앙 수직 띠",
+    "filename": "PT-192_SeoulAsset192_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 136,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 검색·시설 자료 참고",
+    "sources": [
+      "https://www.marriott.com/ko/hotels/selwi-the-westin-josun-seoul/photos/",
+      "https://commons.wikimedia.org/wiki/File%3AThe_Westin_Josun_Seoul_Exterior.jpg",
+      "https://m.hanacard.co.kr/leaflet/02/02767_20260403.pdf#page=40"
+    ],
+    "voxels": 143735,
+    "triangles": 48432,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      96.25,
+      86.25,
+      73.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#83aab1",
+      "#b7afa0",
+      "#e3e1d5"
+    ],
+    "views": [
+      "PT-192_SeoulAsset192_v01-rear.png",
+      "PT-192_SeoulAsset192_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-193",
+    "name": "서울신라호텔 영빈관",
+    "english": "PT-193",
+    "district": "중구",
+    "description": "전통 영빈관 · 긴 처마 · 전정과 좌우 익랑",
+    "brief": "전통 영빈관 · 긴 처마 · 전정과 좌우 익랑",
+    "massConcept": "전통 영빈관 · 긴 처마 · 전정과 좌우 익랑",
+    "filename": "PT-193_SeoulAsset193_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 137,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 검색·시설 자료 참고",
+    "sources": [
+      "https://www.shillahotels.com/ko/theshilla/seoul/meetingEvent/event/yeongbingwan.do",
+      "https://search.newspim.com/news/view/20260825000029",
+      "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202608240323"
+    ],
+    "voxels": 43258,
+    "triangles": 48808,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      103.75,
+      28.75,
+      78.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#816347",
+      "#8c443b",
+      "#48565b",
+      "#3c494d",
+      "#64866a",
+      "#786953",
+      "#345e51"
+    ],
+    "views": [
+      "PT-193_SeoulAsset193_v01-rear.png",
+      "PT-193_SeoulAsset193_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-194",
+    "name": "그랜드 하얏트 서울",
+    "english": "PT-194",
+    "district": "용산구",
+    "description": "언덕 위 넓은 판상 호텔 · 반복 객실 창 · 낮은 테라스",
+    "brief": "언덕 위 넓은 판상 호텔 · 반복 객실 창 · 낮은 테라스",
+    "massConcept": "언덕 위 넓은 판상 호텔 · 반복 객실 창 · 낮은 테라스",
+    "filename": "PT-194_SeoulAsset194_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 138,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EA%B7%B8%EB%9E%9C%EB%93%9C%20%ED%95%98%EC%96%8F%ED%8A%B8%20%EC%84%9C%EC%9A%B8"
+    ],
+    "voxels": 153665,
+    "triangles": 56696,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      113.75,
+      80,
+      78.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#789374",
+      "#a7a39a",
+      "#83aab1",
+      "#cec7b5"
+    ],
+    "views": [
+      "PT-194_SeoulAsset194_v01-rear.png",
+      "PT-194_SeoulAsset194_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-195",
+    "name": "워커힐 더글라스 하우스",
+    "english": "PT-195",
+    "district": "광진구",
+    "description": "숲속 낮은 호텔 · 지형을 따라 어긋난 객실 날개 · 깊은 처마",
+    "brief": "숲속 낮은 호텔 · 지형을 따라 어긋난 객실 날개 · 깊은 처마",
+    "massConcept": "숲속 낮은 호텔 · 지형을 따라 어긋난 객실 날개 · 깊은 처마",
+    "filename": "PT-195_SeoulAsset195_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 139,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 검색·시설 자료 참고",
+    "sources": [
+      "https://app.walkerhill.com/en/about/Map",
+      "https://www.dmaa.at/downloads/Portfolios-New-Look/DMAA_Portfolio_Hotel-SPA/DMAA_Portfolio-HotelSPA.pdf#page=4",
+      "https://app.walkerhill.com/grandwalkerhillseoul/jp/douglas/Facility"
+    ],
+    "voxels": 56253,
+    "triangles": 42888,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      106.25,
+      31.25,
+      81.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#83aab1",
+      "#48565b",
+      "#46616c",
+      "#345e51",
+      "#64866a",
+      "#786953"
+    ],
+    "views": [
+      "PT-195_SeoulAsset195_v01-rear.png",
+      "PT-195_SeoulAsset195_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-196",
+    "name": "영등포 타임스퀘어 옛 경성방직 사무동",
+    "english": "PT-196",
+    "district": "영등포구",
+    "description": "붉은 벽돌 옛 사무동 · 단층 긴 몸체 · 중앙 박공 현관",
+    "brief": "붉은 벽돌 옛 사무동 · 단층 긴 몸체 · 중앙 박공 현관",
+    "massConcept": "붉은 벽돌 옛 사무동 · 단층 긴 몸체 · 중앙 박공 현관",
+    "filename": "PT-196_SeoulAsset196_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 140,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 검색·시설 자료 참고",
+    "sources": [
+      "https://digital.khs.go.kr/heri/heriDetail.do?ctptNo=4411101350000&ctptUid=13898859680787301281",
+      "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?VdkVgwKey=79%2C01350000%2C11&pageNo=1_1_1_1",
+      "https://mediahub.seoul.go.kr/archives/2006585"
+    ],
+    "voxels": 39680,
+    "triangles": 26112,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      93.75,
+      27.5,
+      63.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#965b49",
+      "#83aab1",
+      "#48565b",
+      "#3c494d",
+      "#786953",
+      "#345e51",
+      "#64866a"
+    ],
+    "views": [
+      "PT-196_SeoulAsset196_v01-rear.png",
+      "PT-196_SeoulAsset196_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-197",
+    "name": "문화비축기지 T2 야외무대",
+    "english": "PT-197",
+    "district": "마포구",
+    "description": "탱크가 사라진 원형 외벽 · 열린 야외무대 · 둘레 계단",
+    "brief": "탱크가 사라진 원형 외벽 · 열린 야외무대 · 둘레 계단",
+    "massConcept": "탱크가 사라진 원형 외벽 · 열린 야외무대 · 둘레 계단",
+    "filename": "PT-197_SeoulAsset197_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 142,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B9%84%EC%B6%95%EA%B8%B0%EC%A7%80"
+    ],
+    "voxels": 21866,
+    "triangles": 36180,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      91.25,
+      20,
+      83.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#b2b7b2",
+      "#cec7b5",
+      "#3c494d",
+      "#816347"
+    ],
+    "views": [
+      "PT-197_SeoulAsset197_v01-rear.png",
+      "PT-197_SeoulAsset197_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-198",
+    "name": "서울함공원 서울함",
+    "english": "PT-198",
+    "district": "마포구",
+    "description": "긴 함체 · 뾰족한 선수 · 함교·마스트·갑판 무장",
+    "brief": "긴 함체 · 뾰족한 선수 · 함교·마스트·갑판 무장",
+    "massConcept": "긴 함체 · 뾰족한 선수 · 함교·마스트·갑판 무장",
+    "filename": "PT-198_SeoulAsset198_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 145,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 검색·시설 자료 참고",
+    "sources": [
+      "https://hangang.seoul.go.kr/www/contents/803.do?mid=527",
+      "https://korean.visitseoul.net/attractions/hanriverhamsangpark/KOP023466",
+      "https://korean.visitseoul.net/nature/hanriverhamsangpark/KOP023466"
+    ],
+    "voxels": 33466,
+    "triangles": 28156,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      58.75,
+      51.25,
+      131.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#83b9bd",
+      "#3c494d",
+      "#b2b7b2",
+      "#83aab1",
+      "#cec7b5",
+      "#e3e1d5"
+    ],
+    "views": [
+      "PT-198_SeoulAsset198_v01-rear.png",
+      "PT-198_SeoulAsset198_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-199",
+    "name": "서울에너지드림센터",
+    "english": "PT-199",
+    "district": "마포구",
+    "description": "기울어진 백색 외피 · 가운데 유리층 · 들린 지붕과 테라스",
+    "brief": "기울어진 백색 외피 · 가운데 유리층 · 들린 지붕과 테라스",
+    "massConcept": "기울어진 백색 외피 · 가운데 유리층 · 들린 지붕과 테라스",
+    "filename": "PT-199_SeoulAsset199_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 146,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EC%97%90%EB%84%88%EC%A7%80%EB%93%9C%EB%A6%BC%EC%84%BC%ED%84%B0"
+    ],
+    "voxels": 61733,
+    "triangles": 61936,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      98.75,
+      35,
+      73.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#46616c",
+      "#83aab1",
+      "#e3e1d5",
+      "#3c494d",
+      "#cec7b5"
+    ],
+    "views": [
+      "PT-199_SeoulAsset199_v01-rear.png",
+      "PT-199_SeoulAsset199_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-200",
+    "name": "마포자원회수시설",
+    "english": "PT-200",
+    "district": "마포구",
+    "description": "큰 처리동 · 높이가 다른 설비 매스 · 세로 굴뚝",
+    "brief": "큰 처리동 · 높이가 다른 설비 매스 · 세로 굴뚝",
+    "massConcept": "큰 처리동 · 높이가 다른 설비 매스 · 세로 굴뚝",
+    "filename": "PT-200_SeoulAsset200_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 149,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 검색·시설 자료 참고",
+    "sources": [
+      "https://www.seoul.go.kr/news/news_report.do?nttNo=453278",
+      "https://ms.smc.seoul.kr/attach/record/SEOUL/appendix/a11/A0062438.pdf?time=20260528095403#page=6",
+      "https://rrf.seoul.go.kr/content1/kproj1101.do"
+    ],
+    "voxels": 103427,
+    "triangles": 45340,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      113.75,
+      81.25,
+      81.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#83aab1",
+      "#b2b7b2",
+      "#e3e1d5",
+      "#89a8ae",
+      "#bdc9ca"
+    ],
+    "views": [
+      "PT-200_SeoulAsset200_v01-rear.png",
+      "PT-200_SeoulAsset200_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-201",
+    "name": "서울화력발전소·당인리발전소",
+    "english": "PT-201",
+    "district": "마포구",
+    "description": "발전소 산업동 · 나란한 굴뚝 · 공원화된 낮은 기단",
+    "brief": "발전소 산업동 · 나란한 굴뚝 · 공원화된 낮은 기단",
+    "massConcept": "발전소 산업동 · 나란한 굴뚝 · 공원화된 낮은 기단",
+    "filename": "PT-201_SeoulAsset201_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 150,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%ED%99%94%EB%A0%A5%EB%B0%9C%EC%A0%84%EC%86%8C"
+    ],
+    "voxels": 91079,
+    "triangles": 50084,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      118.75,
+      82.5,
+      86.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#789374",
+      "#965b49",
+      "#46616c",
+      "#83aab1",
+      "#b2b7b2",
+      "#3c494d"
+    ],
+    "views": [
+      "PT-201_SeoulAsset201_v01-rear.png",
+      "PT-201_SeoulAsset201_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-202",
+    "name": "성수동 대림창고",
+    "english": "PT-202",
+    "district": "성동구",
+    "description": "벽돌 창고 · 높은 박공 · 커다란 출입구와 내부 수목",
+    "brief": "벽돌 창고 · 높은 박공 · 커다란 출입구와 내부 수목",
+    "massConcept": "벽돌 창고 · 높은 박공 · 커다란 출입구와 내부 수목",
+    "filename": "PT-202_SeoulAsset202_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 151,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 검색·시설 자료 참고",
+    "sources": [
+      "https://www.diningcode.com/profile.php?rid=TpMlBoL70Tge",
+      "https://heyzip.kr/building/1120011500103220032",
+      "https://hanzhong.ii.re.kr/storage/report/BB0000005760.pdf#page=49"
+    ],
+    "voxels": 52844,
+    "triangles": 45256,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      91.25,
+      38.75,
+      71.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#965b49",
+      "#3c494d",
+      "#655b51",
+      "#786953",
+      "#345e51",
+      "#64866a"
+    ],
+    "views": [
+      "PT-202_SeoulAsset202_v01-rear.png",
+      "PT-202_SeoulAsset202_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-203",
+    "name": "문화비축기지 T1 파빌리온",
+    "english": "PT-203",
+    "district": "마포구",
+    "description": "탱크 자리에 들어선 원형 유리 파빌리온 · 옹벽 · 경사 지형",
+    "brief": "탱크 자리에 들어선 원형 유리 파빌리온 · 옹벽 · 경사 지형",
+    "massConcept": "탱크 자리에 들어선 원형 유리 파빌리온 · 옹벽 · 경사 지형",
+    "filename": "PT-203_SeoulAsset203_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 152,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B9%84%EC%B6%95%EA%B8%B0%EC%A7%80"
+    ],
+    "voxels": 25667,
+    "triangles": 36796,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      88.75,
+      22.5,
+      83.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#789374",
+      "#3c494d",
+      "#83aab1",
+      "#bdc9ca"
+    ],
+    "views": [
+      "PT-203_SeoulAsset203_v01-rear.png",
+      "PT-203_SeoulAsset203_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-204",
+    "name": "신촌역 옛 역사",
+    "english": "PT-204",
+    "district": "서대문구",
+    "description": "작은 옛 역사 · 중앙 박공 현관 · 양옆 낮은 지붕",
+    "brief": "작은 옛 역사 · 중앙 박공 현관 · 양옆 낮은 지붕",
+    "massConcept": "작은 옛 역사 · 중앙 박공 현관 · 양옆 낮은 지붕",
+    "filename": "PT-204_SeoulAsset204_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 156,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%8B%A0%EC%B4%8C%EC%97%AD%20(%EA%B2%BD%EC%9D%98%EC%84%A0)"
+    ],
+    "voxels": 31841,
+    "triangles": 23444,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      83.75,
+      31.25,
+      61.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#83aab1",
+      "#48565b",
+      "#965b49",
+      "#3c494d",
+      "#8da4aa"
+    ],
+    "views": [
+      "PT-204_SeoulAsset204_v01-rear.png",
+      "PT-204_SeoulAsset204_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-205",
+    "name": "서울로7017",
+    "english": "PT-205",
+    "district": "중구",
+    "description": "휘어진 고가 보행길 · 원형 화분 · 지상으로 내려오는 가지 동선",
+    "brief": "휘어진 고가 보행길 · 원형 화분 · 지상으로 내려오는 가지 동선",
+    "massConcept": "휘어진 고가 보행길 · 원형 화분 · 지상으로 내려오는 가지 동선",
+    "filename": "PT-205_SeoulAsset205_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 157,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EB%A1%9C%207017"
+    ],
+    "voxels": 25933,
+    "triangles": 41528,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      138.75,
+      22.5,
+      81.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#b2b7b2",
+      "#e3e1d5",
+      "#cec7b5",
+      "#789374",
+      "#3c494d"
+    ],
+    "views": [
+      "PT-205_SeoulAsset205_v01-rear.png",
+      "PT-205_SeoulAsset205_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-206",
+    "name": "서울책보고 옛 창고동",
+    "english": "PT-206",
+    "district": "송파구",
+    "description": "긴 창고 단면 · 반복되는 타원형 책장 · 중앙 관통 통로",
+    "brief": "긴 창고 단면 · 반복되는 타원형 책장 · 중앙 관통 통로",
+    "massConcept": "긴 창고 단면 · 반복되는 타원형 책장 · 중앙 관통 통로",
+    "filename": "PT-206_SeoulAsset206_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 158,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EC%B1%85%EB%B3%B4%EA%B3%A0"
+    ],
+    "voxels": 30946,
+    "triangles": 48832,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      71.25,
+      33.75,
+      111.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#816347",
+      "#3c494d"
+    ],
+    "views": [
+      "PT-206_SeoulAsset206_v01-rear.png",
+      "PT-206_SeoulAsset206_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-207",
+    "name": "삼청각 일화당",
+    "english": "PT-207",
+    "district": "성북구",
+    "description": "언덕 위 큰 한옥 · 넓은 대청 · 돌계단과 정원",
+    "brief": "언덕 위 큰 한옥 · 넓은 대청 · 돌계단과 정원",
+    "massConcept": "언덕 위 큰 한옥 · 넓은 대청 · 돌계단과 정원",
+    "filename": "PT-207_SeoulAsset207_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 159,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%82%BC%EC%B2%AD%EA%B0%81"
+    ],
+    "voxels": 55178,
+    "triangles": 41948,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      103.75,
+      33.75,
+      78.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#786953",
+      "#816347",
+      "#8c443b",
+      "#3c494d",
+      "#48565b",
+      "#345e51",
+      "#64866a"
+    ],
+    "views": [
+      "PT-207_SeoulAsset207_v01-rear.png",
+      "PT-207_SeoulAsset207_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-208",
+    "name": "문화비축기지 T4 복합문화공간",
+    "english": "PT-208",
+    "district": "마포구",
+    "description": "닫힌 강철 원통 · 어두운 내부 · 남겨진 방사형 지붕 구조",
+    "brief": "닫힌 강철 원통 · 어두운 내부 · 남겨진 방사형 지붕 구조",
+    "massConcept": "닫힌 강철 원통 · 어두운 내부 · 남겨진 방사형 지붕 구조",
+    "filename": "PT-208_SeoulAsset208_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 160,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%AC%B8%ED%99%94%EB%B9%84%EC%B6%95%EA%B8%B0%EC%A7%80"
+    ],
+    "voxels": 24988,
+    "triangles": 45352,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      88.75,
+      31.25,
+      83.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#b2b7b2",
+      "#6d7269",
+      "#3c494d",
+      "#cec7b5"
+    ],
+    "views": [
+      "PT-208_SeoulAsset208_v01-rear.png",
+      "PT-208_SeoulAsset208_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-209",
+    "name": "북촌 백인제가옥",
+    "english": "PT-209",
+    "district": "종로구",
+    "description": "안채와 사랑채의 분리 · 서로 다른 높이 · 담장 속 여러 마당",
+    "brief": "안채와 사랑채의 분리 · 서로 다른 높이 · 담장 속 여러 마당",
+    "massConcept": "안채와 사랑채의 분리 · 서로 다른 높이 · 담장 속 여러 마당",
+    "filename": "PT-209_SeoulAsset209_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 161,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 검색·시설 자료 참고",
+    "sources": [
+      "https://museum.seoul.go.kr/www/intro/annexIntro/annex_22/annex_22_02.jsp?sso=ok",
+      "https://museum.seoul.go.kr/www/guide/vis/BIJHShow/BIJHIntro.jsp?sso=ok",
+      "https://museum.seoul.go.kr/www/guide/vis/BIJHShow/BIJHHistory.jsp?sso=ok"
+    ],
+    "voxels": 34963,
+    "triangles": 45432,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      98.75,
+      36.25,
+      78.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#816347",
+      "#8c443b",
+      "#3c494d",
+      "#48565b",
+      "#786953",
+      "#345e51",
+      "#64866a"
+    ],
+    "views": [
+      "PT-209_SeoulAsset209_v01-rear.png",
+      "PT-209_SeoulAsset209_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-210",
+    "name": "북촌문화센터 한옥",
+    "english": "PT-210",
+    "district": "종로구",
+    "description": "작은 한옥 안채 · ㄷ자 마당 · 골목을 향한 대문채",
+    "brief": "작은 한옥 안채 · ㄷ자 마당 · 골목을 향한 대문채",
+    "massConcept": "작은 한옥 안채 · ㄷ자 마당 · 골목을 향한 대문채",
+    "filename": "PT-210_SeoulAsset210_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 162,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%B6%81%EC%B4%8C%EB%AC%B8%ED%99%94%EC%84%BC%ED%84%B0"
+    ],
+    "voxels": 26284,
+    "triangles": 31868,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      78.75,
+      22.5,
+      66.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#816347",
+      "#8c443b",
+      "#48565b",
+      "#3c494d"
+    ],
+    "views": [
+      "PT-210_SeoulAsset210_v01-rear.png",
+      "PT-210_SeoulAsset210_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-211",
+    "name": "성북동 수연산방",
+    "english": "PT-211",
+    "district": "성북구",
+    "description": "높인 누마루 · 작은 ㄱ자 한옥 · 수목이 감싼 마당",
+    "brief": "높인 누마루 · 작은 ㄱ자 한옥 · 수목이 감싼 마당",
+    "massConcept": "높인 누마루 · 작은 ㄱ자 한옥 · 수목이 감싼 마당",
+    "filename": "PT-211_SeoulAsset211_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 163,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%88%98%EC%97%B0%EC%82%B0%EB%B0%A9"
+    ],
+    "voxels": 23806,
+    "triangles": 30708,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      78.75,
+      27.5,
+      68.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#816347",
+      "#8c443b",
+      "#3c494d",
+      "#48565b",
+      "#786953",
+      "#345e51",
+      "#64866a"
+    ],
+    "views": [
+      "PT-211_SeoulAsset211_v01-rear.png",
+      "PT-211_SeoulAsset211_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-212",
+    "name": "성북동 최순우 옛집",
+    "english": "PT-212",
+    "district": "성북구",
+    "description": "소박한 ㄱ자 한옥 · 뒤뜰 · 담장과 낮은 대문",
+    "brief": "소박한 ㄱ자 한옥 · 뒤뜰 · 담장과 낮은 대문",
+    "massConcept": "소박한 ㄱ자 한옥 · 뒤뜰 · 담장과 낮은 대문",
+    "filename": "PT-212_SeoulAsset212_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 165,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%B5%9C%EC%88%9C%EC%9A%B0%20%EC%98%9B%EC%A7%91"
+    ],
+    "voxels": 20580,
+    "triangles": 27920,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      78.75,
+      21.25,
+      66.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#816347",
+      "#8c443b",
+      "#3c494d",
+      "#48565b",
+      "#786953",
+      "#345e51",
+      "#64866a"
+    ],
+    "views": [
+      "PT-212_SeoulAsset212_v01-rear.png",
+      "PT-212_SeoulAsset212_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-213",
+    "name": "윤동주문학관·옛 수도가압장",
+    "english": "PT-213",
+    "district": "종로구",
+    "description": "옛 가압장 작은 백색 동 · 지붕 없는 열린 물탱크 · 닫힌 물탱크",
+    "brief": "옛 가압장 작은 백색 동 · 지붕 없는 열린 물탱크 · 닫힌 물탱크",
+    "massConcept": "옛 가압장 작은 백색 동 · 지붕 없는 열린 물탱크 · 닫힌 물탱크",
+    "filename": "PT-213_SeoulAsset213_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 166,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%9C%A4%EB%8F%99%EC%A3%BC%EB%AC%B8%ED%95%99%EA%B4%80"
+    ],
+    "voxels": 40331,
+    "triangles": 38236,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      86.25,
+      27.5,
+      73.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#e3e1d5",
+      "#cec7b5",
+      "#3c494d",
+      "#965b49",
+      "#b2b7b2"
+    ],
+    "views": [
+      "PT-213_SeoulAsset213_v01-rear.png",
+      "PT-213_SeoulAsset213_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-214",
+    "name": "딜쿠샤",
+    "english": "PT-214",
+    "district": "종로구",
+    "description": "붉은 벽돌 2층 주택 · 석조 기단 · 큰 박공과 굴뚝",
+    "brief": "붉은 벽돌 2층 주택 · 석조 기단 · 큰 박공과 굴뚝",
+    "massConcept": "붉은 벽돌 2층 주택 · 석조 기단 · 큰 박공과 굴뚝",
+    "filename": "PT-214_SeoulAsset214_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 167,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%94%9C%EC%BF%A0%EC%83%A4"
+    ],
+    "voxels": 49736,
+    "triangles": 35408,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      78.75,
+      47.5,
+      68.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#965b49",
+      "#83aab1",
+      "#e3e1d5",
+      "#48565b"
+    ],
+    "views": [
+      "PT-214_SeoulAsset214_v01-rear.png",
+      "PT-214_SeoulAsset214_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-215",
+    "name": "홍난파 가옥",
+    "english": "PT-215",
+    "district": "종로구",
+    "description": "작은 붉은 벽돌 주택 · 가파른 지붕 · 비대칭 현관",
+    "brief": "작은 붉은 벽돌 주택 · 가파른 지붕 · 비대칭 현관",
+    "massConcept": "작은 붉은 벽돌 주택 · 가파른 지붕 · 비대칭 현관",
+    "filename": "PT-215_SeoulAsset215_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 168,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 검색·시설 자료 참고",
+    "sources": [
+      "https://digital.khs.go.kr/heri/heriDetail.do?ctptNo=4411100900000&ctptUid=13898859680296301238",
+      "https://openab.seoul.go.kr/build/detail.do?mgmBldrgstPk=1002119865",
+      "https://encykorea.aks.ac.kr/Article/E0077604"
+    ],
+    "voxels": 29826,
+    "triangles": 26172,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      68.75,
+      37.5,
+      61.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#965b49",
+      "#83aab1",
+      "#48565b",
+      "#e3e1d5",
+      "#cec7b5"
+    ],
+    "views": [
+      "PT-215_SeoulAsset215_v01-rear.png",
+      "PT-215_SeoulAsset215_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-216",
+    "name": "이화장",
+    "english": "PT-216",
+    "district": "종로구",
+    "description": "긴 한옥 본채 · 별채 조각당 · 담장 안 정원",
+    "brief": "긴 한옥 본채 · 별채 조각당 · 담장 안 정원",
+    "massConcept": "긴 한옥 본채 · 별채 조각당 · 담장 안 정원",
+    "filename": "PT-216_SeoulAsset216_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 169,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%9D%B4%ED%99%94%EC%9E%A5"
+    ],
+    "voxels": 33887,
+    "triangles": 39304,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      101.25,
+      23.75,
+      76.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#816347",
+      "#8c443b",
+      "#3c494d",
+      "#48565b",
+      "#345e51",
+      "#786953",
+      "#64866a"
+    ],
+    "views": [
+      "PT-216_SeoulAsset216_v01-rear.png",
+      "PT-216_SeoulAsset216_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-217",
+    "name": "운현궁 노락당·이로당",
+    "english": "PT-217",
+    "district": "종로구",
+    "description": "노락당과 이로당의 별도 중정 · 행각으로 연결된 한옥군",
+    "brief": "노락당과 이로당의 별도 중정 · 행각으로 연결된 한옥군",
+    "massConcept": "노락당과 이로당의 별도 중정 · 행각으로 연결된 한옥군",
+    "filename": "PT-217_SeoulAsset217_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 170,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%9A%B4%ED%98%84%EA%B6%81"
+    ],
+    "voxels": 50980,
+    "triangles": 59660,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      116.25,
+      23.75,
+      86.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#816347",
+      "#48565b",
+      "#8c443b",
+      "#3c494d"
+    ],
+    "views": [
+      "PT-217_SeoulAsset217_v01-rear.png",
+      "PT-217_SeoulAsset217_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-218",
+    "name": "연세대학교 언더우드관",
+    "english": "PT-218",
+    "district": "서대문구",
+    "description": "석조 고딕 교사 · 중앙 탑과 현관 · 대칭 긴 날개",
+    "brief": "석조 고딕 교사 · 중앙 탑과 현관 · 대칭 긴 날개",
+    "massConcept": "석조 고딕 교사 · 중앙 탑과 현관 · 대칭 긴 날개",
+    "filename": "PT-218_SeoulAsset218_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 171,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%97%B0%EC%84%B8%EB%8C%80%ED%95%99%EA%B5%90%20%EC%96%B8%EB%8D%94%EC%9A%B0%EB%93%9C%EA%B4%80"
+    ],
+    "voxels": 79894,
+    "triangles": 43588,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      108.75,
+      53.75,
+      73.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#83aab1",
+      "#48565b",
+      "#965b49"
+    ],
+    "views": [
+      "PT-218_SeoulAsset218_v01-rear.png",
+      "PT-218_SeoulAsset218_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-219",
+    "name": "고려대학교 본관",
+    "english": "PT-219",
+    "district": "성북구",
+    "description": "중앙 사각 시계탑 · 좌우 석조 고딕 교사 · 뾰족한 박공",
+    "brief": "중앙 사각 시계탑 · 좌우 석조 고딕 교사 · 뾰족한 박공",
+    "massConcept": "중앙 사각 시계탑 · 좌우 석조 고딕 교사 · 뾰족한 박공",
+    "filename": "PT-219_SeoulAsset219_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 172,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EA%B3%A0%EB%A0%A4%EB%8C%80%ED%95%99%EA%B5%90%20%EB%B3%B8%EA%B4%80"
+    ],
+    "voxels": 85685,
+    "triangles": 42596,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      111.25,
+      53.75,
+      76.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#83aab1",
+      "#48565b",
+      "#965b49",
+      "#e3e1d5",
+      "#3c494d"
+    ],
+    "views": [
+      "PT-219_SeoulAsset219_v01-rear.png",
+      "PT-219_SeoulAsset219_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-220",
+    "name": "이화여자대학교 본관·파이퍼홀",
+    "english": "PT-220",
+    "district": "서대문구",
+    "description": "중앙 고딕 탑 · 비대칭 긴 교사 날개 · 석조 버트레스",
+    "brief": "중앙 고딕 탑 · 비대칭 긴 교사 날개 · 석조 버트레스",
+    "massConcept": "중앙 고딕 탑 · 비대칭 긴 교사 날개 · 석조 버트레스",
+    "filename": "PT-220_SeoulAsset220_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 173,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 검색·시설 자료 참고",
+    "sources": [
+      "https://digital.khs.go.kr/heri/heriDetail.do?ctptNo=4411100140000&ctptUid=13898859679648301181",
+      "https://www.heritage.go.kr/heri/cul/culSelectDetail.do%3Bjsessionid%3DMIOoflUuQEytAhXCOVav4FJKa7phw3HGDx3PX1FZMLzBMZqYTrbs5SNzCE4FgH6J.cpawas_servlet_engine1?VdkVgwKey=79%2C00140000%2C11&pageNo=1_1_1_1",
+      "https://sdmcc.co.kr/history/heritage.php?boardid=heritage&idx=9&mNum=2&mode=view&sNum=4"
+    ],
+    "voxels": 78247,
+    "triangles": 43168,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      106.25,
+      60,
+      73.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#83aab1",
+      "#48565b",
+      "#e3e1d5",
+      "#965b49"
+    ],
+    "views": [
+      "PT-220_SeoulAsset220_v01-rear.png",
+      "PT-220_SeoulAsset220_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-221",
+    "name": "경희대학교 평화의전당",
+    "english": "PT-221",
+    "district": "동대문구",
+    "description": "큰 네오고딕 성당형 공연장 · 쌍첨탑 · 높은 중앙 지붕",
+    "brief": "큰 네오고딕 성당형 공연장 · 쌍첨탑 · 높은 중앙 지붕",
+    "massConcept": "큰 네오고딕 성당형 공연장 · 쌍첨탑 · 높은 중앙 지붕",
+    "filename": "PT-221_SeoulAsset221_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 174,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 검색·시설 자료 참고",
+    "sources": [
+      "https://khugpp.khu.ac.kr/bbs/board.php?bo_table=place&campus=seoul&wr_id=1",
+      "https://com.khu.ac.kr/khugpp/user/contents/view.do?menuNo=6900006",
+      "https://kia.or.kr/m/data/works.php?code=works&idx=14039&page=103&ptype=view"
+    ],
+    "voxels": 117893,
+    "triangles": 77032,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      111.25,
+      71.25,
+      91.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#83aab1",
+      "#48565b",
+      "#965b49",
+      "#e3e1d5"
+    ],
+    "views": [
+      "PT-221_SeoulAsset221_v01-rear.png",
+      "PT-221_SeoulAsset221_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-222",
+    "name": "정릉 교수단지 대표 주택군",
+    "english": "PT-222",
+    "district": "성북구",
+    "description": "경사지 골목 · 서로 다른 높이와 방향의 소규모 주택군",
+    "brief": "경사지 골목 · 서로 다른 높이와 방향의 소규모 주택군",
+    "massConcept": "경사지 골목 · 서로 다른 높이와 방향의 소규모 주택군",
+    "filename": "PT-222_SeoulAsset222_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 176,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 검색·시설 자료 참고",
+    "sources": [
+      "https://www.hankookilbo.com/news/article/A2024042416570004063",
+      "https://koreamountain.one/heritage-place/83",
+      "https://archive.sb.go.kr/story/491?returnTo=%2Fstory%3FsearchType%3DNAME%26types%3DC00001%26page%3D8%26size%3D100%26sort%3DCREATED_AT%26direction%3DDESC%26view%3Dlist"
+    ],
+    "voxels": 66343,
+    "triangles": 47232,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      108.75,
+      36.25,
+      86.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#789374",
+      "#965b49",
+      "#83aab1",
+      "#48565b",
+      "#c2c7b7"
+    ],
+    "views": [
+      "PT-222_SeoulAsset222_v01-rear.png",
+      "PT-222_SeoulAsset222_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-223",
+    "name": "압구정 현대아파트 대표 주동",
+    "english": "PT-223",
+    "district": "강남구",
+    "description": "긴 판상 주거동 · 반복 발코니 · 넓은 동간 녹지",
+    "brief": "긴 판상 주거동 · 반복 발코니 · 넓은 동간 녹지",
+    "massConcept": "긴 판상 주거동 · 반복 발코니 · 넓은 동간 녹지",
+    "filename": "PT-223_SeoulAsset223_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 177,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%95%95%EA%B5%AC%EC%A0%95%20%ED%98%84%EB%8C%80%EC%95%84%ED%8C%8C%ED%8A%B8"
+    ],
+    "voxels": 59022,
+    "triangles": 48792,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      111.25,
+      58.75,
+      81.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#e3e1d5",
+      "#83aab1",
+      "#cec7b5",
+      "#789374",
+      "#786953",
+      "#345e51",
+      "#64866a"
+    ],
+    "views": [
+      "PT-223_SeoulAsset223_v01-rear.png",
+      "PT-223_SeoulAsset223_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-224",
+    "name": "대치동 은마아파트 대표 주동",
+    "english": "PT-224",
+    "district": "강남구",
+    "description": "평행한 중층 판상 아파트 · 계단실 돌출 · 반복된 주동 배치",
+    "brief": "평행한 중층 판상 아파트 · 계단실 돌출 · 반복된 주동 배치",
+    "massConcept": "평행한 중층 판상 아파트 · 계단실 돌출 · 반복된 주동 배치",
+    "filename": "PT-224_SeoulAsset224_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 178,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%9D%80%EB%A7%88%EC%95%84%ED%8C%8C%ED%8A%B8"
+    ],
+    "voxels": 90619,
+    "triangles": 64288,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      111.25,
+      50,
+      91.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#83aab1",
+      "#e3e1d5",
+      "#789374"
+    ],
+    "views": [
+      "PT-224_SeoulAsset224_v01-rear.png",
+      "PT-224_SeoulAsset224_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-225",
+    "name": "여의도 시범아파트 대표 주동",
+    "english": "PT-225",
+    "district": "영등포구",
+    "description": "초기 고층 판상 아파트 · 나란한 주동과 연결 보행길",
+    "brief": "초기 고층 판상 아파트 · 나란한 주동과 연결 보행길",
+    "massConcept": "초기 고층 판상 아파트 · 나란한 주동과 연결 보행길",
+    "filename": "PT-225_SeoulAsset225_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 179,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%8B%9C%EB%B2%94%EC%95%84%ED%8C%8C%ED%8A%B8"
+    ],
+    "voxels": 88456,
+    "triangles": 56608,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      111.25,
+      51.25,
+      86.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#c4c0ae",
+      "#83aab1",
+      "#e3e1d5",
+      "#c2c7b7",
+      "#789374"
+    ],
+    "views": [
+      "PT-225_SeoulAsset225_v01-rear.png",
+      "PT-225_SeoulAsset225_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-226",
+    "name": "타워팰리스 대표 주거동",
+    "english": "PT-226",
+    "district": "강남구",
+    "description": "여러 초고층 주거 타워 · 굴곡진 외곽 · 공용 저층 기단",
+    "brief": "여러 초고층 주거 타워 · 굴곡진 외곽 · 공용 저층 기단",
+    "massConcept": "여러 초고층 주거 타워 · 굴곡진 외곽 · 공용 저층 기단",
+    "filename": "PT-226_SeoulAsset226_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 180,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%82%BC%EC%84%B1%20%ED%83%80%EC%9B%8C%ED%8C%B0%EB%A6%AC%EC%8A%A4"
+    ],
+    "voxels": 172699,
+    "triangles": 88744,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      116.25,
+      151.25,
+      93.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#a5b1b0",
+      "#46616c",
+      "#e3e1d5",
+      "#bdc9ca"
+    ],
+    "views": [
+      "PT-226_SeoulAsset226_v01-rear.png",
+      "PT-226_SeoulAsset226_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-227",
+    "name": "한강대교와 노들섬 접속부",
+    "english": "PT-227",
+    "district": "용산구",
+    "description": "나란한 두 아치 교량 · 노들섬 접속 · 하부 교각",
+    "brief": "나란한 두 아치 교량 · 노들섬 접속 · 하부 교각",
+    "massConcept": "나란한 두 아치 교량 · 노들섬 접속 · 하부 교각",
+    "filename": "PT-227_SeoulAsset227_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 181,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B0%95%EB%8C%80%EA%B5%90"
+    ],
+    "voxels": 26950,
+    "triangles": 39692,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      143.75,
+      38.75,
+      53.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#83b9bd",
+      "#cec7b5",
+      "#789374",
+      "#b2b7b2",
+      "#e3e1d5",
+      "#bdc9ca",
+      "#8bada8"
+    ],
+    "views": [
+      "PT-227_SeoulAsset227_v01-rear.png",
+      "PT-227_SeoulAsset227_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-228",
+    "name": "한강철교",
+    "english": "PT-228",
+    "district": "용산구",
+    "description": "병렬 철도교 · 반복 강철 트러스 · 철도 레일",
+    "brief": "병렬 철도교 · 반복 강철 트러스 · 철도 레일",
+    "massConcept": "병렬 철도교 · 반복 강철 트러스 · 철도 레일",
+    "filename": "PT-228_SeoulAsset228_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 182,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B0%95%EC%B2%A0%EA%B5%90"
+    ],
+    "voxels": 27682,
+    "triangles": 56072,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      143.75,
+      28.75,
+      53.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#83b9bd",
+      "#cec7b5",
+      "#3c494d",
+      "#688681",
+      "#bdc9ca"
+    ],
+    "views": [
+      "PT-228_SeoulAsset228_v01-rear.png",
+      "PT-228_SeoulAsset228_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-230",
+    "name": "성수대교",
+    "english": "PT-230",
+    "district": "성동구",
+    "description": "도로 아래 연속 트러스 · 수평 상판 · 반복 콘크리트 교각",
+    "brief": "도로 아래 연속 트러스 · 수평 상판 · 반복 콘크리트 교각",
+    "massConcept": "도로 아래 연속 트러스 · 수평 상판 · 반복 콘크리트 교각",
+    "filename": "PT-230_SeoulAsset230_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 184,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%B1%EC%88%98%EB%8C%80%EA%B5%90"
+    ],
+    "voxels": 24169,
+    "triangles": 38796,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      143.75,
+      28.75,
+      53.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#83b9bd",
+      "#cec7b5",
+      "#b2b7b2",
+      "#e3e1d5",
+      "#82b3aa"
+    ],
+    "views": [
+      "PT-230_SeoulAsset230_v01-rear.png",
+      "PT-230_SeoulAsset230_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-231",
+    "name": "동작대교",
+    "english": "PT-231",
+    "district": "동작구",
+    "description": "도로와 철도 병용 · 반복되는 청색 아치 · 넓은 수평 상판",
+    "brief": "도로와 철도 병용 · 반복되는 청색 아치 · 넓은 수평 상판",
+    "massConcept": "도로와 철도 병용 · 반복되는 청색 아치 · 넓은 수평 상판",
+    "filename": "PT-231_SeoulAsset231_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 185,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%8F%99%EC%9E%91%EB%8C%80%EA%B5%90"
+    ],
+    "voxels": 25674,
+    "triangles": 42612,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      143.75,
+      37.5,
+      53.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#83b9bd",
+      "#cec7b5",
+      "#b2b7b2",
+      "#e3e1d5",
+      "#739fab",
+      "#bdc9ca",
+      "#3c494d"
+    ],
+    "views": [
+      "PT-231_SeoulAsset231_v01-rear.png",
+      "PT-231_SeoulAsset231_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-232",
+    "name": "월드컵대교",
+    "english": "PT-232",
+    "district": "마포구",
+    "description": "비대칭 경사 주탑 · 부채꼴 케이블 · 긴 상판",
+    "brief": "비대칭 경사 주탑 · 부채꼴 케이블 · 긴 상판",
+    "massConcept": "비대칭 경사 주탑 · 부채꼴 케이블 · 긴 상판",
+    "filename": "PT-232_SeoulAsset232_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 186,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%9B%94%EB%93%9C%EC%BB%B5%EB%8C%80%EA%B5%90"
+    ],
+    "voxels": 24850,
+    "triangles": 42372,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      143.75,
+      85,
+      53.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#e3e1d5",
+      "#83b9bd",
+      "#cec7b5",
+      "#b2b7b2",
+      "#bdc9ca"
+    ],
+    "views": [
+      "PT-232_SeoulAsset232_v01-rear.png",
+      "PT-232_SeoulAsset232_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-233",
+    "name": "방화대교",
+    "english": "PT-233",
+    "district": "강서구",
+    "description": "붉은 중앙 아치 · 양측 접근교 · 수직 행어",
+    "brief": "붉은 중앙 아치 · 양측 접근교 · 수직 행어",
+    "massConcept": "붉은 중앙 아치 · 양측 접근교 · 수직 행어",
+    "filename": "PT-233_SeoulAsset233_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 187,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%B0%A9%ED%99%94%EB%8C%80%EA%B5%90"
+    ],
+    "voxels": 24278,
+    "triangles": 38556,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      143.75,
+      52.5,
+      53.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#83b9bd",
+      "#cec7b5",
+      "#b2b7b2",
+      "#e3e1d5",
+      "#bdc9ca",
+      "#b65c46"
+    ],
+    "views": [
+      "PT-233_SeoulAsset233_v01-rear.png",
+      "PT-233_SeoulAsset233_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-234",
+    "name": "양화대교와 선유도 접속부",
+    "english": "PT-234",
+    "district": "영등포구",
+    "description": "나란한 평형 교량 · 선유도 섬 접속부 · 규칙적인 교각",
+    "brief": "나란한 평형 교량 · 선유도 섬 접속부 · 규칙적인 교각",
+    "massConcept": "나란한 평형 교량 · 선유도 섬 접속부 · 규칙적인 교각",
+    "filename": "PT-234_SeoulAsset234_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 188,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%96%91%ED%99%94%EB%8C%80%EA%B5%90"
+    ],
+    "voxels": 27726,
+    "triangles": 36560,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      143.75,
+      21.25,
+      53.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#83b9bd",
+      "#cec7b5",
+      "#789374",
+      "#b2b7b2",
+      "#e3e1d5"
+    ],
+    "views": [
+      "PT-234_SeoulAsset234_v01-rear.png",
+      "PT-234_SeoulAsset234_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-235",
+    "name": "선유교",
+    "english": "PT-235",
+    "district": "영등포구",
+    "description": "높게 솟는 단일 보행 아치 · 가느다란 상판 · 양끝 접근 경사",
+    "brief": "높게 솟는 단일 보행 아치 · 가느다란 상판 · 양끝 접근 경사",
+    "massConcept": "높게 솟는 단일 보행 아치 · 가느다란 상판 · 양끝 접근 경사",
+    "filename": "PT-235_SeoulAsset235_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 189,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%A0%EC%9C%A0%EB%8F%84%EA%B3%B5%EC%9B%90"
+    ],
+    "voxels": 24362,
+    "triangles": 32696,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      143.75,
+      43.75,
+      53.75
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#83b9bd",
+      "#789374",
+      "#cec7b5",
+      "#b77955",
+      "#e3e1d5"
+    ],
+    "views": [
+      "PT-235_SeoulAsset235_v01-rear.png",
+      "PT-235_SeoulAsset235_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-237",
+    "name": "서울어린이대공원 팔각당",
+    "english": "PT-237",
+    "district": "광진구",
+    "description": "팔각 평면 · 여러 층의 전통 처마 · 원형 외부 계단",
+    "brief": "팔각 평면 · 여러 층의 전통 처마 · 원형 외부 계단",
+    "massConcept": "팔각 평면 · 여러 층의 전통 처마 · 원형 외부 계단",
+    "filename": "PT-237_SeoulAsset237_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 194,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EC%96%B4%EB%A6%B0%EC%9D%B4%EB%8C%80%EA%B3%B5%EC%9B%90"
+    ],
+    "voxels": 33275,
+    "triangles": 29740,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      78.75,
+      52.5,
+      71.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#816347",
+      "#48565b"
+    ],
+    "views": [
+      "PT-237_SeoulAsset237_v01-rear.png",
+      "PT-237_SeoulAsset237_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-238",
+    "name": "서울숲 보행가교",
+    "english": "PT-238",
+    "district": "성동구",
+    "description": "숲 위로 지나는 가느다란 보행 데크 · 굽은 동선 · 슬림한 기둥",
+    "brief": "숲 위로 지나는 가느다란 보행 데크 · 굽은 동선 · 슬림한 기둥",
+    "massConcept": "숲 위로 지나는 가느다란 보행 데크 · 굽은 동선 · 슬림한 기둥",
+    "filename": "PT-238_SeoulAsset238_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 195,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%EC%88%B2"
+    ],
+    "voxels": 25005,
+    "triangles": 34492,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      131.25,
+      22.5,
+      71.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#789374",
+      "#786953",
+      "#3c494d",
+      "#816347",
+      "#345e51",
+      "#64866a"
+    ],
+    "views": [
+      "PT-238_SeoulAsset238_v01-rear.png",
+      "PT-238_SeoulAsset238_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-239",
+    "name": "봉은사 미륵대불과 대웅전 일대",
+    "english": "PT-239",
+    "district": "강남구",
+    "description": "큰 석조 미륵대불 · 낮은 대웅전 · 열린 참배 마당",
+    "brief": "큰 석조 미륵대불 · 낮은 대웅전 · 열린 참배 마당",
+    "massConcept": "큰 석조 미륵대불 · 낮은 대웅전 · 열린 참배 마당",
+    "filename": "PT-239_SeoulAsset239_v01",
+    "revision": 1,
+    "batch": "2026-12-b03",
+    "catalogNumber": 200,
+    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
+    "referenceStatus": "공개 시설 자료 참고",
+    "sources": [
+      "https://ko.wikipedia.org/wiki/%EB%B4%89%EC%9D%80%EC%82%AC"
+    ],
+    "voxels": 40831,
+    "triangles": 43324,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      108.75,
+      52.5,
+      91.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#cec7b5",
+      "#816347",
+      "#8c443b",
+      "#3c494d",
+      "#48565b",
+      "#e3e1d5",
+      "#786953",
+      "#345e51",
+      "#64866a"
+    ],
+    "views": [
+      "PT-239_SeoulAsset239_v01-rear.png",
+      "PT-239_SeoulAsset239_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  }
+]

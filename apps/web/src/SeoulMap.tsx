@@ -1,26 +1,49 @@
 import {useEffect,useRef,useState} from 'react';
-import {Map,Marker,NavigationControl,AttributionControl,setWorkerUrl,type GeoJSONSource} from 'maplibre-gl';
+import {Map,setWorkerUrl} from 'maplibre-gl';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import 'maplibre-gl/dist/maplibre-gl.css';
+import {LocationBadge} from './LocationBadge';
 import {pixelStyle} from './mapStyle';
+import {PlanetScene} from './PlanetScene';
+import {DEVELOPMENT_SHOW_LANDMARK_COLORS} from './landmarkVisibility';
+import {loadGlobeLandmarks,type Landmark} from './landmarkLoader';
+import {api} from './community';
 import type {Piece} from '../../../packages/contracts/demo';
 import type {Position} from '../../../packages/contracts/spatial';
+import {inSeoul} from '../../../packages/contracts/seoul';
+import {explorationCell,restoreExploration} from '../../../packages/contracts/exploration';
 setWorkerUrl(workerUrl);
 export const SEOUL={longitude:126.991,latitude:37.566};
-const sites:Record<string,{longitude:number;latitude:number}>={awning:{longitude:126.9911,latitude:37.5661},brick:{longitude:126.9933,latitude:37.5663},tower:{longitude:126.9951,latitude:37.5681}};
+const sites:Record<string,typeof SEOUL>={awning:{longitude:126.9911,latitude:37.5661},brick:{longitude:126.9933,latitude:37.5663},tower:{longitude:126.9951,latitude:37.5681}};
 export function coordinates(p:Piece){return p.longitude!==undefined&&p.latitude!==undefined?{longitude:p.longitude,latitude:p.latitude}:sites[p.id]||null;}
-type Props={pieces:Piece[];position:Position|null;focus:number;home:number;onSelect:(p:Piece)=>void;onCenter:(p:typeof SEOUL)=>void};
-export function SeoulMap({pieces,position,focus,home,onSelect,onCenter}:Props){
- const host=useRef<HTMLDivElement>(null),mapRef=useRef<Map|null>(null),select=useRef(onSelect),center=useRef(onCenter),[ready,setReady]=useState(false),[status,setStatus]=useState('서울 지도를 불러오는 중…');select.current=onSelect;center.current=onCenter;
- useEffect(()=>{if(!host.current)return;let map:Map;try{map=new Map({container:host.current,style:pixelStyle,center:[SEOUL.longitude,SEOUL.latitude],zoom:16.4,pitch:53,bearing:-25,attributionControl:false,maxPitch:65,minZoom:10,maxZoom:19});}catch{setStatus('3D 지도를 열 수 없습니다. WebGL을 지원하는 브라우저를 이용해주세요.');return;}mapRef.current=map;
- map.addControl(new AttributionControl({compact:true}),'bottom-left');map.addControl(new NavigationControl({visualizePitch:true}),'top-right');
- map.on('load',()=>{setReady(true);setStatus('');map.addSource('gps-accuracy',{type:'geojson',data:{type:'FeatureCollection',features:[]}});map.addLayer({id:'gps-area',type:'fill',source:'gps-accuracy',paint:{'fill-color':'#528ce2','fill-opacity':.12}});map.addLayer({id:'gps-edge',type:'line',source:'gps-accuracy',paint:{'line-color':'#528ce2','line-width':1.5,'line-opacity':.5}});});
- map.on('error',()=>setStatus('일부 지도 데이터를 불러오지 못했어요. 인터넷 연결을 확인해주세요.'));
- map.on('idle',()=>{if(map.areTilesLoaded())setStatus('');});map.on('moveend',()=>{const c=map.getCenter();center.current({longitude:c.lng,latitude:c.lat});});
- const observer=new ResizeObserver(()=>map.resize());observer.observe(host.current);return()=>{observer.disconnect();map.remove();mapRef.current=null;};},[]);
- useEffect(()=>{const map=mapRef.current;if(!map||!ready)return;const markers=pieces.flatMap(p=>{const c=coordinates(p);if(!c)return [];const el=document.createElement('button');el.className='city-piece';el.setAttribute('aria-label',`${p.name} ${p.custom?'':'샘플 조각'}`);el.style.setProperty('--block-color',p.color);const cube=document.createElement('span');cube.className='pin-cube';el.append(cube);const dot=document.createElement('span');dot.className='pin-stem';el.append(dot);el.addEventListener('click',()=>select.current(p));return [new Marker({element:el,anchor:'bottom'}).setLngLat([c.longitude,c.latitude]).addTo(map)];});return()=>markers.forEach(m=>m.remove());},[pieces,ready]);
- useEffect(()=>{const map=mapRef.current;if(!map||!ready||!position)return;const el=document.createElement('div');el.className='gps-person';el.setAttribute('aria-label','내 GPS 위치');el.innerHTML='<span class="person-head"></span><span class="person-body"></span>';const marker=new Marker({element:el}).setLngLat([position.longitude,position.latitude]).addTo(map);const ring:number[][]=[];const radius=Math.min(position.accuracy,5000);for(let i=0;i<=64;i++){const a=i/64*Math.PI*2;ring.push([position.longitude+Math.cos(a)*radius/(111320*Math.cos(position.latitude*Math.PI/180)),position.latitude+Math.sin(a)*radius/110574]);}(map.getSource('gps-accuracy') as GeoJSONSource)?.setData({type:'Feature',properties:{},geometry:{type:'Polygon',coordinates:[ring]}});return()=>{marker.remove();(map.getSource('gps-accuracy') as GeoJSONSource|undefined)?.setData({type:'FeatureCollection',features:[]});};},[position,ready]);
- useEffect(()=>{if(position&&focus>0)mapRef.current?.flyTo({center:[position.longitude,position.latitude],zoom:17,pitch:53,duration:800,essential:false});},[focus,ready]);
- useEffect(()=>{if(home>0)mapRef.current?.flyTo({center:[SEOUL.longitude,SEOUL.latitude],zoom:16.4,pitch:53,bearing:-25,duration:800});},[home]);
- return <div className="seoul-map"><div className="map-canvas" ref={host}/>{status&&<div className="map-status" role="status">{status}<button onClick={()=>{setStatus('다시 불러오는 중…');const m=mapRef.current;if(m){m.setStyle(pixelStyle);setReady(false);m.once('style.load',()=>{setReady(true);setStatus('');if(!m.getSource('gps-accuracy')){m.addSource('gps-accuracy',{type:'geojson',data:{type:'FeatureCollection',features:[]}});m.addLayer({id:'gps-area',type:'fill',source:'gps-accuracy',paint:{'fill-color':'#528ce2','fill-opacity':.12}});}});}}}>재시도</button></div>}</div>;
+const EXPLORED_KEY='pockettecture.exploration.v1';
+type Props={pieces:Piece[];collected:string[];position:Position|null;tracking:boolean;following:boolean;onFollowChange:(value:boolean)=>void;focus:number;home:number;onSelect:(p:Piece)=>void;onCenter:(p:typeof SEOUL)=>void};
+export function SeoulMap({pieces,collected,position,tracking,following,onFollowChange,focus,home,onSelect,onCenter}:Props){
+ const tiles=useRef<HTMLDivElement>(null),view=useRef<HTMLDivElement>(null),mapRef=useRef<Map|null>(null),scene=useRef<PlanetScene|null>(null),followChange=useRef(onFollowChange),select=useRef(onSelect),center=useRef(onCenter),visited=useRef<Set<string>|null>(null);
+ const modelCache=useRef(new globalThis.Map<string,Piece>());
+ const [landmarks,setLandmarks]=useState<Landmark[]>([]),[landmarkError,setLandmarkError]=useState('');
+ const [ready,setReady]=useState(false),[status,setStatus]=useState('서울 지도를 불러오는 중…'),[retry,setRetry]=useState(0),[weatherStatus,setWeatherStatus]=useState('날씨 연결 중'),[terrainScale,setTerrainScale]=useState(1),[terrainStatus,setTerrainStatus]=useState('고도 불러오는 중');
+ select.current=onSelect;center.current=onCenter;followChange.current=onFollowChange;
+ if(!visited.current){try{visited.current=restoreExploration(localStorage.getItem(EXPLORED_KEY));}catch{visited.current=new Set();}}
+ useEffect(()=>{if(!tiles.current||!view.current)return;setReady(false);let map:Map,planet:PlanetScene;
+  try{const style=structuredClone(pixelStyle);style.layers=style.layers.filter(l=>l.id!=='abstract-blocks');
+   map=new Map({container:tiles.current,style,center:[SEOUL.longitude,SEOUL.latitude],zoom:15,pitch:0,bearing:0,interactive:false,attributionControl:false,canvasContextAttributes:{preserveDrawingBuffer:true},maxBounds:[[126.64,37.34],[127.3,37.82]]});
+   mapRef.current=map;planet=new PlanetScene(view.current,map,visited.current!,coordinates,p=>select.current(p),()=>{planet.setFollowing(false);followChange.current(false);},c=>center.current(c),setWeatherStatus,setTerrainStatus);scene.current=planet;
+  }catch{setStatus('3D 지도를 열지 못했습니다. 브라우저를 새로고침해주세요.');return;}
+  const stopLandmarks=loadGlobeLandmarks(planet,setLandmarks,setLandmarkError);
+  map.on('load',()=>{setReady(true);setStatus('');});map.on('error',()=>setStatus('지도 연결이 원활하지 않아요. 다시 시도해주세요.'));
+
+  return()=>{stopLandmarks();planet.destroy();map.remove();scene.current=null;mapRef.current=null;};
+ },[retry]);
+ useEffect(()=>{scene.current?.setTerrainMultiplier(terrainScale);},[terrainScale,ready]);
+ useEffect(()=>{if(!ready||!scene.current)return;const target=scene.current,controller=new AbortController(),models=new globalThis.Map(pieces.map(p=>[p.id,p.blocks?p:modelCache.current.get(p.id)||p]));let active=true;target.setPieces([...models.values()]);
+  const queue=pieces.filter(p=>p.id.startsWith('public-')&&!p.blocks&&!modelCache.current.has(p.id));const load=async()=>{while(active&&queue.length){const p=queue.shift()!;try{const r=await api<{piece:Piece}>(`/pieces/${p.id}`,'GET',undefined,controller.signal);if(!active)return;modelCache.current.set(p.id,r.piece);if(modelCache.current.size>200)modelCache.current.delete(modelCache.current.keys().next().value!);models.set(p.id,r.piece);target.setPieces([...models.values()]);}catch{if(active)setStatus('일부 모형을 불러오지 못했어요. 다시 시도해주세요.');}}};for(let i=0;i<4;i++)void load();return()=>{active=false;controller.abort();};
+ },[pieces,ready]);
+ useEffect(()=>{if(!position)return;const cell=explorationCell(position);if(cell&&!visited.current!.has(cell)){visited.current!.add(cell);try{localStorage.setItem(EXPLORED_KEY,JSON.stringify({version:1,cells:[...visited.current!].sort()}));}catch{setStatus('탐험 기록을 저장하지 못했어요. 기기 저장 공간을 확인해주세요.');}}
+  scene.current?.updatePosition(position);
+ },[position,ready]);
+ useEffect(()=>{scene.current?.setFollowing(tracking&&following);},[tracking,following,ready]);
+ useEffect(()=>{if(position&&following&&focus>0&&ready&&inSeoul(position)){scene.current?.flyTo(position,1400);}},[focus,ready,following]);
+ useEffect(()=>{if(home>0)scene.current?.flyTo(SEOUL);},[home]);
+ return <div className="seoul-map"><div ref={tiles} className="planet-tiles" aria-hidden="true"/><div ref={view} className="planet-view" tabIndex={0} aria-label="서울 3D 탐험 지도"/><LocationBadge position={position} tracking={tracking}/><div className="terrain-control"><label>산 높이 <select aria-label="입체 지형 높이 배수" value={terrainScale} onChange={e=>setTerrainScale(Number(e.target.value))}>{[1,2,3,4].map(n=><option key={n} value={n}>{n}배{n===1?" · 실제 높이":""}</option>)}</select></label><small>{terrainStatus}</small></div><button className="north-button" aria-label="카메라 정북 방향으로" title="정북 방향" onClick={()=>scene.current?.resetNorth()}><span>↑</span>N</button><div className="globe-landmark-picker"><label>서울 건축 {landmarks.length} <select aria-label="지구본에서 건축물 찾기" defaultValue="" disabled={!ready} onChange={e=>{const destination=e.target.value==='city-river'?{longitude:126.934,latitude:37.531}:e.target.value==='city-terrain'?{longitude:126.991,latitude:37.553}:null;if(destination){scene.current?.setFollowing(false);followChange.current(false);scene.current?.flyTo(destination);return;}const item=landmarks.find(l=>l.id===e.target.value);if(item){scene.current?.setFollowing(false);followChange.current(false);scene.current?.flyTo(item);}}}><option value="" disabled>건축물 위치로 이동</option><option value="city-river">한강 · 유람선 · 서울 기구</option><option value="city-terrain">남산 · 입체 지형</option>{landmarks.map(l=><option key={l.id} value={l.id}>{l.id} {collected.includes(l.id)?l.name:'???'}</option>)}</select></label><small>{DEVELOPMENT_SHOW_LANDMARK_COLORS?'건물 색상 미리보기 · 수집 기록은 유지됩니다.':'미탐험 건물은 검은 실루엣으로 표시됩니다.'}</small>{landmarkError&&<small role="status">{landmarkError}</small>}</div><div className="map-attribution"><a href="https://openfreemap.org/" target="_blank" rel="noreferrer">OpenFreeMap</a> · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">© OpenStreetMap</a> · <a href="https://github.com/southkorea/southkorea-maps" target="_blank" rel="noreferrer">KOSTAT / Team POPONG</a> · <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md" target="_blank" rel="noreferrer">고도: Mapzen / SRTM</a> · <a href="https://github.com/vuski/admdongkor" target="_blank" rel="noreferrer">행정동: 통계청 SGIS · vuski</a> · <a href="https://open-meteo.com/" target="_blank" rel="noreferrer" title={weatherStatus}>날씨: Open-Meteo</a></div>{position&&!inSeoul(position)&&<div className="outside-message">현재 위치는 서울 밖입니다. 서울 지도만 표시합니다.</div>}{status&&<div className="map-status" role="status">{status}<button onClick={()=>{setStatus('다시 불러오는 중…');setRetry(n=>n+1);}}>재시도</button></div>}</div>;
 }

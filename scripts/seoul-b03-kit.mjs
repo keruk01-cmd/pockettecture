@@ -1,0 +1,22 @@
+// Geometric vocabulary only; every target has a separate authored composition.
+export const C={stone:'#cec7b5',white:'#e3e1d5',brick:'#965b49',red:'#8c443b',wood:'#816347',tile:'#48565b',glass:'#83aab1',frame:'#46616c',concrete:'#b2b7b2',dark:'#3c494d',grass:'#789374',water:'#83b9bd',paving:'#c2c7b7',silver:'#bdc9ca',gold:'#c7a767'};
+export const B=(m,x,y,z,w,h,d,c=C.concrete,p='building')=>{if(w<=0||h<=0||d<=0)return;m.box(...[x,y,z,x+w-1,y+h-1,z+d-1].map(Math.round),c,p);};
+export function beam(m,a,b,c=C.white,r=0){const n=Math.max(1,Math.ceil(Math.hypot(...a.map((v,i)=>b[i]-v))*2));for(let j=0;j<=n;j++){const p=a.map((v,i)=>Math.round(v+(b[i]-v)*j/n));B(m,p[0]-r,p[1]-r,p[2]-r,1+2*r,1+2*r,1+2*r,c);}}
+export function cyl(m,x,y,z,rx,rz,h,c=C.concrete,inner=0){for(let xx=-Math.ceil(rx);xx<=rx;xx++)for(let zz=-Math.ceil(rz);zz<=rz;zz++){const q=(xx/rx)**2+(zz/rz)**2;if(q<=1&&q>=inner*inner)B(m,x+xx,y,z+zz,1,h,1,c);}}
+export function roof(m,x,y,z,w,d,rise=5,c=C.tile){for(let k=0;k<=rise;k++){const iz=Math.min(k,Math.floor((d-1)/2)),ix=Math.min(Math.round(k*.6),Math.floor((w-1)/2));B(m,x+ix,y+k,z+iz,w-2*ix,1,d-2*iz,c);}B(m,x+3,y+rise+1,z+Math.floor(d/2),Math.max(1,w-6),1,1,c);}
+export function gable(m,x,y,z,w,d,rise=8,c=C.tile){for(let i=0;i<w;i++){const top=Math.round(rise*(1-Math.abs((i-(w-1)/2)/(w/2))));B(m,x+i,y+top,z,1,1,d,c);B(m,x+i,y,z,1,top,1,C.brick);B(m,x+i,y,z+d-1,1,top,1,C.brick);}}
+export function windows(m,x,y,z,w,h,d,c=C.glass,step=4){for(let yy=y+2;yy<y+h-1;yy+=4){for(let xx=x+2;xx<x+w-1;xx+=step)for(const zz of [z,z+d-1])B(m,xx,yy,zz,Math.min(2,x+w-xx-1),2,1,c);for(let zz=z+2;zz<z+d-1;zz+=step)for(const xx of [x,x+w-1])B(m,xx,yy,zz,1,2,Math.min(2,z+d-zz-1),c);}}
+export function block(m,x,y,z,w,h,d,c=C.concrete){B(m,x,y,z,w,h,d,c);windows(m,x,y,z,w,h,d);}
+export function glass(m,x,y,z,w,h,d,c=C.glass){B(m,x,y,z,w,h,d,c);for(let yy=y;yy<y+h;yy+=4){B(m,x,yy,z,w,1,1,C.frame);B(m,x,yy,z+d-1,w,1,1,C.frame);B(m,x,yy,z,1,1,d,C.frame);B(m,x+w-1,yy,z,1,1,d,C.frame);}for(let xx=x;xx<x+w;xx+=5){B(m,xx,y,z,1,h,1,C.frame);B(m,xx,y,z+d-1,1,h,1,C.frame);}}
+export function stairs(m,x,y,z,w,n,depth=1,c=C.stone){for(let i=0;i<n;i++)B(m,x,y+i,z-i*depth,w,1,depth,c,'site');}
+export function hall(m,x,y,z,w,d,h=7,double=false){B(m,x-1,y,z-1,w+2,2,d+2,C.stone);B(m,x+1,y+2,z+1,w-2,h-1,d-2,C.wood);for(let xx=x;xx<x+w;xx+=4){B(m,xx,y+2,z,1,h,1,C.red);B(m,xx,y+2,z+d-1,1,h,1,C.red);B(m,xx+1,y+3,z+d-1,2,h-2,1,C.dark);}roof(m,x-3,y+h+2,z-3,w+6,d+6,5);if(double){B(m,x+2,y+h+7,z+1,w-4,4,d-2,C.wood);roof(m,x-1,y+h+11,z-2,w+2,d+4,4);}}
+export function court(m,x,z,w,d,c=C.stone){B(m,x,3,z,w,1,d,c,'site');}
+export function arch(m,x,y,z,w,h,d,c=C.stone){B(m,x,y,z,w,h,d,c);const rx=Math.max(2,Math.floor(w*.32)),cx=x+Math.floor(w/2),spring=y+Math.floor(h*.43);for(let xx=cx-rx;xx<=cx+rx;xx++){const top=spring+Math.floor(Math.sqrt(Math.max(0,rx*rx-(xx-cx)**2)));m.cut(xx,y,z,xx,Math.min(y+h-2,top),z+d-1);}}
+export function hipHouse(m,x,y,z,w,h,d,c=C.brick){block(m,x,y,z,w,h,d,c);roof(m,x-2,y+h,z-2,w+4,d+4,5);}
+export function tree(m,x,z,h=5){m.tree(x,3,z,h);}
+export function polygon(m,p,y,h,c=C.concrete,part='building'){const minx=Math.floor(Math.min(...p.map(v=>v[0]))),maxx=Math.ceil(Math.max(...p.map(v=>v[0]))),minz=Math.floor(Math.min(...p.map(v=>v[1]))),maxz=Math.ceil(Math.max(...p.map(v=>v[1])));for(let x=minx;x<=maxx;x++)for(let z=minz;z<=maxz;z++){let hit=false;for(let i=0,j=p.length-1;i<p.length;j=i++){const a=p[i],b=p[j];if((a[1]>z)!==(b[1]>z)&&x<(b[0]-a[0])*(z-a[1])/(b[1]-a[1])+a[0])hit=!hit;}if(hit)B(m,x,y,z,1,h,1,c,part);}}
+export function rotated(m,x,y,z,w,h,d,deg,c=C.concrete){const a=deg*Math.PI/180,cs=Math.cos(a),sn=Math.sin(a),r=Math.ceil(Math.hypot(w,d)/2);for(let xx=-r;xx<=r;xx++)for(let zz=-r;zz<=r;zz++){const u=xx*cs+zz*sn,v=-xx*sn+zz*cs;if(Math.abs(u)<w/2&&Math.abs(v)<d/2)B(m,x+xx,y,z+zz,1,h,1,c);}}
+export function dome(m,x,y,z,rx,rz,h,c=C.white){for(let xx=-rx;xx<=rx;xx++)for(let zz=-rz;zz<=rz;zz++){const q=(xx/rx)**2+(zz/rz)**2;if(q<=1)B(m,x+xx,y+Math.round(h*Math.sqrt(1-q)),z+zz,1,2,1,c);}}
+export function columns(m,x,y,z,w,h,n,c=C.white){for(let i=0;i<n;i++)B(m,x+Math.round(i*(w-2)/(n-1)),y,z,2,h,2,c);B(m,x-1,y+h,z-1,w+2,2,4,c);}
+export function spire(m,x,y,z,r,h,c=C.tile){for(let i=0;i<h;i++){const rr=Math.max(0,Math.round(r*(1-i/h)));B(m,x-rr,y+i,z-rr,rr*2+1,1,rr*2+1,c);}}
+export function cross(m,x,y,z,h=6,c=C.white){B(m,x,y,z,1,h,1,c);B(m,x-2,y+h-3,z,5,1,1,c);}

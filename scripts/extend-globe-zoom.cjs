@@ -1,0 +1,4 @@
+const fs=require('node:fs'),p='apps/web/src/PlanetScene.ts';let s=fs.readFileSync(p,'utf8');
+s=s.replace('this.targetDistance=THREE.MathUtils.clamp(this.targetDistance*ratio,140,600);this.targetAltitude=THREE.MathUtils.clamp(this.targetAltitude*ratio,90,300);','const next=zoomTargets(this.targetDistance,this.targetAltitude,ratio);this.targetDistance=next.distance;this.targetAltitude=next.altitude;');
+s=s.replace('this.targetDistance=THREE.MathUtils.clamp(this.targetDistance*scale,140,600);this.targetAltitude=THREE.MathUtils.clamp(this.targetAltitude*scale,90,300);','const next=zoomTargets(this.targetDistance,this.targetAltitude,scale);this.targetDistance=next.distance;this.targetAltitude=next.altitude;');fs.writeFileSync(p,s);
+const loader='apps/web/src/landmarkLoader.ts';fs.writeFileSync(loader,fs.readFileSync(loader,'utf8').replace('distance(item)>1700','distance(item)>2100').replace('x.d<1400','x.d<1900').replace('.slice(0,12)','.slice(0,16)'));

@@ -1,0 +1,1824 @@
+[
+  {
+    "number": 2,
+    "query": "정전 종묘",
+    "features": [],
+    "source": "https://photon.komoot.io/api/?q=%EC%A0%95%EC%A0%84+%EC%A2%85%EB%AC%98&limit=5&lat=37.566&lon=126.978"
+  },
+  {
+    "number": 8,
+    "query": "서소문역사공원",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 12372984828,
+          "osm_key": "amenity",
+          "osm_value": "bicycle_rental",
+          "type": "house",
+          "name": "서소문역사공원",
+          "street": "서소문고가차도",
+          "locality": "합동",
+          "district": "충현동",
+          "city": "서울특별시",
+          "country": "대한민국",
+          "postcode": "04510",
+          "countrycode": "KR"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            126.9684906,
+            37.561573
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 357850527,
+          "osm_key": "highway",
+          "osm_value": "bus_stop",
+          "type": "house",
+          "name": "한국경제신문사.서소문역사공원",
+          "street": "청파로",
+          "locality": "의주로2가",
+          "district": "중림동",
+          "city": "서울특별시",
+          "country": "대한민국",
+          "postcode": "04510",
+          "countrycode": "KR"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            126.9680968,
+            37.5604724
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "R",
+          "osm_id": 10773547,
+          "osm_key": "leisure",
+          "osm_value": "park",
+          "type": "other",
+          "name": "서소문근린공원",
+          "locality": "의주로2가",
+          "district": "중림동",
+          "city": "서울특별시",
+          "country": "대한민국",
+          "countrycode": "KR",
+          "extent": [
+            126.9682317,
+            37.5616785,
+            126.9706905,
+            37.5595722
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            126.9689233,
+            37.5606264
+          ]
+        }
+      }
+    ],
+    "source": "https://photon.komoot.io/api/?q=%EC%84%9C%EC%86%8C%EB%AC%B8%EC%97%AD%EC%82%AC%EA%B3%B5%EC%9B%90&limit=5&lat=37.566&lon=126.978"
+  },
+  {
+    "number": 17,
+    "query": "ECC",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 13901978602,
+          "osm_key": "amenity",
+          "osm_value": "place_of_worship",
+          "type": "house",
+          "name": "ECC",
+          "city": "Ngandja",
+          "county": "Fizi",
+          "state": "Sud-Kivu",
+          "country": "République démocratique du Congo",
+          "countrycode": "CD"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            29.1064712,
+            -4.8762542
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 4604863996,
+          "osm_key": "shop",
+          "osm_value": "yes",
+          "type": "house",
+          "name": "ECC",
+          "street": "Agusto Roa Bastos",
+          "locality": "Paraná Country Club",
+          "district": "Paraná Country Club",
+          "city": "Hernandarias",
+          "state": "Departamento del Alto Paraná",
+          "country": "Paraguay",
+          "postcode": "100126",
+          "countrycode": "PY"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -54.62205,
+            -25.4790866
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 6720553630,
+          "osm_key": "shop",
+          "osm_value": "furniture",
+          "type": "house",
+          "name": "ECC",
+          "street": "Moore Street",
+          "district": "Pipitea",
+          "city": "Wellington",
+          "county": "Wellington City",
+          "state": "Wellington",
+          "country": "New Zealand / Aotearoa",
+          "postcode": "6140",
+          "countrycode": "NZ"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            174.7814937,
+            -41.2759962
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 13805210461,
+          "osm_key": "amenity",
+          "osm_value": "theatre",
+          "type": "house",
+          "housenumber": "52",
+          "name": "ECC 삼성홀",
+          "street": "이화여대길",
+          "locality": "대현동",
+          "district": "신촌동",
+          "city": "서대문구",
+          "state": "서울특별시",
+          "country": "대한민국",
+          "postcode": "03766",
+          "countrycode": "KR"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            126.9460053,
+            37.5621748
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 1073226772,
+          "osm_key": "building",
+          "osm_value": "retail",
+          "type": "house",
+          "name": "ECC",
+          "street": "粉河加太線",
+          "locality": "梶取",
+          "city": "和歌山市",
+          "state": "和歌山県",
+          "country": "日本",
+          "postcode": "640-8511",
+          "countrycode": "JP",
+          "extent": [
+            135.1560198,
+            34.2525868,
+            135.1560949,
+            34.2525158
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            135.1560575,
+            34.2525524
+          ]
+        }
+      }
+    ],
+    "source": "https://photon.komoot.io/api/?q=ECC&limit=5&lat=37.566&lon=126.978"
+  },
+  {
+    "number": 19,
+    "query": "독립문",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 6033544434,
+          "osm_key": "military",
+          "osm_value": "bunker",
+          "type": "house",
+          "housenumber": "지하247",
+          "name": "독립문",
+          "street": "통일로",
+          "locality": "무악동",
+          "district": "무악동",
+          "city": "서울특별시",
+          "country": "대한민국",
+          "postcode": "03732",
+          "countrycode": "KR"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            126.9578361,
+            37.5745584
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 6033544434,
+          "osm_key": "railway",
+          "osm_value": "station",
+          "type": "house",
+          "housenumber": "지하247",
+          "name": "독립문",
+          "street": "통일로",
+          "locality": "무악동",
+          "district": "무악동",
+          "city": "서울특별시",
+          "country": "대한민국",
+          "postcode": "03732",
+          "countrycode": "KR"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            126.9578361,
+            37.5745584
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "R",
+          "osm_id": 10776430,
+          "osm_key": "building",
+          "osm_value": "yes",
+          "type": "house",
+          "name": "독립문",
+          "street": "통일로",
+          "locality": "영천동",
+          "district": "서대문구",
+          "city": "서울특별시",
+          "country": "대한민국",
+          "postcode": "03024",
+          "countrycode": "KR",
+          "extent": [
+            126.9594144,
+            37.5724915,
+            126.9596523,
+            37.5723114
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            126.9596112,
+            37.5724018
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 5930698988,
+          "osm_key": "railway",
+          "osm_value": "stop",
+          "type": "house",
+          "name": "독립문",
+          "street": "통일로",
+          "locality": "현저동",
+          "district": "서대문구",
+          "city": "서울특별시",
+          "country": "대한민국",
+          "postcode": "03030",
+          "countrycode": "KR"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            126.9578197,
+            37.574513
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 6033544433,
+          "osm_key": "railway",
+          "osm_value": "stop",
+          "type": "house",
+          "name": "독립문",
+          "street": "통일로",
+          "locality": "무악동",
+          "district": "무악동",
+          "city": "서울특별시",
+          "country": "대한민국",
+          "postcode": "03023",
+          "countrycode": "KR"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            126.9578751,
+            37.5745552
+          ]
+        }
+      }
+    ],
+    "source": "https://photon.komoot.io/api/?q=%EB%8F%85%EB%A6%BD%EB%AC%B8&limit=5&lat=37.566&lon=126.978"
+  },
+  {
+    "number": 24,
+    "query": "남산서울타워",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "R",
+          "osm_id": 16474080,
+          "osm_key": "man_made",
+          "osm_value": "tower",
+          "type": "house",
+          "housenumber": "105",
+          "name": "남산서울타워",
+          "street": "남산공원길",
+          "locality": "용산동2가",
+          "district": "용산2가동",
+          "city": "서울특별시",
+          "country": "대한민국",
+          "postcode": "04340",
+          "countrycode": "KR",
+          "extent": [
+            126.9878132,
+            37.5516006,
+            126.9886267,
+            37.5509203
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            126.9882959,
+            37.5512692
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 357821016,
+          "osm_key": "highway",
+          "osm_value": "bus_stop",
+          "type": "house",
+          "name": "남산서울타워",
+          "street": "서울한양도성 3코스 남산구간",
+          "locality": "예장동",
+          "district": "필동",
+          "city": "서울특별시",
+          "country": "대한민국",
+          "postcode": "04340",
+          "countrycode": "KR"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            126.9910658,
+            37.5510888
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 770883301,
+          "osm_key": "aerialway",
+          "osm_value": "station",
+          "type": "house",
+          "name": "남산타워",
+          "street": "서울한양도성 3코스 남산구간",
+          "locality": "예장동",
+          "district": "필동",
+          "city": "서울특별시",
+          "country": "대한민국",
+          "postcode": "04340",
+          "countrycode": "KR"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            126.9872924,
+            37.5523732
+          ]
+        }
+      }
+    ],
+    "source": "https://photon.komoot.io/api/?q=%EB%82%A8%EC%82%B0%EC%84%9C%EC%9A%B8%ED%83%80%EC%9B%8C&limit=5&lat=37.566&lon=126.978"
+  },
+  {
+    "number": 29,
+    "query": "서울한방진흥",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 2615993201,
+          "osm_key": "amenity",
+          "osm_value": "hospital",
+          "type": "house",
+          "name": "서울 한방병원",
+          "street": "곰달래로",
+          "district": "화곡1동",
+          "city": "서울특별시",
+          "country": "대한민국",
+          "postcode": "07772",
+          "countrycode": "KR"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            126.8388467,
+            37.5299333
+          ]
+        }
+      }
+    ],
+    "source": "https://photon.komoot.io/api/?q=%EC%84%9C%EC%9A%B8%ED%95%9C%EB%B0%A9%EC%A7%84%ED%9D%A5&limit=5&lat=37.566&lon=126.978"
+  },
+  {
+    "number": 31,
+    "query": "배봉산숲속도서관",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 1569433852,
+          "osm_key": "amenity",
+          "osm_value": "library",
+          "type": "house",
+          "name": "배봉산숲속도서관",
+          "street": "전농로16길",
+          "district": "전농2동",
+          "city": "서울특별시",
+          "country": "대한민국",
+          "postcode": "02532",
+          "countrycode": "KR",
+          "extent": [
+            127.0624248,
+            37.578664,
+            127.0627853,
+            37.5783734
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            127.0626194,
+            37.5785212
+          ]
+        }
+      }
+    ],
+    "source": "https://photon.komoot.io/api/?q=%EB%B0%B0%EB%B4%89%EC%82%B0%EC%88%B2%EC%86%8D%EB%8F%84%EC%84%9C%EA%B4%80&limit=5&lat=37.566&lon=126.978"
+  },
+  {
+    "number": 33,
+    "query": "망우공간",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 552557765,
+          "osm_key": "leisure",
+          "osm_value": "park",
+          "type": "other",
+          "name": "망우공원",
+          "locality": "효목1동",
+          "district": "동구",
+          "city": "대구광역시",
+          "country": "대한민국",
+          "countrycode": "KR",
+          "extent": [
+            128.6553994,
+            35.8794536,
+            128.6588678,
+            35.8762434
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            128.6565302,
+            35.8777242
+          ]
+        }
+      }
+    ],
+    "source": "https://photon.komoot.io/api/?q=%EB%A7%9D%EC%9A%B0%EA%B3%B5%EA%B0%84&limit=5&lat=37.566&lon=126.978"
+  },
+  {
+    "number": 37,
+    "query": "선잠박물관",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 368735145,
+          "osm_key": "tourism",
+          "osm_value": "museum",
+          "type": "house",
+          "name": "선비박물관",
+          "street": "둔산로51번길",
+          "district": "둔산2동",
+          "city": "대전광역시",
+          "country": "대한민국",
+          "postcode": "35233",
+          "countrycode": "KR"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            127.380536,
+            36.35324
+          ]
+        }
+      }
+    ],
+    "source": "https://photon.komoot.io/api/?q=%EC%84%A0%EC%9E%A0%EB%B0%95%EB%AC%BC%EA%B4%80&limit=5&lat=37.566&lon=126.978"
+  },
+  {
+    "number": 38,
+    "query": "최만린",
+    "features": [],
+    "source": "https://photon.komoot.io/api/?q=%EC%B5%9C%EB%A7%8C%EB%A6%B0&limit=5&lat=37.566&lon=126.978"
+  },
+  {
+    "number": 39,
+    "query": "심우장 한용운",
+    "features": [],
+    "source": "https://photon.komoot.io/api/?q=%EC%8B%AC%EC%9A%B0%EC%9E%A5+%ED%95%9C%EC%9A%A9%EC%9A%B4&limit=5&lat=37.566&lon=126.978"
+  },
+  {
+    "number": 42,
+    "query": "4.19 민주묘지",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "R",
+          "osm_id": 5617237,
+          "osm_key": "landuse",
+          "osm_value": "cemetery",
+          "type": "other",
+          "name": "4.19 민주묘지",
+          "district": "강북구",
+          "city": "서울특별시",
+          "country": "대한민국",
+          "countrycode": "KR",
+          "extent": [
+            127.0054733,
+            37.6496337,
+            127.0092474,
+            37.6473957
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            127.0070779,
+            37.6485694
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 9459739623,
+          "osm_key": "railway",
+          "osm_value": "station",
+          "type": "house",
+          "name": "4.19민주묘지",
+          "street": "삼양로139길",
+          "locality": "우이동",
+          "district": "강북구",
+          "city": "서울특별시",
+          "country": "대한민국",
+          "postcode": "01026",
+          "countrycode": "KR"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            127.0136861,
+            37.6493408
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 9459739632,
+          "osm_key": "railway",
+          "osm_value": "stop",
+          "type": "house",
+          "name": "4.19민주묘지",
+          "street": "삼양로",
+          "district": "수유2동",
+          "city": "서울특별시",
+          "country": "대한민국",
+          "postcode": "01044",
+          "countrycode": "KR"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            127.0136521,
+            37.6493635
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 4852984874,
+          "osm_key": "railway",
+          "osm_value": "stop",
+          "type": "house",
+          "name": "4.19민주묘지",
+          "street": "삼양로",
+          "district": "수유2동",
+          "city": "서울특별시",
+          "country": "대한민국",
+          "postcode": "01044",
+          "countrycode": "KR"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            127.0136969,
+            37.649379
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 357862625,
+          "osm_key": "highway",
+          "osm_value": "bus_stop",
+          "type": "house",
+          "name": "국립4.19민주묘지",
+          "street": "4.19로",
+          "locality": "우이동",
+          "district": "강북구",
+          "city": "서울특별시",
+          "country": "대한민국",
+          "postcode": "01011",
+          "countrycode": "KR"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            127.0091863,
+            37.6468734
+          ]
+        }
+      }
+    ],
+    "source": "https://photon.komoot.io/api/?q=4.19+%EB%AF%BC%EC%A3%BC%EB%AC%98%EC%A7%80&limit=5&lat=37.566&lon=126.978"
+  },
+  {
+    "number": 44,
+    "query": "꿈의숲 전망대",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 3643648924,
+          "osm_key": "tourism",
+          "osm_value": "viewpoint",
+          "type": "house",
+          "name": "꿈의숲 전망대",
+          "street": "오현로",
+          "district": "번3동",
+          "city": "서울특별시",
+          "country": "대한민국",
+          "postcode": "01228",
+          "countrycode": "KR"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            127.0386539,
+            37.6201128
+          ]
+        }
+      }
+    ],
+    "source": "https://photon.komoot.io/api/?q=%EA%BF%88%EC%9D%98%EC%88%B2+%EC%A0%84%EB%A7%9D%EB%8C%80&limit=5&lat=37.566&lon=126.978"
+  },
+  {
+    "number": 46,
+    "query": "사진미술관",
+    "features": [],
+    "source": "https://photon.komoot.io/api/?q=%EC%82%AC%EC%A7%84%EB%AF%B8%EC%88%A0%EA%B4%80&limit=5&lat=37.566&lon=126.978"
+  },
+  {
+    "number": 49,
+    "query": "북서울미술관",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 432721317,
+          "osm_key": "tourism",
+          "osm_value": "gallery",
+          "type": "house",
+          "housenumber": "39",
+          "name": "북촌미술관",
+          "street": "북촌로",
+          "locality": "가회동",
+          "district": "가회동",
+          "city": "서울특별시",
+          "country": "대한민국",
+          "postcode": "03055",
+          "countrycode": "KR",
+          "extent": [
+            126.9845926,
+            37.5804215,
+            126.9848676,
+            37.5802168
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            126.9847301,
+            37.5803191
+          ]
+        }
+      }
+    ],
+    "source": "https://photon.komoot.io/api/?q=%EB%B6%81%EC%84%9C%EC%9A%B8%EB%AF%B8%EC%88%A0%EA%B4%80&limit=5&lat=37.566&lon=126.978"
+  },
+  {
+    "number": 51,
+    "query": "화랑대 철도공원",
+    "features": [],
+    "source": "https://photon.komoot.io/api/?q=%ED%99%94%EB%9E%91%EB%8C%80+%EC%B2%A0%EB%8F%84%EA%B3%B5%EC%9B%90&limit=5&lat=37.566&lon=126.978"
+  },
+  {
+    "number": 53,
+    "query": "구산동 도서관",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 368658822,
+          "osm_key": "amenity",
+          "osm_value": "library",
+          "type": "house",
+          "name": "부산장신대학교 도서관",
+          "street": "김해대로1902번길",
+          "locality": "구산동",
+          "district": "주촌면",
+          "city": "김해시",
+          "state": "경상남도",
+          "country": "대한민국",
+          "postcode": "50880",
+          "countrycode": "KR"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            128.861452,
+            35.257849
+          ]
+        }
+      }
+    ],
+    "source": "https://photon.komoot.io/api/?q=%EA%B5%AC%EC%82%B0%EB%8F%99+%EB%8F%84%EC%84%9C%EA%B4%80&limit=5&lat=37.566&lon=126.978"
+  },
+  {
+    "number": 57,
+    "query": "양천공원",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 465828996,
+          "osm_key": "leisure",
+          "osm_value": "park",
+          "type": "other",
+          "name": "양천공원",
+          "district": "신정6동",
+          "city": "서울특별시",
+          "country": "대한민국",
+          "countrycode": "KR",
+          "extent": [
+            126.866743,
+            37.5190455,
+            126.8697804,
+            37.5169085
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            126.868096,
+            37.5179606
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 357908331,
+          "osm_key": "highway",
+          "osm_value": "bus_stop",
+          "type": "house",
+          "name": "양천공원",
+          "street": "목동동로",
+          "district": "신정6동",
+          "city": "서울특별시",
+          "country": "대한민국",
+          "postcode": "08114",
+          "countrycode": "KR"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            126.8696325,
+            37.5179283
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 1386515261,
+          "osm_key": "highway",
+          "osm_value": "footway",
+          "type": "street",
+          "name": "양천공원 산책로",
+          "district": "신정6동",
+          "city": "서울특별시",
+          "country": "대한민국",
+          "postcode": "08095",
+          "countrycode": "KR",
+          "extent": [
+            126.866743,
+            37.5190455,
+            126.8697804,
+            37.5169085
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            126.8680786,
+            37.5179606
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 469777609,
+          "osm_key": "leisure",
+          "osm_value": "playground",
+          "type": "house",
+          "name": "양천공원 놀이터",
+          "street": "양천공원 산책로",
+          "district": "신정6동",
+          "city": "서울특별시",
+          "country": "대한민국",
+          "postcode": "08095",
+          "countrycode": "KR",
+          "extent": [
+            126.8678318,
+            37.5185282,
+            126.8683221,
+            37.5182689
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            126.8680819,
+            37.5183949
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 417974589,
+          "osm_key": "leisure",
+          "osm_value": "park",
+          "type": "other",
+          "name": "양재공원",
+          "district": "양재1동",
+          "city": "서울특별시",
+          "country": "대한민국",
+          "countrycode": "KR",
+          "extent": [
+            127.0390202,
+            37.4834949,
+            127.0395761,
+            37.483205
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            127.0393002,
+            37.4833849
+          ]
+        }
+      }
+    ],
+    "source": "https://photon.komoot.io/api/?q=%EC%96%91%EC%B2%9C%EA%B3%B5%EC%9B%90&limit=5&lat=37.566&lon=126.978"
+  },
+  {
+    "number": 61,
+    "query": "서울식물원 온실",
+    "features": [],
+    "source": "https://photon.komoot.io/api/?q=%EC%84%9C%EC%9A%B8%EC%8B%9D%EB%AC%BC%EC%9B%90+%EC%98%A8%EC%8B%A4&limit=5&lat=37.566&lon=126.978"
+  },
+  {
+    "number": 66,
+    "query": "구로 기적",
+    "features": [],
+    "source": "https://photon.komoot.io/api/?q=%EA%B5%AC%EB%A1%9C+%EA%B8%B0%EC%A0%81&limit=5&lat=37.566&lon=126.978"
+  },
+  {
+    "number": 69,
+    "query": "서서울미술관",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 1414215527,
+          "osm_key": "tourism",
+          "osm_value": "gallery",
+          "type": "house",
+          "name": "서서울미술관",
+          "street": "시흥대로79길",
+          "district": "독산1동",
+          "city": "서울특별시",
+          "country": "대한민국",
+          "postcode": "08608",
+          "countrycode": "KR",
+          "extent": [
+            126.8948756,
+            37.4583184,
+            126.8959023,
+            37.4572524
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            126.895604,
+            37.4577864
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 355845764,
+          "osm_key": "tourism",
+          "osm_value": "museum",
+          "type": "house",
+          "name": "서울미술관",
+          "street": "인사동길",
+          "locality": "종로2가",
+          "district": "종로1·2·3·4가동",
+          "city": "서울특별시",
+          "country": "대한민국",
+          "postcode": "03163",
+          "countrycode": "KR",
+          "extent": [
+            126.9870319,
+            37.5721139,
+            126.9874478,
+            37.5716878
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            126.987237,
+            37.5719449
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 2279759995,
+          "osm_key": "tourism",
+          "osm_value": "museum",
+          "type": "house",
+          "name": "서울미술관",
+          "street": "창의문로",
+          "locality": "신영동",
+          "district": "종로구",
+          "city": "서울특별시",
+          "country": "대한민국",
+          "postcode": "03022",
+          "countrycode": "KR"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            126.9631766,
+            37.5946804
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 12372983862,
+          "osm_key": "amenity",
+          "osm_value": "bicycle_rental",
+          "type": "house",
+          "name": "서울미술관",
+          "street": "창의문로",
+          "locality": "신영동",
+          "district": "종로구",
+          "city": "서울특별시",
+          "country": "대한민국",
+          "postcode": "03022",
+          "countrycode": "KR"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            126.9634934,
+            37.5951271
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 368725488,
+          "osm_key": "amenity",
+          "osm_value": "arts_centre",
+          "type": "house",
+          "name": "서호미술관",
+          "street": "북한강 자전거길",
+          "district": "화도읍",
+          "city": "남양주시",
+          "state": "경기도",
+          "country": "대한민국",
+          "postcode": "12193",
+          "countrycode": "KR"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            127.351386,
+            37.632829
+          ]
+        }
+      }
+    ],
+    "source": "https://photon.komoot.io/api/?q=%EC%84%9C%EC%84%9C%EC%9A%B8%EB%AF%B8%EC%88%A0%EA%B4%80&limit=5&lat=37.566&lon=126.978"
+  },
+  {
+    "number": 70,
+    "query": "금천 예술공장",
+    "features": [],
+    "source": "https://photon.komoot.io/api/?q=%EA%B8%88%EC%B2%9C+%EC%98%88%EC%88%A0%EA%B3%B5%EC%9E%A5&limit=5&lat=37.566&lon=126.978"
+  },
+  {
+    "number": 77,
+    "query": "현충문",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 154112554,
+          "osm_key": "building",
+          "osm_value": "yes",
+          "type": "house",
+          "name": "현충문",
+          "street": "현충로",
+          "locality": "동작동",
+          "district": "사당2동",
+          "city": "서울특별시",
+          "country": "대한민국",
+          "postcode": "06905",
+          "countrycode": "KR",
+          "extent": [
+            126.9731003,
+            37.501447,
+            126.9735935,
+            37.5011244
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            126.9733547,
+            37.5012863
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 1209230912,
+          "osm_key": "building",
+          "osm_value": "yes",
+          "type": "house",
+          "name": "현충문",
+          "street": "노성로",
+          "district": "신흥리",
+          "city": "안성시",
+          "state": "경기도",
+          "country": "대한민국",
+          "postcode": "17529",
+          "countrycode": "KR",
+          "extent": [
+            127.4880001,
+            37.1264446,
+            127.4881224,
+            37.1262857
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            127.4880613,
+            37.1263652
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 4901709960,
+          "osm_key": "historic",
+          "osm_value": "monument",
+          "type": "house",
+          "name": "현충문",
+          "street": "중앙1길",
+          "locality": "갑동",
+          "district": "노은1동",
+          "city": "대전광역시",
+          "country": "대한민국",
+          "postcode": "34158",
+          "countrycode": "KR"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            127.2957017,
+            36.3691303
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 1207086153,
+          "osm_key": "building",
+          "osm_value": "yes",
+          "type": "house",
+          "name": "현충문",
+          "street": "반송길",
+          "district": "길리",
+          "city": "단성면",
+          "county": "산청군",
+          "state": "경상남도",
+          "country": "대한민국",
+          "postcode": "52251",
+          "countrycode": "KR",
+          "extent": [
+            127.9289715,
+            35.2574655,
+            127.9292636,
+            35.2572677
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            127.9291176,
+            35.2573667
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 1209054853,
+          "osm_key": "building",
+          "osm_value": "yes",
+          "type": "house",
+          "name": "현충문",
+          "street": "호국로",
+          "city": "백련리",
+          "county": "임실군",
+          "state": "전북특별자치도",
+          "country": "대한민국",
+          "postcode": "55934",
+          "countrycode": "KR",
+          "extent": [
+            127.1903503,
+            35.5525131,
+            127.1906632,
+            35.5522921
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            127.1905067,
+            35.5524025
+          ]
+        }
+      }
+    ],
+    "source": "https://photon.komoot.io/api/?q=%ED%98%84%EC%B6%A9%EB%AC%B8&limit=5&lat=37.566&lon=126.978"
+  },
+  {
+    "number": 78,
+    "query": "김영삼",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 468608716,
+          "osm_key": "building",
+          "osm_value": "yes",
+          "type": "house",
+          "name": "김영삼 전 대통령사택",
+          "street": "매봉로4가길",
+          "district": "상도1동",
+          "city": "서울특별시",
+          "country": "대한민국",
+          "postcode": "06912",
+          "countrycode": "KR",
+          "extent": [
+            126.9527484,
+            37.5078761,
+            126.9531996,
+            37.5077665
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            126.952974,
+            37.5078214
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 807700263,
+          "osm_key": "landuse",
+          "osm_value": "grass",
+          "type": "other",
+          "name": "김영삼대통령묘소",
+          "locality": "동작동",
+          "district": "사당2동",
+          "city": "서울특별시",
+          "country": "대한민국",
+          "countrycode": "KR",
+          "extent": [
+            126.9687599,
+            37.4996691,
+            126.9690236,
+            37.4994586
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            126.9688909,
+            37.4995729
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 7555707967,
+          "osm_key": "historic",
+          "osm_value": "tomb",
+          "type": "house",
+          "name": "김영삼대통령묘소",
+          "street": "솔냇길",
+          "locality": "동작동",
+          "district": "사당2동",
+          "city": "서울특별시",
+          "country": "대한민국",
+          "postcode": "06992",
+          "countrycode": "KR"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            126.9688919,
+            37.4995615
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 5065321709,
+          "osm_key": "tourism",
+          "osm_value": "museum",
+          "type": "house",
+          "housenumber": "743",
+          "name": "김영삼대통령기록전시관",
+          "street": "옥포대첩로",
+          "locality": "대계마을",
+          "district": "하청면",
+          "city": "거제시",
+          "state": "경상남도",
+          "country": "대한민국",
+          "postcode": "53229",
+          "countrycode": "KR"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            128.7154558,
+            34.9314108
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 368747724,
+          "osm_key": "amenity",
+          "osm_value": "dentist",
+          "type": "house",
+          "name": "김영삼치과의원",
+          "street": "송정중앙로21번길",
+          "locality": "송정동",
+          "district": "해운대구",
+          "city": "부산광역시",
+          "country": "대한민국",
+          "postcode": "48070",
+          "countrycode": "KR"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            129.20295,
+            35.18307
+          ]
+        }
+      }
+    ],
+    "source": "https://photon.komoot.io/api/?q=%EA%B9%80%EC%98%81%EC%82%BC&limit=5&lat=37.566&lon=126.978"
+  },
+  {
+    "number": 79,
+    "query": "까망돌",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 13946958995,
+          "osm_key": "amenity",
+          "osm_value": "restaurant",
+          "type": "house",
+          "housenumber": "20",
+          "name": "성수 까망",
+          "street": "연무장5가길",
+          "district": "성수2가3동",
+          "city": "서울특별시",
+          "country": "대한민국",
+          "postcode": "04782",
+          "countrycode": "KR"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            127.0547821,
+            37.54337
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 10124027879,
+          "osm_key": "amenity",
+          "osm_value": "restaurant",
+          "type": "house",
+          "housenumber": "9",
+          "name": "까망",
+          "street": "상봉중앙로6길",
+          "locality": "상봉동",
+          "district": "상봉1동",
+          "city": "서울특별시",
+          "country": "대한민국",
+          "postcode": "02082",
+          "countrycode": "KR"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            127.08804,
+            37.6007937
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 11843160388,
+          "osm_key": "amenity",
+          "osm_value": "restaurant",
+          "type": "house",
+          "housenumber": "13",
+          "name": "까망콩",
+          "street": "서희로71번길",
+          "locality": "창전동",
+          "district": "창전동",
+          "city": "이천시",
+          "state": "경기도",
+          "country": "대한민국",
+          "postcode": "17365",
+          "countrycode": "KR"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            127.442342,
+            37.2820367
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 987829656,
+          "osm_key": "amenity",
+          "osm_value": "cafe",
+          "type": "house",
+          "housenumber": "81",
+          "name": "까망콩",
+          "street": "터널길",
+          "city": "태안군",
+          "county": "태안군",
+          "state": "충청남도",
+          "country": "대한민국",
+          "postcode": "32143",
+          "countrycode": "KR",
+          "extent": [
+            126.3026281,
+            36.7543801,
+            126.302983,
+            36.7541352
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            126.3028054,
+            36.7542642
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 10248238661,
+          "osm_key": "natural",
+          "osm_value": "peak",
+          "type": "other",
+          "name": "까망여",
+          "city": "흑산면",
+          "county": "신안군",
+          "state": "전라남도",
+          "country": "대한민국",
+          "countrycode": "KR"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            125.12495,
+            34.07063
+          ]
+        }
+      }
+    ],
+    "source": "https://photon.komoot.io/api/?q=%EA%B9%8C%EB%A7%9D%EB%8F%8C&limit=5&lat=37.566&lon=126.978"
+  },
+  {
+    "number": 85,
+    "query": "오페라하우스",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 3096519093,
+          "osm_key": "amenity",
+          "osm_value": "theatre",
+          "type": "house",
+          "housenumber": "2406",
+          "name": "오페라하우스",
+          "street": "남부순환로",
+          "district": "서초3동",
+          "city": "서울특별시",
+          "country": "대한민국",
+          "postcode": "06757",
+          "countrycode": "KR"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            127.0136949,
+            37.4793972
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "R",
+          "osm_id": 8439129,
+          "osm_key": "building",
+          "osm_value": "yes",
+          "type": "house",
+          "name": "오페라하우스",
+          "street": "남부순환로328길",
+          "district": "서초3동",
+          "city": "서울특별시",
+          "country": "대한민국",
+          "postcode": "06719",
+          "countrycode": "KR",
+          "extent": [
+            127.0131944,
+            37.4797065,
+            127.0143425,
+            37.4787946
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            127.0137681,
+            37.4792458
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 9379369104,
+          "osm_key": "highway",
+          "osm_value": "bus_stop",
+          "type": "house",
+          "name": "오페라하우스",
+          "street": "구운로45번길",
+          "locality": "구운동",
+          "district": "권선구",
+          "city": "수원시",
+          "state": "경기도",
+          "country": "대한민국",
+          "postcode": "16408",
+          "countrycode": "KR"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            126.9703516,
+            37.275661
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 627312325,
+          "osm_key": "building",
+          "osm_value": "yes",
+          "type": "house",
+          "housenumber": "88 3",
+          "name": "오페라하우스",
+          "street": "강남1길",
+          "locality": "옥야동",
+          "city": "안동시",
+          "state": "경상북도",
+          "country": "대한민국",
+          "postcode": "36750",
+          "countrycode": "KR",
+          "extent": [
+            128.7324614,
+            36.5492219,
+            128.7326097,
+            36.549112
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            128.7325361,
+            36.5491543
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "N",
+          "osm_id": 12573498278,
+          "osm_key": "shop",
+          "osm_value": "furniture",
+          "type": "house",
+          "name": "오페라하우스",
+          "street": "둔덕5길",
+          "locality": "미평동",
+          "city": "여수시",
+          "state": "전라남도",
+          "country": "대한민국",
+          "postcode": "59696",
+          "countrycode": "KR"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            127.698581,
+            34.7679736
+          ]
+        }
+      }
+    ],
+    "source": "https://photon.komoot.io/api/?q=%EC%98%A4%ED%8E%98%EB%9D%BC%ED%95%98%EC%9A%B0%EC%8A%A4&limit=5&lat=37.566&lon=126.978"
+  },
+  {
+    "number": 89,
+    "query": "선릉 정자각",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 239953121,
+          "osm_key": "building",
+          "osm_value": "yes",
+          "type": "house",
+          "name": "선릉 정자각",
+          "district": "삼성2동",
+          "city": "서울특별시",
+          "country": "대한민국",
+          "postcode": "06153",
+          "countrycode": "KR",
+          "extent": [
+            127.0463358,
+            37.508178,
+            127.0464695,
+            37.5080553
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            127.0464,
+            37.508117
+          ]
+        }
+      }
+    ],
+    "source": "https://photon.komoot.io/api/?q=%EC%84%A0%EB%A6%89+%EC%A0%95%EC%9E%90%EA%B0%81&limit=5&lat=37.566&lon=126.978"
+  },
+  {
+    "number": 97,
+    "query": "암사동 유적",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "osm_type": "W",
+          "osm_id": 419363587,
+          "osm_key": "leisure",
+          "osm_value": "park",
+          "type": "other",
+          "housenumber": "875",
+          "name": "서울 암사동 유적",
+          "street": "올림픽로",
+          "district": "암사2동",
+          "city": "서울특별시",
+          "country": "대한민국",
+          "postcode": "05239",
+          "countrycode": "KR",
+          "extent": [
+            127.1280023,
+            37.5637646,
+            127.1328808,
+            37.5587308
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            127.1306288,
+            37.5610203
+          ]
+        }
+      }
+    ],
+    "source": "https://photon.komoot.io/api/?q=%EC%95%94%EC%82%AC%EB%8F%99+%EC%9C%A0%EC%A0%81&limit=5&lat=37.566&lon=126.978"
+  }
+]

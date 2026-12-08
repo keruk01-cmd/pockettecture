@@ -1,5 +1,8 @@
 import {test} from 'node:test';import assert from 'node:assert/strict';
-import {editColumn,sanitizeVoxels,photoRelief,distanceMeters,checkLocation} from './spatial.ts';
+import {editColumn,editVoxel,sanitizeVoxels,photoRelief,distanceMeters,checkLocation} from './spatial.ts';
+import {inSeoul} from './seoul.ts';
+test('3D editor supports cantilevers and detached blocks',()=>{let b=editVoxel([],{x:5,y:5,z:5},'add','#ffffff');b=editVoxel(b,{x:6,y:5,z:5},'add','#ffffff');b=editVoxel(b,{x:5,y:5,z:5},'remove','#ffffff');assert.deepEqual(b,[{x:6,y:5,z:5,color:'#ffffff'}]);b=editVoxel(b,{x:6,y:5,z:5},'paint','#ff0000');assert.equal(b[0].color,'#ff0000');assert.equal(editVoxel(b,{x:16,y:5,z:5},'add','#ffffff'),b);});
+test('Seoul mask contains central Seoul and excludes Busan and Incheon',()=>{assert.equal(inSeoul({longitude:126.991,latitude:37.566}),true);assert.equal(inSeoul({longitude:129.075,latitude:35.18}),false);assert.equal(inSeoul({longitude:126.705,latitude:37.456}),false);});
 test('stack, paint and remove only the top block',()=>{let b=editColumn([],2,3,'add','#ffcc00');b=editColumn(b,2,3,'add','#ff0000');assert.deepEqual(b.map(v=>v.y),[0,1]);b=editColumn(b,2,3,'paint','#00ff00');assert.equal(b[0].color,'#ffcc00');assert.equal(b[1].color,'#00ff00');b=editColumn(b,2,3,'remove','#00ff00');assert.equal(b.length,1);assert.equal(editColumn(b,-1,3,'add','#ffcc00'),b);});
 test('voxel bounds, duplicates and height limit',()=>{let b=[];for(let i=0;i<30;i++)b=editColumn(b,0,0,'add','#ffffff');assert.equal(b.length,16);assert.equal(sanitizeVoxels([...b,b[0],{x:999,y:0,z:0,color:'#000000'}]).length,16);});
 test('photo creates editable colored relief with bounded depth',()=>{const b=photoRelief(new Uint8ClampedArray([255,0,0,255,0,0,0,0]),2,1,3);assert.equal(b[0].color,'#ff0000');assert.ok(b.every(v=>v.x===0&&v.z<3));});
