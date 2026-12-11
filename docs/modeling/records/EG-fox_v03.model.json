@@ -1,0 +1,31 @@
+{
+  "modelId": "EG-fox",
+  "revision": "v03",
+  "guide": "discoveries@1.2",
+  "guideDocument": "docs/modeling/animals-and-easter-eggs.md",
+  "guideSha256": "7f30c5df6b6a0a92db1a92accfc9a94f3ab4f0a0ab2a20f85a9f6a55fe4b77df",
+  "memo": "docs/modeling/records/EG-fox_v03.md",
+  "memoSha256": "073bdae77074ff265caa179aebe931be563d5f7bcebe08ac7687ac65bd535f72",
+  "artifacts": [
+    {
+      "file": "apps/web/public/studies/model-rules/models/EG-fox_v03.glb",
+      "sha256": "71a0e8ccbd4483df86afe74768b344b80c909c1456ee0f705a4785af742b7965"
+    },
+    {
+      "file": "scripts/animal-study-shapes.mjs",
+      "sha256": "bae242b2aebb7e6657507bc0f6d008c5dccde215597e34ce4acc3c672b5daabd"
+    },
+    {
+      "file": "scripts/animal-study-motion.mjs",
+      "sha256": "ea2a87b00261ccc3782cc4768bbc02030c8f29b51bd5311bda435d70f60ed752"
+    },
+    {
+      "file": "scripts/build-animal-revisions.mjs",
+      "sha256": "900950b42d8ffbbcfe699630a1c64b3ff5fde9aab8e9128bd6792d244d57bf7f"
+    },
+    {
+      "file": "apps/web/src/animalFigures.ts",
+      "sha256": "3adaadb55dd05075b054a8e1d9bb224cf60e6bec86d4a754e394c5518bd5da5c"
+    }
+  ]
+}

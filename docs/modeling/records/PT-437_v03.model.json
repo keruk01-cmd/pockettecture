@@ -1,0 +1,19 @@
+{
+  "modelId": "PT-437",
+  "revision": "v03",
+  "guide": "buildings@1.10",
+  "guideDocument": "docs/modeling/buildings.md",
+  "guideSha256": "f56e77706f2af9754e209f3a16f08a53de34350a53676af5c510695810387678",
+  "memo": "docs/modeling/records/PT-437_v03.md",
+  "memoSha256": "6b9782b09c6e2100fb6bb9e5d7884c74c7818e1792db68eafd46d43af38e1dfd",
+  "artifacts": [
+    {
+      "file": "apps/web/public/studies/model-rules/models/PT-437_v03.glb",
+      "sha256": "9cd5e45c1be8060908f55c3eabca07ac3aab12454ca76ba9073b921cd877222e"
+    },
+    {
+      "file": "scripts/build-gimpo-terminal-revision.mjs",
+      "sha256": "0fde0f4d555aee838d5d7c358640a39547313a5fcddad7c2f12b94aab665dbbd"
+    }
+  ]
+}

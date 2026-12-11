@@ -1,0 +1,19 @@
+{
+  "modelId": "PT-009",
+  "revision": "v04",
+  "guide": "buildings@1.9",
+  "guideDocument": "docs/modeling/buildings.md",
+  "guideSha256": "abc0619d9645503a21b80f8b0fa2846c67c14cbf338863f0755838f1c621e06b",
+  "memo": "docs/modeling/records/PT-009_v04.md",
+  "memoSha256": "ec5574ec7ca4e5ca5783e65351bf14ba558c3ef66de914c37ff533f71b9cdd7c",
+  "artifacts": [
+    {
+      "file": "apps/web/public/studies/model-rules/models/PT-009_v04.glb",
+      "sha256": "bb6b5039cc102bf915e4edbc68e96f756a09b920183be38c3dbaad15e28fe664"
+    },
+    {
+      "file": "scripts/build-civic-cube-revisions.mjs",
+      "sha256": "c18be4d146e6e65a7f4026a2db8b70264cd66571fd925da10a2169efca38c0e5"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "modelId": "PT-006",
+  "revision": "v07",
+  "guide": "buildings@1.12",
+  "guideDocument": "docs/modeling/buildings.md",
+  "guideSha256": "b2edac084fa1322c3c4b169f8e608cc5fffb292ef94f02ef2bdc901a955f10fd",
+  "memo": "docs/modeling/records/PT-006_v07.md",
+  "memoSha256": "67f64788152f4ae753e321379a197231461dc28643ac4519ba44ca309b79fdd2",
+  "artifacts": [
+    {
+      "file": "apps/web/public/studies/model-rules/models/PT-006_v07.glb",
+      "sha256": "75f929be977f2c116d0fa4e9c346896eb435fad0579146a8f8a1275802d9a07b"
+    }
+  ]
+}

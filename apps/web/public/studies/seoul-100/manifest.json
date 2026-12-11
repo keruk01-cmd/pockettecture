@@ -143,80 +143,92 @@
     "id": "PT-005",
     "name": "서울도서관",
     "english": "Seoul Metropolitan Library",
-    "description": "중앙 시계 · 대칭 날개 · 녹청색 지붕",
-    "filename": "PT-005_SeoulMetropolitanLibrary_v01",
-    "voxels": 29124,
-    "triangles": 27096,
-    "voxelMeters": 1.6,
+    "description": "화강석 대칭 입면의 세로 창, 중앙 시계와 낮은 녹청색 돔, 뒤쪽 옥상정원",
+    "filename": "PT-005_Civic_v02",
+    "voxels": 31672,
+    "triangles": 1254,
+    "voxelMeters": 1.35,
     "dimensions": [
-      113.6,
-      44.8,
-      72
+      117.45,
+      33.75,
+      55.35
     ],
     "palette": [
-      "#9a8c73",
-      "#bec4b5",
-      "#d4c7ad",
-      "#eee4cd",
-      "#36545b",
-      "#e1e9e7",
-      "#587c78",
-      "#64866a",
-      "#786953",
-      "#345e51"
+      "#aaa392",
+      "#c7c4b4",
+      "#e7e2d4",
+      "#bbb8ae",
+      "#b9b5aa",
+      "#545957",
+      "#aaa79e",
+      "#cbc6b8",
+      "#d4d0c4",
+      "#566d72",
+      "#899870",
+      "#775d43",
+      "#b2986c",
+      "#526973",
+      "#637e76",
+      "#a48d62",
+      "#324451"
     ],
     "district": "중구",
-    "brief": "중앙 시계와 양 날개, 광장 쪽 계단을 살린다.",
-    "reviewStatus": "기존 5종 시안 · 외관 대조 필요",
+    "brief": "화강석 대칭 입면의 세로 창, 중앙 시계와 낮은 녹청색 돔, 뒤쪽 옥상정원",
+    "reviewStatus": "PIXELATE v0.4 · 건물별 외관·매스 재제작",
     "catalogNumber": 7,
-    "buildingId": "BLD-0050"
+    "buildingId": "BLD-0050",
+    "revision": 2,
+    "views": [
+      "PT-005_Civic_v02-rear.png",
+      "PT-005_Civic_v02-top.png"
+    ],
+    "sources": [
+      "https://digital.khs.go.kr/heri/heriDetail.do?ctptNo=4411100520000&ctptUid=13898859679969301209",
+      "https://triple.guide/attractions/b8f5e190-62e8-4219-883d-52b8c75ea308"
+    ]
   },
   {
     "id": "PT-006",
     "number": 6,
     "district": "중구",
     "name": "서울시청 신청사",
-    "brief": "파도형 유리 전면·회색 측면 패널·불투명 후면 지붕과 제한된 유리 크라운",
+    "brief": "중앙에서 불룩해지는 유리 외피와 깊은 처마, 양끝의 절곡면 및 후면 지붕",
     "english": "SeoulAsset006",
-    "description": "파도형 유리 전면·회색 측면 패널·불투명 후면 지붕과 제한된 유리 크라운",
-    "filename": "PT-006_SeoulAsset006_v03",
-    "voxels": 116750,
-    "triangles": 139676,
-    "voxelMeters": 1.5,
+    "description": "중앙에서 불룩해지는 유리 외피와 깊은 처마, 양끝의 절곡면 및 후면 지붕",
+    "filename": "PT-006_Civic_v04",
+    "voxels": 65743,
+    "triangles": 8308,
+    "voxelMeters": 1.8,
     "dimensions": [
-      187.5,
-      78,
-      109.5
+      156.6,
+      70.2,
+      84.60000000000001
     ],
     "palette": [
-      "#9a8c73",
-      "#bec4b5",
-      "#bcbdb5",
-      "#c3c6bd",
-      "#a1aaa8",
-      "#364449",
-      "#455f64",
-      "#e0e0d8",
-      "#c8cbc6",
-      "#88a6a7",
-      "#a5aaa9",
-      "#eee4cd",
-      "#dadbd3",
-      "#aec6c2",
-      "#a8afab",
-      "#b7bfc1",
-      "#786953",
-      "#345e51",
-      "#64866a"
+      "#aaa392",
+      "#c7c4b4",
+      "#a5aaa5",
+      "#36525a",
+      "#c9ccc5",
+      "#607a7e",
+      "#73989e",
+      "#455c61",
+      "#8aa9a8",
+      "#bcc1bc",
+      "#86a5a6",
+      "#d0d3c9",
+      "#a8ada8",
+      "#c0c6c2",
+      "#586e76"
     ],
-    "reviewStatus": "공개 사진·건축 자료 대조 시안 · 실측 아님",
+    "reviewStatus": "PIXELATE v0.4 · 건물별 외관·매스 재제작",
     "sources": [
       "https://www.archdaily.com/457570/seoul-new-city-hall-iarc-architects"
     ],
-    "revision": 3,
+    "revision": 4,
     "views": [
-      "PT-006_SeoulAsset006_v03-rear.png",
-      "PT-006_SeoulAsset006_v03-top.png"
+      "PT-006_Civic_v04-rear.png",
+      "PT-006_Civic_v04-top.png"
     ],
     "catalogNumber": 6,
     "buildingId": "BLD-0049"
@@ -278,59 +290,87 @@
     "number": 8,
     "district": "중구",
     "name": "서소문성지 역사박물관",
-    "brief": "지하 마당·하강 동선·벽돌벽이 보이도록 대지를 절개한다.",
+    "brief": "공원 지면 아래 붉은 벽돌 하늘광장과 선큰 마당, 지상에서 내려가는 진입로",
     "english": "SeoulAsset008",
-    "description": "지하 마당·하강 동선·벽돌벽이 보이도록 대지를 절개한다.",
-    "filename": "PT-008_SeoulAsset008_v01",
-    "voxels": 20637,
-    "triangles": 20700,
-    "voxelMeters": 2,
+    "description": "공원 지면 아래 붉은 벽돌 하늘광장과 선큰 마당, 지상에서 내려가는 진입로",
+    "filename": "PT-008_Civic_v02",
+    "voxels": 39844,
+    "triangles": 1036,
+    "voxelMeters": 1.95,
     "dimensions": [
-      122,
-      36,
-      94
+      142.35,
+      37.05,
+      103.35
     ],
     "palette": [
-      "#9a8c73",
-      "#bec4b5",
-      "#927b61",
-      "#aa624c",
-      "#eee4cd",
-      "#e5e6dc"
+      "#aaa392",
+      "#c7c4b4",
+      "#955844",
+      "#899870",
+      "#ad7962",
+      "#70443b",
+      "#786953",
+      "#345e51",
+      "#64866a"
     ],
-    "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
+    "reviewStatus": "PIXELATE v0.4 · 건물별 외관·매스 재제작",
     "catalogNumber": 89,
-    "buildingId": "BLD-0073"
+    "buildingId": "BLD-0073",
+    "revision": 2,
+    "views": [
+      "PT-008_Civic_v02-rear.png",
+      "PT-008_Civic_v02-top.png"
+    ],
+    "sources": [
+      "https://vmspace.com/eng/project/project_view.html?base_seq=NzY5&page=29",
+      "https://english.seoul.go.kr/seosomun-shrine-history-museum/"
+    ]
   },
   {
     "id": "PT-009",
     "number": 9,
     "district": "용산구",
     "name": "국립중앙박물관",
-    "brief": "열린마당의 폭과 양측 매스의 비례를 기준으로 잡는다.",
+    "brief": "긴 동측 전시동과 서측 시설 사이 열린마당, 연속 지붕과 거울못",
     "english": "SeoulAsset009",
-    "description": "열린마당의 폭과 양측 매스의 비례를 기준으로 잡는다.",
-    "filename": "PT-009_SeoulAsset009_v01",
-    "voxels": 52451,
-    "triangles": 43820,
-    "voxelMeters": 2,
+    "description": "긴 동측 전시동과 서측 시설 사이 열린마당, 연속 지붕과 거울못",
+    "filename": "PT-009_Civic_v02",
+    "voxels": 56348,
+    "triangles": 750,
+    "voxelMeters": 3.2,
     "dimensions": [
-      174,
-      52,
-      102
+      419.20000000000005,
+      60.800000000000004,
+      176
     ],
     "palette": [
-      "#9a8c73",
-      "#bec4b5",
-      "#d4c7ad",
-      "#427985",
-      "#eee4cd",
-      "#d3c8a9",
-      "#74a9b3"
+      "#aaa392",
+      "#c7c4b4",
+      "#e7e2d4",
+      "#87a7a2",
+      "#cbc6b8",
+      "#d8d4c6",
+      "#bdbaae",
+      "#c2bdae",
+      "#727f7b",
+      "#a7a79b",
+      "#91a5a1",
+      "#babcb0",
+      "#b8b8ac",
+      "#545957"
     ],
-    "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
+    "reviewStatus": "PIXELATE v0.4 · 건물별 외관·매스 재제작",
     "catalogNumber": 81,
-    "buildingId": "BLD-0087"
+    "buildingId": "BLD-0087",
+    "revision": 2,
+    "views": [
+      "PT-009_Civic_v02-rear.png",
+      "PT-009_Civic_v02-top.png"
+    ],
+    "sources": [
+      "https://www.museum.go.kr/ENG/contents/E0605010000.do",
+      "https://data.si.re.kr/photo/06U00502Dc12000"
+    ]
   },
   {
     "id": "PT-010",
@@ -367,59 +407,87 @@
     "number": 11,
     "district": "용산구",
     "name": "전쟁기념관",
-    "brief": "본관과 전면 회랑이 감싸는 외부 공간을 담는다.",
+    "brief": "중앙 기념홀과 대칭 전시동, 양측 기둥 회랑과 넓은 기념광장",
     "english": "SeoulAsset011",
-    "description": "본관과 전면 회랑이 감싸는 외부 공간을 담는다.",
-    "filename": "PT-011_SeoulAsset011_v01",
-    "voxels": 32547,
-    "triangles": 35332,
-    "voxelMeters": 2,
+    "description": "중앙 기념홀과 대칭 전시동, 양측 기둥 회랑과 넓은 기념광장",
+    "filename": "PT-011_Civic_v02",
+    "voxels": 41198,
+    "triangles": 1566,
+    "voxelMeters": 2.55,
     "dimensions": [
-      150,
-      42,
-      114
+      247.35,
+      63.74999999999999,
+      175.95
     ],
     "palette": [
-      "#9a8c73",
-      "#bec4b5",
-      "#d4c7ad",
-      "#36545b",
-      "#eee4cd",
-      "#d3c8a9",
-      "#d3aa60"
+      "#aaa392",
+      "#c7c4b4",
+      "#e7e2d4",
+      "#c6c3b7",
+      "#cbc6b8",
+      "#a7a89e",
+      "#545957",
+      "#798582",
+      "#a6aaa1",
+      "#72928d",
+      "#46626a",
+      "#b5afa3",
+      "#b4b09f"
     ],
-    "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
+    "reviewStatus": "PIXELATE v0.4 · 건물별 외관·매스 재제작",
     "catalogNumber": 87,
-    "buildingId": "BLD-0088"
+    "buildingId": "BLD-0088",
+    "revision": 2,
+    "views": [
+      "PT-011_Civic_v02-rear.png",
+      "PT-011_Civic_v02-top.png"
+    ],
+    "sources": [
+      "https://www.mdpi.com/2075-5309/14/3/590",
+      "https://v.daum.net/v/20231230142429647"
+    ]
   },
   {
     "id": "PT-012",
     "number": 12,
     "district": "용산구",
     "name": "백범김구기념관",
-    "brief": "기념관과 경사진 접근로를 묶는다.",
+    "brief": "밝은 석재 전시동과 전면 독립 기둥, 뒤로 물린 유리 입구와 진입마당",
     "english": "SeoulAsset012",
-    "description": "기념관과 경사진 접근로를 묶는다.",
-    "filename": "PT-012_SeoulAsset012_v01",
-    "voxels": 24671,
-    "triangles": 21552,
-    "voxelMeters": 2,
+    "description": "밝은 석재 전시동과 전면 독립 기둥, 뒤로 물린 유리 입구와 진입마당",
+    "filename": "PT-012_Civic_v02",
+    "voxels": 26250,
+    "triangles": 500,
+    "voxelMeters": 1.5,
     "dimensions": [
-      118,
-      46,
-      94
+      106.5,
+      28.5,
+      64.5
     ],
     "palette": [
-      "#9a8c73",
-      "#bec4b5",
-      "#64866a",
-      "#927b61",
-      "#eee4cd",
-      "#d4c7ad",
-      "#427985",
-      "#e5e6dc"
+      "#aaa392",
+      "#c7c4b4",
+      "#e7e2d4",
+      "#a4a59a",
+      "#566b6c",
+      "#d2cec3",
+      "#c9c8be",
+      "#aaa9a1",
+      "#aab1a8",
+      "#c4c5bb",
+      "#e0ded3",
+      "#cbc6b8"
     ],
-    "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요"
+    "reviewStatus": "PIXELATE v0.4 · 건물별 외관·매스 재제작",
+    "revision": 2,
+    "views": [
+      "PT-012_Civic_v02-rear.png",
+      "PT-012_Civic_v02-top.png"
+    ],
+    "sources": [
+      "https://mediahub.seoul.go.kr/archives/1223703",
+      "https://masilwide.smilecast.co.kr/Image/backissues/V35-375.compressed.pdf#page=72"
+    ]
   },
   {
     "id": "PT-013",
@@ -454,30 +522,45 @@
     "number": 14,
     "district": "성동구",
     "name": "서울새활용플라자",
-    "brief": "주동과 진입 공간을 모델링하고 가로에서 보이는 면을 정한다.",
+    "brief": "어두운 작업동과 수직 코어, 비워진 하부를 잇는 밝은 연결동과 계단광장",
     "english": "SeoulAsset014",
-    "description": "주동과 진입 공간을 모델링하고 가로에서 보이는 면을 정한다.",
-    "filename": "PT-014_SeoulAsset014_v01",
-    "voxels": 40091,
-    "triangles": 25676,
-    "voxelMeters": 2,
+    "description": "어두운 작업동과 수직 코어, 비워진 하부를 잇는 밝은 연결동과 계단광장",
+    "filename": "PT-014_Civic_v02",
+    "voxels": 35329,
+    "triangles": 544,
+    "voxelMeters": 1.7,
     "dimensions": [
-      130,
-      48,
-      90
+      130.9,
+      42.5,
+      86.7
     ],
     "palette": [
-      "#9a8c73",
-      "#bec4b5",
-      "#b4b6ac",
-      "#427985",
-      "#eee4cd",
-      "#e5e6dc",
-      "#d3aa60"
+      "#aaa392",
+      "#c7c4b4",
+      "#e7e2d4",
+      "#8b9089",
+      "#535f61",
+      "#465357",
+      "#adb1a6",
+      "#59767e",
+      "#d7d5c9",
+      "#556165",
+      "#84908d",
+      "#5d7275",
+      "#81999c",
+      "#9b9f92"
     ],
-    "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
+    "reviewStatus": "PIXELATE v0.4 · 건물별 외관·매스 재제작",
     "catalogNumber": 147,
-    "buildingId": "BLD-0103"
+    "buildingId": "BLD-0103",
+    "revision": 2,
+    "views": [
+      "PT-014_Civic_v02-rear.png",
+      "PT-014_Civic_v02-top.png"
+    ],
+    "sources": [
+      "https://chinese.seoul.go.kr/wp-content/uploads/2024/04/Seoul-Design-Unlimited-Challenge.pdf#page=17"
+    ]
   },
   {
     "id": "PT-015",
@@ -541,29 +624,41 @@
     "number": 17,
     "district": "서대문구",
     "name": "이화여자대학교 ECC",
-    "brief": "대지를 가르는 보행 골짜기, 유리 벽, 끝 계단을 남긴다.",
+    "brief": "두 녹화 지붕 사이의 긴 계곡, 마주 보는 유리 입면과 한쪽 끝의 대계단",
     "english": "SeoulAsset017",
-    "description": "대지를 가르는 보행 골짜기, 유리 벽, 끝 계단을 남긴다.",
-    "filename": "PT-017_SeoulAsset017_v01",
-    "voxels": 39390,
-    "triangles": 27596,
-    "voxelMeters": 2,
+    "description": "두 녹화 지붕 사이의 긴 계곡, 마주 보는 유리 입면과 한쪽 끝의 대계단",
+    "filename": "PT-017_Civic_v02",
+    "voxels": 42521,
+    "triangles": 1294,
+    "voxelMeters": 2.4,
     "dimensions": [
-      146,
-      40,
-      114
+      117.6,
+      33.6,
+      237.6
     ],
     "palette": [
-      "#9a8c73",
-      "#bec4b5",
-      "#b4b6ac",
-      "#64866a",
-      "#83bfc8",
-      "#d4c7ad"
+      "#aaa392",
+      "#c7c4b4",
+      "#cbc6b8",
+      "#809573",
+      "#c2bdb1",
+      "#b9c3bd",
+      "#7f9d9f",
+      "#597079",
+      "#d3cfc3"
     ],
-    "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
+    "reviewStatus": "PIXELATE v0.4 · 건물별 외관·매스 재제작",
     "catalogNumber": 70,
-    "buildingId": "BLD-0267"
+    "buildingId": "BLD-0267",
+    "revision": 2,
+    "views": [
+      "PT-017_Civic_v02-rear.png",
+      "PT-017_Civic_v02-top.png"
+    ],
+    "sources": [
+      "https://arquitecturaviva.com/works/universidad-femenina-ewha-7",
+      "https://www.gooood.cn/ewha-university-building-by-dominique-perrault-architect.htm"
+    ]
   },
   {
     "id": "PT-018",

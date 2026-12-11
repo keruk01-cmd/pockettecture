@@ -1,0 +1,31 @@
+{
+  "modelId": "PT-001",
+  "revision": "v02",
+  "guide": "buildings@1.3",
+  "guideDocument": "docs/modeling/buildings.md",
+  "guideSha256": "4ee7a5cd96d777b01bf038ccbc0f2547e6b16fe7dc8ad2aa224023c6f79ed09e",
+  "memo": "docs/modeling/records/PT-001_v02.md",
+  "memoSha256": "510d34d438a58f860ff289af8b3ed027122fe48c7185197e440e6f9cca7f0b9a",
+  "artifacts": [
+    {
+      "file": "apps/web/public/studies/model-rules/models/PT-001_v02.glb",
+      "sha256": "9cc4f346ce3c2160d15b9adf612574bd87aa065a52e91fb75333fd137a22dbe7"
+    },
+    {
+      "file": "apps/web/public/studies/model-rules/views/PT-001-whole-before.png",
+      "sha256": "e89662ce8cd81fd1fa8b5a359d58f0fe348b468bc70d63b2cd18347a81ea3336"
+    },
+    {
+      "file": "apps/web/public/studies/model-rules/views/PT-001-whole-after.png",
+      "sha256": "370bc52e18e7f6478c5268ed96204ac418594bd32c829309a94086ed3152b450"
+    },
+    {
+      "file": "apps/web/public/studies/model-rules/views/PT-001-detail-before.png",
+      "sha256": "97c1abd82456540bad667bf08d55a23bc2c7134fcf837fbf86089d1bb8a9a748"
+    },
+    {
+      "file": "apps/web/public/studies/model-rules/views/PT-001-detail-after.png",
+      "sha256": "25c4795a106f54cbc8194688e50043dbbbef4494a59789641926476b29032577"
+    }
+  ]
+}

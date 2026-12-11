@@ -2,6 +2,10 @@
 const source=path.resolve('apps/web/dist'),repo=path.resolve('.local/corearc-deploy'),target=path.join(repo,'pockettecture');
 const archiveBase='https://github.com/keruk01-cmd/pockettecture/releases/download/web-20261208/';
 const allowed=new Map();for(const folder of ['seoul-100','seoul-five','ddp-review','mobile']){const base='studies/'+folder;const m=JSON.parse(fs.readFileSync(path.join(source,base,'manifest.json')));const set=new Set(m.flatMap(r=>r.filename?[r.filename+'.glb',r.filename+'.voxels.json',r.filename+'.png',...(r.views||[])]:[r.modelUrl.split('/').pop()]));allowed.set(base,set);}
+const comparison=JSON.parse(fs.readFileSync(path.join(source,'studies/model-rules/catalog.json')));
+for(const entry of comparison)for(const version of entry.versions){
+ if(version.url.startsWith('../seoul-100/'))allowed.get('studies/seoul-100').add(path.posix.basename(version.url));
+}
 const evidence=[];let bytes=0;
 function walk(dir){for(const f of fs.readdirSync(dir)){const file=path.join(dir,f),rel=path.relative(source,file).replaceAll('\\','/');if(fs.statSync(file).isDirectory()){if(!['studies/seoul-reviewed'].includes(rel))walk(file);continue;}
  if(rel.endsWith('.zip'))continue;

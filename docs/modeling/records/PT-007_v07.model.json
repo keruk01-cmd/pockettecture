@@ -1,0 +1,19 @@
+{
+  "modelId": "PT-007",
+  "revision": "v07",
+  "guide": "buildings@1.6",
+  "guideDocument": "docs/modeling/buildings.md",
+  "guideSha256": "c274256442f647b995a05340c0f2a8dbcec2f55240c34230e2ce3ebbab89c268",
+  "memo": "docs/modeling/records/PT-007_v07.md",
+  "memoSha256": "f256b7e827245ffca22f500312dd3ce6ab18d85eb960cbd8969fe18b3af1c472",
+  "artifacts": [
+    {
+      "file": "apps/web/public/studies/model-rules/models/PT-007_v07.glb",
+      "sha256": "1eaf3a37d1124e79ecbe02509e8b5f9b24fb19406cab66dcd09f0af564999e51"
+    },
+    {
+      "file": "scripts/build-ddp-roof.mjs",
+      "sha256": "c92d516ba1d203f249aae92c1a9fb59d95d176ac25cb87151912abe2ed7412dd"
+    }
+  ]
+}

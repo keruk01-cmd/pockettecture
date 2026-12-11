@@ -1,0 +1,23 @@
+{
+  "modelId": "EG-crane",
+  "revision": "v02",
+  "guide": "discoveries@1.1",
+  "guideDocument": "docs/modeling/animals-and-easter-eggs.md",
+  "guideSha256": "f299246ea3e4f91afa763d4868c68dd8690c91a945430301de32e9c2138311ad",
+  "memo": "docs/modeling/records/EG-crane_v02.md",
+  "memoSha256": "73239aa57cbe07ff056fa161fbe5ecda44f808c608e0085b551f4c7a24d68f06",
+  "artifacts": [
+    {
+      "file": "apps/web/public/studies/model-rules/models/EG-crane_v02.glb",
+      "sha256": "973312e2198af911bbdc719d1ea94a535e8d09b331172dfc661dfdaed525aa12"
+    },
+    {
+      "file": "apps/web/src/animalFigures.ts",
+      "sha256": "3adaadb55dd05075b054a8e1d9bb224cf60e6bec86d4a754e394c5518bd5da5c"
+    },
+    {
+      "file": "scripts/build-model-comparison.mjs",
+      "sha256": "540abfde739ed314b5125b70227a1bbe9e536e360bb6443ea5045990c0957fe0"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "modelId": "EG-deer",
+  "revision": "v02",
+  "guide": "discoveries@1.1",
+  "guideDocument": "docs/modeling/animals-and-easter-eggs.md",
+  "guideSha256": "f299246ea3e4f91afa763d4868c68dd8690c91a945430301de32e9c2138311ad",
+  "memo": "docs/modeling/records/EG-deer_v02.md",
+  "memoSha256": "9969ac681ded3745037254011caf906fbbaa02ec9e3cc5e9721269fc94d4759b",
+  "artifacts": [
+    {
+      "file": "apps/web/public/studies/model-rules/models/EG-deer_v02.glb",
+      "sha256": "e7c92bdc5354004db3db1f837579fdc144c52a5bcfd9faebb5cfbedceb3793e5"
+    },
+    {
+      "file": "apps/web/src/animalFigures.ts",
+      "sha256": "3adaadb55dd05075b054a8e1d9bb224cf60e6bec86d4a754e394c5518bd5da5c"
+    },
+    {
+      "file": "scripts/build-model-comparison.mjs",
+      "sha256": "540abfde739ed314b5125b70227a1bbe9e536e360bb6443ea5045990c0957fe0"
+    }
+  ]
+}

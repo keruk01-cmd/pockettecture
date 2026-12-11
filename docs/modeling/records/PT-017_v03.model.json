@@ -1,0 +1,19 @@
+{
+  "modelId": "PT-017",
+  "revision": "v03",
+  "guide": "buildings@1.2",
+  "guideDocument": "docs/modeling/buildings.md",
+  "guideSha256": "e82673621defa988ddf69d8aa32664108be21cd09c8c5240ab664f7c3fb22666",
+  "memo": "docs/modeling/records/PT-017_v03.md",
+  "memoSha256": "7f6c0c7a6a7e7f4a8eb9c1dbedc20050229cd6ede728fe08f8beb31ca62ee384",
+  "artifacts": [
+    {
+      "file": "docs/modeling/records/PT-017_v03/PT-017_Civic_v03.glb",
+      "sha256": "d62bbacda9ea0bdf74fb02cebfa229b336c18e2e8d89e2908cee134a4c6f3f92"
+    },
+    {
+      "file": "docs/modeling/records/PT-017_v03/comparison.html",
+      "sha256": "0de1ed183ea77f80081c55227ad7974833f4e8b77e2d7970c967501858c1f400"
+    }
+  ]
+}

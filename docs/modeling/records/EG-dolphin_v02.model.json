@@ -1,0 +1,23 @@
+{
+  "modelId": "EG-dolphin",
+  "revision": "v02",
+  "guide": "discoveries@1.1",
+  "guideDocument": "docs/modeling/animals-and-easter-eggs.md",
+  "guideSha256": "f299246ea3e4f91afa763d4868c68dd8690c91a945430301de32e9c2138311ad",
+  "memo": "docs/modeling/records/EG-dolphin_v02.md",
+  "memoSha256": "f70b1739d0165cbc5f0fe87bde5658f38a53c87ff0b7d5148380c42b79a979d0",
+  "artifacts": [
+    {
+      "file": "apps/web/public/studies/model-rules/models/EG-dolphin_v02.glb",
+      "sha256": "f86732b70a6102ba2a7e02e613b1a1d186587cffed39a16edd7712fca317bf3a"
+    },
+    {
+      "file": "apps/web/src/animalFigures.ts",
+      "sha256": "3adaadb55dd05075b054a8e1d9bb224cf60e6bec86d4a754e394c5518bd5da5c"
+    },
+    {
+      "file": "scripts/build-model-comparison.mjs",
+      "sha256": "540abfde739ed314b5125b70227a1bbe9e536e360bb6443ea5045990c0957fe0"
+    }
+  ]
+}

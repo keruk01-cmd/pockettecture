@@ -67,13 +67,13 @@ export const seoulLandmarks = [
     "area": "중구",
     "kind": "house",
     "color": "#87a995",
-    "description": "중앙 시계와 양 날개, 광장 쪽 계단을 살린다.",
+    "description": "화강석 대칭 입면의 세로 창, 중앙 시계와 낮은 녹청색 돔, 뒤쪽 옥상정원",
     "hint": "서울 건축 수집품",
     "x": 0,
     "z": 0,
     "longitude": 126.9778834,
     "latitude": 37.5663541,
-    "modelUrl": "/studies/seoul-100/PT-005_SeoulMetropolitanLibrary_v01.glb"
+    "modelUrl": "/studies/seoul-100/PT-005_Civic_v02.glb"
   },
   {
     "id": "PT-006",
@@ -82,13 +82,13 @@ export const seoulLandmarks = [
     "area": "중구",
     "kind": "house",
     "color": "#87a995",
-    "description": "파도형 유리 전면·회색 측면 패널·불투명 후면 지붕과 제한된 유리 크라운",
+    "description": "중앙에서 불룩해지는 유리 외피와 깊은 처마, 양끝의 절곡면 및 후면 지붕",
     "hint": "서울 건축 수집품",
     "x": 0,
     "z": 0,
     "longitude": 126.9784204,
     "latitude": 37.5667893,
-    "modelUrl": "/studies/seoul-100/PT-006_SeoulAsset006_v03.glb"
+    "modelUrl": "/studies/seoul-100/PT-006_Civic_v04.glb"
   },
   {
     "id": "PT-007",
@@ -112,13 +112,13 @@ export const seoulLandmarks = [
     "area": "중구",
     "kind": "house",
     "color": "#87a995",
-    "description": "지하 마당·하강 동선·벽돌벽이 보이도록 대지를 절개한다.",
+    "description": "공원 지면 아래 붉은 벽돌 하늘광장과 선큰 마당, 지상에서 내려가는 진입로",
     "hint": "서울 건축 수집품",
     "x": 0,
     "z": 0,
     "longitude": 126.9689233,
     "latitude": 37.5606264,
-    "modelUrl": "/studies/seoul-100/PT-008_SeoulAsset008_v01.glb"
+    "modelUrl": "/studies/seoul-100/PT-008_Civic_v02.glb"
   },
   {
     "id": "PT-009",
@@ -127,13 +127,13 @@ export const seoulLandmarks = [
     "area": "용산구",
     "kind": "house",
     "color": "#87a995",
-    "description": "열린마당의 폭과 양측 매스의 비례를 기준으로 잡는다.",
+    "description": "긴 동측 전시동과 서측 시설 사이 열린마당, 연속 지붕과 거울못",
     "hint": "서울 건축 수집품",
     "x": 0,
     "z": 0,
     "longitude": 126.9803196,
     "latitude": 37.523953,
-    "modelUrl": "/studies/seoul-100/PT-009_SeoulAsset009_v01.glb"
+    "modelUrl": "/studies/seoul-100/PT-009_Civic_v02.glb"
   },
   {
     "id": "PT-010",
@@ -157,13 +157,13 @@ export const seoulLandmarks = [
     "area": "용산구",
     "kind": "house",
     "color": "#87a995",
-    "description": "본관과 전면 회랑이 감싸는 외부 공간을 담는다.",
+    "description": "중앙 기념홀과 대칭 전시동, 양측 기둥 회랑과 넓은 기념광장",
     "hint": "서울 건축 수집품",
     "x": 0,
     "z": 0,
     "longitude": 126.9772916,
     "latitude": 37.5359715,
-    "modelUrl": "/studies/seoul-100/PT-011_SeoulAsset011_v01.glb"
+    "modelUrl": "/studies/seoul-100/PT-011_Civic_v02.glb"
   },
   {
     "id": "PT-012",
@@ -172,13 +172,13 @@ export const seoulLandmarks = [
     "area": "용산구",
     "kind": "house",
     "color": "#87a995",
-    "description": "기념관과 경사진 접근로를 묶는다.",
+    "description": "밝은 석재 전시동과 전면 독립 기둥, 뒤로 물린 유리 입구와 진입마당",
     "hint": "서울 건축 수집품",
     "x": 0,
     "z": 0,
     "longitude": 126.9592148,
     "latitude": 37.5440616,
-    "modelUrl": "/studies/seoul-100/PT-012_SeoulAsset012_v01.glb"
+    "modelUrl": "/studies/seoul-100/PT-012_Civic_v02.glb"
   },
   {
     "id": "PT-013",
@@ -202,13 +202,13 @@ export const seoulLandmarks = [
     "area": "성동구",
     "kind": "house",
     "color": "#87a995",
-    "description": "주동과 진입 공간을 모델링하고 가로에서 보이는 면을 정한다.",
+    "description": "어두운 작업동과 수직 코어, 비워진 하부를 잇는 밝은 연결동과 계단광장",
     "hint": "서울 건축 수집품",
     "x": 0,
     "z": 0,
     "longitude": 127.057764,
     "latitude": 37.5585178,
-    "modelUrl": "/studies/seoul-100/PT-014_SeoulAsset014_v01.glb"
+    "modelUrl": "/studies/seoul-100/PT-014_Civic_v02.glb"
   },
   {
     "id": "PT-015",
@@ -247,13 +247,13 @@ export const seoulLandmarks = [
     "area": "서대문구",
     "kind": "house",
     "color": "#87a995",
-    "description": "대지를 가르는 보행 골짜기, 유리 벽, 끝 계단을 남긴다.",
+    "description": "두 녹화 지붕 사이의 긴 계곡, 마주 보는 유리 입면과 한쪽 끝의 대계단",
     "hint": "서울 건축 수집품",
     "x": 0,
     "z": 0,
     "longitude": 126.9460053,
     "latitude": 37.5621748,
-    "modelUrl": "/studies/seoul-100/PT-017_SeoulAsset017_v01.glb"
+    "modelUrl": "/studies/seoul-100/PT-017_Civic_v02.glb"
   },
   {
     "id": "PT-018",
@@ -3584,5 +3584,20 @@ export const seoulLandmarks = [
     "longitude": 127.05777778,
     "latitude": 37.515,
     "modelUrl": "/studies/seoul-100/PT-239_SeoulAsset239_v01.glb"
+  },
+  {
+    "id": "PT-519",
+    "name": "수서역 SRT 역사",
+    "en": "Suseo SRT Terminal",
+    "area": "강남구",
+    "kind": "house",
+    "color": "#a7b4af",
+    "description": "양끝보다 높고 깊은 중앙 대합실과 광장 쪽 유리 전면",
+    "hint": "서울 건축 수집품",
+    "x": 0,
+    "z": 0,
+    "longitude": 127.10469,
+    "latitude": 37.48510,
+    "modelUrl": "/studies/model-rules/models/PT-519_v03.glb"
   }
 ] as const;

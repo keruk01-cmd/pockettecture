@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>모델 비교실 · POCKETTECTURE</title>
+<style>
+:root{color-scheme:light;--ink:#172c25;--muted:#52645c;--line:#c6d1c7;--paper:#fafaf6;--accent:#185c45}*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:15px/1.55 system-ui,'Malgun Gothic',sans-serif;word-break:keep-all}main{max-width:1440px;margin:auto;padding:22px clamp(14px,4vw,68px) 40px}header,nav,.actions,.panelhead,.line,.subject{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:18px}h1,h2,p{margin:0}h1{font-size:clamp(24px,4vw,38px);letter-spacing:-.065em}h2{font-size:clamp(20px,3vw,28px);letter-spacing:-.06em}.brand{letter-spacing:.14em;font-size:11px;font-weight:750;color:var(--accent)}button,select,a{font:inherit}button,select{color:var(--ink);border:1px solid var(--line);border-radius:6px;background:white;padding:6px 12px;cursor:pointer}button[aria-pressed=true]{background:var(--accent);color:white;border-color:var(--accent)}button:focus-visible,select:focus-visible,a:focus-visible,canvas:focus-visible{outline:3px solid #be761f;outline-offset:2px}.subject{margin:20px 0 5px}.subject label,.panelhead label{font-weight:650}.line{justify-content:space-between;margin:16px 0 10px}.actions{gap:5px}.actions button{font-size:13px}.note,#hint,.meta,.msg{color:var(--muted)}.note{font-size:14px}#hint{font-size:13px}.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.panel{min-width:0;overflow:hidden;border:1px solid var(--line);border-radius:10px;background:white}.panelhead{padding:10px 14px;justify-content:space-between}.stage{position:relative;height:clamp(260px,46vh,510px);background:#e7ece4}.stage canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}.stage canvas:active{cursor:grabbing}.msg{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;text-align:center;font-size:13px}.meta{padding:8px 14px;font-size:12px}.cost{margin-top:20px}.cost h2{font-size:19px}table{width:100%;border-collapse:collapse;margin-top:6px;font-size:14px;font-variant-numeric:tabular-nums}th,td{padding:8px;text-align:right;border-bottom:1px solid var(--line)}th:first-child,td:first-child{text-align:left}thead{background:#edf1eb}.decrease{color:#15603e}.increase{color:#923d1a}.actions [hidden],a[hidden]{display:none}footer{margin-top:16px}a{color:var(--accent)}
+@media(max-width:620px){main{padding-top:14px}header{gap:7px}nav button{padding:5px 8px;font-size:13px}.pair{gap:5px}.stage{height:clamp(175px,54vw,270px)}.panelhead,.meta{padding:6px}.panelhead{gap:4px;font-size:13px}.panelhead select{padding:4px}.subject{margin:13px 0 3px}.line{gap:5px;margin:9px 0}.cost{margin-top:13px}th,td{font-size:12px;padding:6px 3px}.actions button{padding:4px 7px}header .brand{font-size:9px}}
+.animal-actions{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:0 0 12px}.animal-actions[hidden]{display:none}.animal-actions button{min-height:44px}.animal-actions strong{margin-right:4px}.animal-actions #motion{margin-left:4px;background:white;color:var(--ink);border-color:var(--line)}
+body:has([data-group=animal][aria-pressed=true]) #batch-status{display:none}#batch-status{padding:12px 0}#batch-status summary{cursor:pointer}#batch-status p{max-width:70ch}</style>
+</head><body><main>
+<header><div><div class="brand">POCKETTECTURE</div><h1>모델 비교실</h1></div><nav aria-label="모델 분류"><button data-group="building">건축물</button><button data-group="animal">동물</button></nav></header>
+<div class="subject"><label for="subject">비교 대상</label><select id="subject"></select><span id="type"></span></div>
+<p class="note" id="note"></p>
+<p class="note"><a href="./seoul-50.html">서울 건축물 50곳 · 실물 자료와 용량 비교</a></p>
+<div class="line"><span id="hint">드래그로 양쪽을 함께 회전하고 휠이나 두 손가락으로 확대하세요.</span><div class="actions"><button id="feature" hidden>주요 부분</button><button id="reset">기본 시점</button><button id="front">정면</button><button id="side" hidden>측면</button><button id="top">위에서</button><button id="retry" hidden>다시 불러오기</button></div></div>
+<div class="animal-actions" id="animal-actions" role="group" aria-labelledby="animal-actions-label" hidden>
+  <strong id="animal-actions-label">동물 동작</strong>
+  <button type="button" data-pose="idle" aria-pressed="true" disabled>서 있기</button>
+  <button type="button" data-pose="move" aria-pressed="false" disabled>걷기</button>
+  <button type="button" id="motion" disabled>동작 재생</button>
+</div>
+<div class="pair">
+<section class="panel"><div class="panelhead"><label for="left">왼쪽 버전</label><select id="left"></select></div><div class="stage"><canvas aria-label="왼쪽 3D 모델"></canvas><span class="msg"></span></div><div class="meta"><button class="download">GLB 저장</button> <span class="clip-label"></span></div></section>
+<section class="panel"><div class="panelhead"><label for="right">오른쪽 버전</label><select id="right"></select></div><div class="stage"><canvas aria-label="오른쪽 3D 모델"></canvas><span class="msg"></span></div><div class="meta"><button class="download">GLB 저장</button> <span class="clip-label"></span></div></section>
+</div>
+<section class="cost"><h2>모델 용량과 복잡도</h2><table><thead><tr><th>항목</th><th id="lh">왼쪽</th><th id="rh">오른쪽</th><th>오른쪽 증감</th></tr></thead><tbody id="costs"></tbody></table></section>
+<details id="batch-status"><summary>서울 건축물 제작 현황</summary>
+<p>서울 건축물 50곳의 개정본을 비교할 수 있습니다. 마지막 두 버전을 선택하면 이번 개정과 직전 버전이 나옵니다.</p>
+<p><strong>종전 제작 이력</strong></p>
+<p>1차 4곳과 2차 4곳은 핵심 단면을 검사했습니다. 3차 50곳 중 46곳은 개정본을 회전해 볼 수 있습니다. 지도 적용 전에는 입면과 개구부를 실물 자료와 다시 대조합니다.</p>
+<p>성동 청년 1인주택은 수상작명과 주소, 신내역 금강펜테리움은 주거동과 산업시설, 강서기적의도서관은 서울 소재 여부, 삼성산 성지는 본당과 야외 제대 중 어느 대상을 담을지 확인 중입니다.</p></details>
+<footer><a id="source" hidden target="_blank" rel="noopener">도면·사진 근거 보기</a> <a id="detail" href="details.html">기존 5개 건축물의 도면·단면 비교</a><span id="status" role="status"></span></footer>
+</main><script type="module" src="./viewer.js?v=civic-studies"></script></body></html>

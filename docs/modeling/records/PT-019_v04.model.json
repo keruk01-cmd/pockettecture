@@ -1,0 +1,19 @@
+{
+  "modelId": "PT-019",
+  "revision": "v04",
+  "guide": "buildings@1.5",
+  "guideDocument": "docs/modeling/buildings.md",
+  "guideSha256": "65dc5d06497f8c42948729ef22cd348757d92a35710e046e64795beb38dbcab4",
+  "memo": "docs/modeling/records/PT-019_v04.md",
+  "memoSha256": "499448db178877c1d0587b227fb7a580ca6b5f9587b825a44dc4dcdc42732bf5",
+  "artifacts": [
+    {
+      "file": "apps/web/public/studies/model-rules/models/PT-019_v04.glb",
+      "sha256": "ad94d116de2f4390c4bac1cfda491538479e06048993b93b29cafaf4f981d14b"
+    },
+    {
+      "file": "scripts/build-urban-revisions.mjs",
+      "sha256": "28eeca9eff540e1e34268c79f0d6ae72cfde1c577481a1ed31cd22f9edc62fee"
+    }
+  ]
+}

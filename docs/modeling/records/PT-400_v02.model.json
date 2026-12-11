@@ -1,0 +1,27 @@
+{
+  "modelId": "PT-400",
+  "revision": "v02",
+  "guide": "buildings@1.9",
+  "guideDocument": "docs/modeling/buildings.md",
+  "guideSha256": "abc0619d9645503a21b80f8b0fa2846c67c14cbf338863f0755838f1c621e06b",
+  "memo": "docs/modeling/records/PT-400_v02.md",
+  "memoSha256": "129550fd0ae2535973db65da26d15b9d47e0759b0bf4f0ee3e31ae2f06b2c364",
+  "artifacts": [
+    {
+      "file": "apps/web/public/studies/model-rules/models/PT-400_v02.glb",
+      "sha256": "b4c65e54c908f4c44925ec27ab84f3cbcff6ee463cd6b5ecb17842ec51dc011c"
+    },
+    {
+      "file": "scripts/civic-study-models.mjs",
+      "sha256": "9f9d720827cfd6e020f6c954c769b7128fa00891cbac5f650813a1eb2d41195d"
+    },
+    {
+      "file": "scripts/build-civic-site-studies.mjs",
+      "sha256": "ad120eefbf6246640505befdb5bf27107acccd6481b0db9932f37ab6eb391925"
+    },
+    {
+      "file": "scripts/civic-site-sections.json",
+      "sha256": "f435fd411ff9ace3fd8219c80f1628b9e1ef6df70c87e2b888d6d9f6d9fbe6ff"
+    }
+  ]
+}

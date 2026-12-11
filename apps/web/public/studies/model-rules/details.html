@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>서울 건축물 다섯 곳의 모델 비교 · POCKETTECTURE</title>
+  <style>
+    :root{color-scheme:light;--ink:#24362d;--muted:#506257;--line:#cdd5cb;--green:#235b45}
+    *{box-sizing:border-box}body{margin:0;background:#f8f9f4;color:var(--ink);font:16px/1.65 system-ui,"Malgun Gothic",sans-serif;word-break:keep-all}
+    main{max-width:1080px;margin:auto;padding:40px clamp(16px,4vw,56px) 64px}h1,h2,p{margin:0}h1{font-size:clamp(1.65rem,4vw,2.45rem);letter-spacing:-.065em}h2{font-size:clamp(1.35rem,3vw,1.8rem);letter-spacing:-.05em}
+    header p,.note{color:var(--muted)}nav,footer,.tools{display:flex;flex-wrap:wrap;gap:8px}nav{margin:22px 0 28px;padding-bottom:20px;border-bottom:1px solid var(--line)}
+    nav a,button{border:1px solid var(--line);border-radius:6px;padding:7px 12px;background:#fff;color:var(--ink);font:inherit;text-decoration:none;cursor:pointer}nav a[aria-current=true],button[aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}
+    .tools{align-items:center;margin:14px 0}button{padding:4px 12px;font-size:.9rem}.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}.pair figure{margin:0;min-width:0}.pair img{display:block;width:100%;height:auto;background:#edf0e8;border:1px solid var(--line);border-radius:4px}.pair figcaption{font-weight:700;margin-bottom:4px}.note{margin:12px 0}footer{gap:18px}footer a,td a{color:var(--green)}
+    .summary{margin-top:36px;border-top:1px solid var(--line);padding-top:18px}table{margin-top:10px;width:100%;border-collapse:collapse}th,td{padding:8px 6px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}th{font-size:.9rem;color:var(--muted)}small{color:var(--muted)}:focus-visible{outline:3px solid #ae622e;outline-offset:3px}
+    @media(max-width:600px){main{padding-top:20px}.pair{gap:5px}nav{gap:5px;margin:14px 0}nav a{font-size:.9rem;padding:5px 8px}table{font-size:.87rem}th,td{padding:6px 3px}}
+  </style>
+</head>
+<body><main>
+  <header><h1>서울 건축물 다섯 곳의 모델 비교</h1><p>건물을 골라 같은 방향·배율로 본 전후 모델과 검수 결과를 비교하세요.</p></header>
+  <nav aria-label="비교할 건물"></nav>
+  <section aria-labelledby="caseTitle">
+    <h2 id="caseTitle"></h2><p id="finding"></p>
+    <div class="tools" aria-label="관찰 시점"><button id="whole" type="button">전경</button><button id="detail" type="button">부위 보기</button></div>
+    <div class="pair"><figure><figcaption id="beforeTitle"></figcaption><a id="beforeLink"><img id="before" width="1000" height="900" alt=""></a></figure>
+      <figure><figcaption id="afterTitle"></figcaption><a id="afterLink"><img id="after" width="1000" height="900" alt=""></a></figure></div>
+    <p class="note" id="method"></p><footer><a id="reference">근거 자료</a><a id="more"></a></footer>
+  </section>
+  <section class="summary"><h2>다섯 사례의 판정</h2>
+    <table><thead><tr><th>건물</th><th>검수 항목</th><th>기존</th><th>개정</th></tr></thead><tbody id="rows"></tbody></table>
+    <small>수치는 모델에서 잰 값입니다. DDP는 기존 개정 이력을 재검토했고, 나머지 네 곳은 지침 실험용 개정본입니다. 실제 지도 지형과의 표고 정합은 별도 검토 대상입니다.</small>
+  </section>
+  <noscript>건물과 시점을 선택하려면 자바스크립트를 켜 주세요.</noscript>
+</main>
+<script type="module">
+const cases = [
+  {id:'PT-007',name:'DDP',type:'비정형',revs:['v03','v04'],detail:'남북 입면',metric:'북측 / 남측 최고 높이',values:['46.5 / 37.5m','12.5 / 27.5m'],
+    finding:'북측 꼬리가 남측 전시 매스보다 낮아지는 방향을 복원한 두 역사적 버전을 비교합니다.',
+    method:'몸체 중심을 맞추고 미터 단위로 겹쳐 볼 수 있게 그렸습니다. 수치는 양 끝 길이 25% 구간의 최고점에서 모형 지면을 뺀 값입니다. 입면은 대지를 숨겨 외피 윤곽을 드러냅니다.',
+    ref:'https://www.archdaily.com/489604/dongdaemun-design-plaza-zaha-hadid-architects'},
+  {id:'PT-001',name:'경회루',type:'한옥형',revs:['v01','v02'],detail:'누하주 배열',metric:'누마루 아래 석주',values:['6 × 4 = 24개','8 × 6 = 48개'],
+    finding:'하층 기둥열을 정면 7칸·측면 5칸에 맞추고, 두 겹으로 쌓였던 지붕을 하나의 팔작지붕으로 정리했습니다.',
+    method:'누하주 배열을 선택하면 마루와 지붕을 걷어낸 모습이 보입니다. 정면 7칸은 양 끝을 포함한 여덟 기둥 축 사이의 간격입니다. 둥근 내진주와 네모난 외진주의 세부 단면은 축약했습니다.',
+    ref:'https://encykorea.aks.ac.kr/Article/E0002438'},
+  {id:'PT-017',name:'이화여대 ECC',type:'현대',revs:['v02','v03'],detail:'북쪽 대계단',metric:'남쪽 / 북쪽 마당 단차',values:['9 / 10칸','0 / 0칸'],
+    finding:'경사로와 대계단이 양쪽 마당에 같은 높이로 이어지도록 보행면을 연장했습니다.',
+    method:'복셀 한 칸은 2.4m입니다. 양 끝 마당에서 계곡으로 들어가는 11개 열을 확인했고, 두 접점 안쪽 979개 셀의 높이는 모두 보존됐습니다.',
+    ref:'https://www.gooood.cn/ewha-university-building-by-dominique-perrault-architect.htm'},
+  {id:'PT-028',name:'롯데월드타워',type:'고층',revs:['v01','v02'],detail:'크라운 확대',metric:'기단 위 높이 / 끝 갈래',values:['583m / 1개','555.5m / 2개'],
+    finding:'끝이 떠 있던 정상부를 몸체에 붙은 두 갈래로 만들고, 5.5m 격자에서 설계 높이 555m에 가장 가까운 높이로 맞췄습니다.',
+    method:'크라운 확대는 두 버전 모두 같은 높이에서 잘랐습니다. 개정안의 최상단 네 단에서 아래 몸체까지 수직으로 이어지지 않는 셀은 0개입니다. 크라운 내부 설비와 스카이브리지는 축약했습니다.',
+    ref:'https://www.kpf.com/project/lotte-world-tower'},
+  {id:'PT-019',name:'독립문',type:'기념비적',revs:['v01','v02'],detail:'옥상 난간',metric:'정면 난간 관통 틈',values:['0곳','8곳'],
+    finding:'상단의 막힌 석재 덩어리를 네 모서리 기둥과 난간으로 바꾸고, 중앙 홍예의 열린 폭을 보존했습니다.',
+    method:'옥상 난간을 선택하면 상부만 볼 수 있습니다. 틈 8곳은 이 모델에서 앞뒤로 열린 구간 수입니다. 실제 난간살 수와는 구분하며, 같은 높이에서 잰 중앙 홍예의 관통 폭은 두 모델 모두 9칸입니다.',
+    ref:'https://sdmcc.co.kr/history/heritage.php?boardid=heritage&idx=1&mNum=2&mode=view&sNum=4'}
+];
+const el = id => document.getElementById(id);
+let view='whole';
+for(const c of cases) {
+  const a=document.createElement('a'); a.href='#'+c.id; a.textContent=c.name; document.querySelector('nav').append(a);
+  const row=el('rows').insertRow(); row.insertCell().append(a.cloneNode(true));
+  for(const value of [c.metric,...c.values]) row.insertCell().textContent=value;
+}
+function draw() {
+  const c=cases.find(item=>'#'+item.id===location.hash) || cases[0];
+  for(const a of document.querySelectorAll('nav a')) a.setAttribute('aria-current',String(a.hash==='#'+c.id));
+  el('caseTitle').textContent=c.name+' · '+c.type; el('finding').textContent=c.finding; el('method').textContent=c.method;
+  el('detail').textContent=c.detail;
+  for(const name of ['whole','detail']) el(name).setAttribute('aria-pressed',String(name===view));
+  for(const [i,side] of ['before','after'].entries()) {
+    const title=['기존 ','개정 '][i]+c.revs[i];
+    el(side+'Title').textContent=title;
+    const url='views/'+c.id+'-'+view+'-'+side+'.png'; el(side+'Link').href=url;
+    el(side).alt=c.name+' '+title+' '+(view==='detail'?c.detail:'전경'); el(side).src=url;
+  }
+  el('reference').href=c.ref;
+  const more=el('more'); more.hidden=false; more.removeAttribute('download');
+  if(c.id==='PT-017') {more.href='https://corearc.kr/pockettecture/studies/ecc-v03/comparison';more.textContent='전체 보행 단면 보기';}
+  else if(c.id==='PT-007') {more.href='../ddp-review/PT-007_DDP_v04-top.png';more.textContent='DDP 상부 보기';}
+  else {more.href='models/'+c.id+'_v02.glb';more.download=c.id+'_v02.glb';more.textContent='개정 GLB 다운로드';}
+}
+// The host serves compressed GLBs. Preserve the decoded model's filename.
+el('more').addEventListener('click',async event=>{
+  const link=event.currentTarget;
+  if(!link.download) return;
+  event.preventDefault();
+  const url=link.href,name=link.download;
+  try {
+    const res=await fetch(url); if(!res.ok) throw Error(res.status);
+    const tmp=URL.createObjectURL(await res.blob()),a=document.createElement('a'); a.href=tmp;a.download=name;a.click();
+    setTimeout(()=>URL.revokeObjectURL(tmp),60000);
+  } catch {location.href=url;}
+});
+for(const name of ['whole','detail']) el(name).onclick=()=>{view=name;draw();};
+addEventListener('hashchange',()=>{view='whole';draw();}); draw();
+</script></body></html>
