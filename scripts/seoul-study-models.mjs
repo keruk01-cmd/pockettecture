@@ -1,7 +1,7 @@
 // Hand-authored voxel studies. Coordinates are a design grid, not survey data.
 export const P={stone:'#d4c7ad',trim:'#eee4cd',dark:'#36545b',roof:'#587c78',glass:'#83bfc8',blue:'#427985',silver:'#b9c9cf',light:'#e1e9e7',grass:'#64866a',leaf:'#345e51',earth:'#9a8c73',paving:'#bec4b5',gold:'#d3aa60'};
 export class VoxelModel{
- constructor(id,name,english,pitch,description){Object.assign(this,{id,name,english,pitch,description});this.cells=new Map();}
+ constructor(id,name,english,pitch=1,description=''){Object.assign(this,{id,name,english,pitch,description});this.cells=new Map();}
  put(x,y,z,color,part='building'){this.cells.set(`${x},${y},${z}`,{x,y,z,color,part});}
  box(x0,y0,z0,x1,y1,z1,color,part='building'){for(let x=x0;x<=x1;x++)for(let y=y0;y<=y1;y++)for(let z=z0;z<=z1;z++)this.put(x,y,z,color,part);}
  cut(x0,y0,z0,x1,y1,z1){for(let x=x0;x<=x1;x++)for(let y=y0;y<=y1;y++)for(let z=z0;z<=z1;z++)this.cells.delete(`${x},${y},${z}`);}

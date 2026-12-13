@@ -97,6 +97,11 @@ function main(args) {
     }
   }
   if (runAt >= 0) execFileSync(process.execPath, generator, {stdio:'inherit'});
+  if (match[1] === 'buildings' && (major > 1 || minor >= 15)) {
+    for (const file of artifacts.filter(file => /\.glb$/i.test(file))) {
+      execFileSync(process.execPath, [path.join(root,'scripts/check-building-cubes.mjs'),'--one-meter',file], {stdio:'inherit'});
+    }
+  }
 
   const record = {
     modelId, revision, guide, guideDocument:currentPath, guideSha256:guideDigest,
