@@ -34,9 +34,14 @@ export function checkCubeFaces(scene,pitch,origin=[0,0,0]){
   assert.ok(count>0,'empty building');
   return count;
 }
-async function inspectFile(file,pitch){
+async function inspectFile(file,pitch,{oneMeter=false}={}){
   const buf=fs.readFileSync(file);
   const {scene,parser}=await new GLTFLoader().parseAsync(buf.buffer.slice(buf.byteOffset,buf.byteOffset+buf.byteLength),'');
+  if(oneMeter){
+    assert.equal(parser.json.extras?.units,'meters','건물 GLB 단위는 meters여야 합니다');
+    assert.equal(parser.json.extras?.voxelPitch,1,'건물 복셀 간격은 1 m여야 합니다');
+    return checkCubeFaces(scene,1);
+  }
   return checkCubeFaces(scene,Number(pitch??parser.json.extras?.voxelPitch));
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
@@ -50,5 +55,7 @@ if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
       }catch(error){(findings[error.message.split('\n')[0]]??=[]).push(entry.id);}
     }
     console.log(JSON.stringify(findings,null,2));
+  }else if(process.argv[2]==='--one-meter'){
+    console.log(await inspectFile(process.argv[3],1,{oneMeter:true}),'one-meter grid rectangles');
   }else console.log(await inspectFile(process.argv[2],process.argv[3]),'grid rectangles');
 }

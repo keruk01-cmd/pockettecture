@@ -5,7 +5,7 @@
   "guideDocument": "docs/PIXELATE_Design_Guide_v0.4.md",
   "guideSha256": "eaab018982a0b5c5586d4b33ca4bbbe5c554311223262ac69c14a76848a0b626",
   "memo": "docs/modeling/records/ENV-surface_v05.md",
-  "memoSha256": "b9fd7c99c3f931c528229273d32369dcc50ee2b74de8d9007323ec2262e61126",
+  "memoSha256": "6fdbff691680d093238f54437d098137fcfe7c4a7749b9ea918cbca73329f7c6",
   "artifacts": [
     {
       "file": "apps/web/src/cityLight.ts",

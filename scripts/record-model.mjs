@@ -78,9 +78,17 @@ async function main(args) {
   if (!match) throw Error('알 수 없는 제작 지침: ' + guide);
   if (match[1] === 'pixelate' && !modelId.startsWith('ENV-')) throw Error('PIXELATE 환경 모델은 ENV- ID를 사용하세요.');
   const currentPath = guidePaths[match[1]];
+  const output = memoPath.slice(0,-3) + '.model.json';
+  const prior = fs.existsSync(output) ? JSON.parse(textFile(output)) : null;
   const candidates = [currentPath, 'docs/modeling/archive/' + guide + '.md'];
+  // The Rhino and map branches used the same version numbers for different
+  // guides. Only a recorded digest can select the parallel historical copy.
+  if (prior && /^buildings@1\.1[345]$/.test(guide)) {
+    candidates.unshift('docs/modeling/archive/' + guide + '-rhino.md');
+  }
   const guideFile = candidates.find(file => {
     const absolute = path.join(root, file);
+    if (file.endsWith('-rhino.md') && sha256(textFile(absolute)) !== prior.guideSha256) return false;
     if (match[1] === 'pixelate') return fs.existsSync(absolute) && textFile(absolute).split('\n').some(line=>line.startsWith('> Version '+match[2]+' · '));
     return fs.existsSync(absolute) && textFile(absolute).split('\n').includes('제작 지침 버전: ' + guide);
   });
@@ -90,16 +98,22 @@ async function main(args) {
     const count = checkBuildingSources(memo, major > 1 || minor >= 12);
     if (sourcesOnly) { console.log('실물 자료 목록 확인 '+modelId+' '+revision+' ('+count+'장)'); return; }
   } else if (sourcesOnly) throw Error('실물 자료 검사는 건축물 메모에 적용합니다.');
-  const guideDigest = sha256(textFile(path.join(root, guideFile)));
-  const output = memoPath.slice(0,-3) + '.model.json';
-  if (fs.existsSync(output)) {
-    const prior = JSON.parse(textFile(output));
+  const guideText = textFile(path.join(root, guideFile));
+  const guideDigest = sha256(guideText);
+  if (prior) {
     if (prior.modelId !== modelId || prior.revision !== revision ||
         prior.guide !== guide || prior.guideSha256 !== guideDigest) {
       throw Error('기존 제작 기록과 다른 모델·개정·지침입니다. 새 개정의 메모를 사용하세요: ' + output);
     }
   }
   if (runAt >= 0) execFileSync(process.execPath, generator, {stdio:'inherit'});
+  const historicMapGrid = check && prior && major === 1 && minor >= 15 && minor < 18 &&
+    !guideText.includes('--one-meter');
+  if (match[1] === 'buildings' && (major > 1 || minor >= 15) && !historicMapGrid) {
+    for (const file of artifacts.filter(file => /\.glb$/i.test(file))) {
+      execFileSync(process.execPath, [path.join(root,'scripts/check-building-cubes.mjs'),'--one-meter',file], {stdio:'inherit'});
+    }
+  }
 
   if (match[1]==='buildings' && (major>1 || minor>=13)) {
     const {inspectSupports}=await import('./inspect-seoul-supports.mjs');

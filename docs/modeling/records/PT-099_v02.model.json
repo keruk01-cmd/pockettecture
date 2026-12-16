@@ -1,0 +1,19 @@
+{
+  "modelId": "PT-099",
+  "revision": "v02",
+  "guide": "buildings@1.15",
+  "guideDocument": "docs/modeling/buildings.md",
+  "guideSha256": "41bf9f6804c2e58dab25cb87781a27ad2ab94095d92a3deed3289261b0906c91",
+  "memo": "docs/modeling/records/PT-099_v02.md",
+  "memoSha256": "50b19c4d0799c4c53c6cc176494c245d4eea5f3863194ff10913434b40ba67ba",
+  "artifacts": [
+    {
+      "file": "apps/web/public/studies/model-rules/models/PT-099_v02.glb",
+      "sha256": "18e0ac49241bf5efe56acd804022577f632c9ebaaf8d7bef54e732f25b1b5b75"
+    },
+    {
+      "file": "scripts/seoul-maru.mjs",
+      "sha256": "14a0320ceac86df8dc3542206c4da603675421c17fbdacc7682f8607c10c88c6"
+    }
+  ]
+}

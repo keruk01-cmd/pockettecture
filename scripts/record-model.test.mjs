@@ -10,6 +10,15 @@ import {createHash} from 'node:crypto';
 const cli = fileURLToPath(new URL('./record-model.mjs', import.meta.url));
 const call = (...args) => spawnSync(process.execPath, [cli, ...args], {encoding:'utf8'});
 
+test('records from both 1.15 guide histories resolve by the original digest', () => {
+  for (const id of ['PT-016_v03','PT-099_v02']) {
+    const record = JSON.parse(fs.readFileSync('docs/modeling/records/'+id+'.model.json','utf8'));
+    assert.equal(record.guide,'buildings@1.15');
+    const result = call('--check',record.memo,...record.artifacts.map(item=>item.file));
+    assert.equal(result.status,0,result.stderr);
+  }
+});
+
 test('generation pins the selected guide and output and detects a later edit', t => {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(),'model-record-'));
   t.after(() => fs.rmSync(dir,{recursive:true,force:true}));
