@@ -1,0 +1,19 @@
+{
+  "modelId": "ENV-grove",
+  "revision": "v03",
+  "guide": "pixelate@0.6",
+  "guideDocument": "docs/PIXELATE_Design_Guide_v0.4.md",
+  "guideSha256": "b5da44ed9a5f0ea3828d6f8ea7007e947fa1bfee90caee07bd565d4127c19276",
+  "memo": "docs/modeling/records/ENV-grove_v03.md",
+  "memoSha256": "409fe20059ce8fd3d30be85a68a15d771ebfb4e4df5e7cecd48ac522dbd1a31a",
+  "artifacts": [
+    {
+      "file": "apps/web/src/grove.ts",
+      "sha256": "83aec9e5f8421f503643c4f55424514cc09d5b35fc1743e9b610a2c3172e7136"
+    },
+    {
+      "file": "apps/web/src/Forest.ts",
+      "sha256": "1ccf6a1a54236c0a85b0d8723a015d4452dd8e3ab75fc0b69ef17abec8d0999f"
+    }
+  ]
+}

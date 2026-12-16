@@ -166,14 +166,14 @@
   },
   {
     "id": "PT-016",
-    "name": "성수문화복지회관(성수아트홀)",
+    "name": "성동구립성수도서관 · 성수문화복지회관(성수아트홀)",
     "district": "성동구",
-    "filename": "PT-016_SeoulAsset016_v01",
-    "longitude": 127.046968,
-    "latitude": 37.5454176,
-    "source": "https://www.openstreetmap.org/node/13805210174",
-    "matchedName": "성수아트홀",
-    "coordinateNote": "시설 대표점 기반 배치 시안 · 보행 수집 지점 현장 검증 전"
+    "filename": "PT-016_SeongsuLibrary_v03",
+    "longitude": 127.04704775,
+    "latitude": 37.54536401,
+    "source": "https://www.aurum.re.kr/Bits/BuildingDoc.aspx?mm=4&num=2543&ss=1",
+    "matchedName": "성동구립성수도서관 · 성수문화복지회관(성수아트홀)",
+    "coordinateNote": "성동구 뚝섬로1길 43"
   },
   {
     "id": "PT-017",
@@ -221,14 +221,14 @@
   },
   {
     "id": "PT-021",
-    "name": "문화비축기지 T6",
+    "name": "문화비축기지 · T1–T6",
     "district": "마포구",
-    "filename": "PT-021_SeoulAsset021_v01",
-    "longitude": 126.8941629,
-    "latitude": 37.5710335,
-    "source": "https://www.openstreetmap.org/way/690412540",
-    "matchedName": "문화비축기지",
-    "coordinateNote": "시설 대표점 기반 배치 시안 · 보행 수집 지점 현장 검증 전"
+    "filename": "PT-021_OilTankPark_v03",
+    "longitude": 126.89423666,
+    "latitude": 37.57107561,
+    "source": "https://parks.seoul.go.kr/content.do?key=2604300014",
+    "matchedName": "문화비축기지 · T1–T6",
+    "coordinateNote": "마포구 증산로 87"
   },
   {
     "id": "PT-022",
@@ -1363,14 +1363,14 @@
   },
   {
     "id": "PT-125",
-    "longitude": 126.9805034,
-    "latitude": 37.5620656,
-    "matchedName": "한국은행 화폐박물관",
-    "source": "https://www.openstreetmap.org/way/348489095",
-    "coordinateNote": "OSM 시설 대표점",
-    "name": "한국은행 화폐박물관 본관",
+    "longitude": 126.9805234,
+    "latitude": 37.5620979,
+    "matchedName": "한국은행 화폐박물관 · 옛 본관",
+    "source": "https://www.valley.town/space/%40kindknight/articles/69d084d1db7d53aeed3efed8",
+    "coordinateNote": "중구 남대문로 39",
+    "name": "한국은행 화폐박물관 · 옛 본관",
     "district": "중구",
-    "filename": "PT-125_SeoulAsset125_v01"
+    "filename": "PT-125_BokMuseum_v02"
   },
   {
     "id": "PT-126",
@@ -1787,14 +1787,14 @@
   },
   {
     "id": "PT-164",
-    "latitude": 37.5312274,
-    "longitude": 126.9171633,
-    "matchedName": "국회도서관",
-    "source": "https://www.openstreetmap.org/way/682332397",
-    "coordinateNote": "OSM 시설 또는 단지 대표점",
+    "latitude": 37.53123456,
+    "longitude": 126.91701419,
+    "matchedName": "국회도서관 본관",
+    "source": "https://vop.co.kr/A00001191331.html",
+    "coordinateNote": "영등포구 의사당대로 1",
     "name": "국회도서관 본관",
     "district": "영등포구",
-    "filename": "PT-164_SeoulAsset164_v01"
+    "filename": "PT-164_AssemblyLibrary_v02"
   },
   {
     "id": "PT-165",
@@ -1811,23 +1811,23 @@
     "id": "PT-166",
     "latitude": 37.5528577,
     "longitude": 126.9999139,
-    "matchedName": "국립극장",
-    "source": "https://www.openstreetmap.org/way/486317493",
-    "coordinateNote": "OSM 시설 또는 단지 대표점",
+    "matchedName": "국립극장 해오름극장",
+    "source": "https://www.ntok.go.kr/ntok/cm/cntnts/cntntsView.do?cntntsId=2541&mi=21226",
+    "coordinateNote": "중구 장충단로 59",
     "name": "국립극장 해오름극장",
     "district": "중구",
-    "filename": "PT-166_SeoulAsset166_v01"
+    "filename": "PT-166_Haeoreum_v02"
   },
   {
     "id": "PT-167",
-    "latitude": 37.5639768,
-    "longitude": 126.9841424,
+    "latitude": 37.56400856,
+    "longitude": 126.98421277,
     "matchedName": "명동예술극장",
-    "source": "https://www.openstreetmap.org/way/355626334",
-    "coordinateNote": "OSM 시설 또는 단지 대표점",
+    "source": "https://www.ntck.or.kr/ko/information/facilities",
+    "coordinateNote": "중구 명동길 35",
     "name": "명동예술극장",
     "district": "중구",
-    "filename": "PT-167_SeoulAsset167_v01"
+    "filename": "PT-167_MyeongdongTheatre_v02"
   },
   {
     "id": "PT-168",
@@ -1864,14 +1864,14 @@
   },
   {
     "id": "PT-171",
-    "latitude": 37.5246641,
-    "longitude": 126.9167511,
-    "matchedName": "KBS 본관",
-    "source": "https://www.openstreetmap.org/way/366369502",
-    "coordinateNote": "OSM 시설 대표점",
-    "name": "KBS 본관",
+    "latitude": 37.52480864,
+    "longitude": 126.91704733,
+    "matchedName": "KBS 여의도 본관",
+    "source": "https://www.konest.com/contents/spot_mise_detail.html?id=17092",
+    "coordinateNote": "영등포구 여의공원로 13",
+    "name": "KBS 여의도 본관",
     "district": "영등포구",
-    "filename": "PT-171_SeoulAsset171_v01"
+    "filename": "PT-171_KbsMain_v02"
   },
   {
     "id": "PT-172",
@@ -2157,7 +2157,8 @@
     "coordinateNote": "OSM 시설 대표점",
     "name": "문화비축기지 T2 야외무대",
     "district": "마포구",
-    "filename": "PT-197_SeoulAsset197_v01"
+    "filename": "PT-197_SeoulAsset197_v01",
+    "siteModelId": "PT-021"
   },
   {
     "id": "PT-198",
@@ -2222,7 +2223,8 @@
     "coordinateNote": "T1 시설 안내에 등록된 대표 좌표 · 실제 탱크 중심 추가 확인 필요",
     "name": "문화비축기지 T1 파빌리온",
     "district": "마포구",
-    "filename": "PT-203_SeoulAsset203_v01"
+    "filename": "PT-203_SeoulAsset203_v01",
+    "siteModelId": "PT-021"
   },
   {
     "id": "PT-204",
@@ -2276,7 +2278,8 @@
     "coordinateNote": "문화비축기지 단지 대표점 · T4 개별 중심 추가 확인 필요",
     "name": "문화비축기지 T4 복합문화공간",
     "district": "마포구",
-    "filename": "PT-208_SeoulAsset208_v01"
+    "filename": "PT-208_SeoulAsset208_v01",
+    "siteModelId": "PT-021"
   },
   {
     "id": "PT-209",
@@ -2620,7 +2623,7 @@
   },
   {
     "id": "PT-519",
-    "latitude": 37.48510,
+    "latitude": 37.4851,
     "longitude": 127.10469,
     "matchedName": "수서 (SRT)",
     "source": "https://www.openstreetmap.org/node/7637880030",
@@ -2628,5 +2631,324 @@
     "name": "수서역 SRT 역사",
     "district": "강남구",
     "filename": "PT-519_SeoulAsset519_v01"
+  },
+  {
+    "id": "PT-543",
+    "name": "젠틀몬스터 사옥 · 하우스 노웨어 서울",
+    "filename": "PT-543_HausNowhere_v02",
+    "district": "성동구",
+    "latitude": 37.53809927,
+    "longitude": 127.05904357,
+    "matchedName": "젠틀몬스터 사옥 · 하우스 노웨어 서울",
+    "source": "https://www.thesystemlab.com/work/haus-nowhere-seoul",
+    "coordinateNote": "성동구 뚝섬로 433"
+  },
+  {
+    "id": "PT-544",
+    "name": "디올 성수",
+    "filename": "PT-544_DiorSeongsu_v01",
+    "district": "성동구",
+    "latitude": 37.54386439,
+    "longitude": 127.05218182,
+    "matchedName": "디올 성수",
+    "source": "https://www.dior.com/ko_kr/fashion/news-savoir-faire/folder-news-and-events/korea-seongsu",
+    "coordinateNote": "성동구 연무장5길 7"
+  },
+  {
+    "id": "PT-545",
+    "name": "크래프톤 성수 신사옥 · 설계안",
+    "filename": "PT-545_KraftonSeongsu_v02",
+    "district": "성동구",
+    "latitude": 37.5400186,
+    "longitude": 127.05290895,
+    "matchedName": "크래프톤 성수 신사옥 · 설계안",
+    "source": "https://davidchipperfield.com/projects/k-project",
+    "coordinateNote": "성동구 뚝섬로 377 옛 이마트 부지"
+  },
+  {
+    "id": "PT-546",
+    "name": "JKND 성수 사옥",
+    "filename": "PT-546_JKND_v02",
+    "district": "성동구",
+    "latitude": 37.5432593,
+    "longitude": 127.0617054,
+    "matchedName": "JKND 성수 사옥",
+    "source": "https://masilground.com/4081",
+    "coordinateNote": "성동구 아차산로 159"
+  },
+  {
+    "id": "PT-547",
+    "name": "더블유미션 사옥",
+    "filename": "PT-547_WMission_v01",
+    "district": "성동구",
+    "latitude": 37.54243052,
+    "longitude": 127.04663176,
+    "matchedName": "더블유미션 사옥",
+    "source": "https://www.archdaily.com/1017709/w-mission-headquarters-behet-bondzio-lin-architekten",
+    "coordinateNote": "성동구 뚝섬로1길 14"
+  },
+  {
+    "id": "PT-548",
+    "name": "클리오 사옥",
+    "filename": "PT-548_Clio_v02",
+    "district": "성동구",
+    "latitude": 37.54347722,
+    "longitude": 127.04499393,
+    "matchedName": "클리오 사옥",
+    "source": "https://kiramonthly.com/788",
+    "coordinateNote": "성동구 왕십리로 66"
+  },
+  {
+    "id": "PT-265",
+    "name": "아크로 서울포레스트 · 서울숲 디타워",
+    "filename": "PT-265_AcroSeoulForest_v04",
+    "district": "성동구",
+    "latitude": 37.54443721,
+    "longitude": 127.04384823,
+    "matchedName": "아크로 서울포레스트 · 서울숲 디타워",
+    "source": "https://junglim.com/acro-seoul-forest/",
+    "coordinateNote": "성동구 왕십리로 83-21"
+  },
+  {
+    "id": "PT-550",
+    "name": "삼성동 하나은행 · PLACE1",
+    "filename": "PT-550_PlaceOne_v01",
+    "district": "강남구",
+    "latitude": 37.51094813,
+    "longitude": 127.06483243,
+    "matchedName": "삼성동 하나은행 · PLACE1",
+    "source": "https://www.seoul.go.kr/story/architecture/2021/m_stroll_03.html",
+    "coordinateNote": "강남구 영동대로96길 26"
+  },
+  {
+    "id": "PT-551",
+    "name": "더한섬하우스 서울",
+    "filename": "PT-551_HandsomeHaus_v01",
+    "district": "강남구",
+    "latitude": 37.50028777,
+    "longitude": 127.06422271,
+    "matchedName": "더한섬하우스 서울",
+    "source": "https://www.mt.co.kr/living/2026/02/05/2026020508414462783",
+    "coordinateNote": "강남구 도곡로 529"
+  },
+  {
+    "id": "PT-552",
+    "name": "서울영화센터 · 서울시네마테크",
+    "filename": "PT-552_SeoulFilmCenter_v01",
+    "district": "중구",
+    "latitude": 37.56420397,
+    "longitude": 126.99213127,
+    "matchedName": "서울영화센터 · 서울시네마테크",
+    "source": "https://mediahub.seoul.go.kr/archives/2016347",
+    "coordinateNote": "중구 마른내로 38"
+  },
+  {
+    "id": "PT-554",
+    "name": "원불교 원남교당",
+    "filename": "PT-554_Wonnam_v01",
+    "district": "종로구",
+    "latitude": 37.57647218,
+    "longitude": 126.99881361,
+    "matchedName": "원불교 원남교당",
+    "source": "https://www.spacem.org/eng/project/project_view.html?base_seq=MjkxMw%3D%3D",
+    "coordinateNote": "종로구 창경궁로22길 23"
+  },
+  {
+    "id": "PT-556",
+    "name": "뚝섬자벌레",
+    "filename": "PT-556_Jabeolle_v01",
+    "district": "광진구",
+    "latitude": 37.52994462,
+    "longitude": 127.06530254,
+    "matchedName": "뚝섬자벌레",
+    "source": "https://hangang.seoul.go.kr/www/contents/798.do?mid=990",
+    "coordinateNote": "광진구 강변북로 2202"
+  },
+  {
+    "id": "PT-559",
+    "name": "국회소통관",
+    "filename": "PT-559_AssemblyCommunication_v01",
+    "district": "영등포구",
+    "latitude": 37.53046059,
+    "longitude": 126.91323858,
+    "matchedName": "국회소통관",
+    "source": "https://www.haeahn.com/ko/project/detail.do?prjctSeq=2670",
+    "coordinateNote": "영등포구 의사당대로 1"
+  },
+  {
+    "id": "PT-560",
+    "name": "안중근의사기념관",
+    "filename": "PT-560_AhnMemorial_v01",
+    "district": "중구",
+    "latitude": 37.55348074,
+    "longitude": 126.98039889,
+    "matchedName": "안중근의사기념관",
+    "source": "https://www.archdaily.com/335043/ahn-jung-geun-memorial-hall-d-percent-c2-percent-b7lim-architects",
+    "coordinateNote": "중구 소월로 91"
+  },
+  {
+    "id": "PT-561",
+    "name": "밀레니엄 힐튼 서울(구) · 폐관 전",
+    "filename": "PT-561_MillenniumHilton_v01",
+    "district": "중구",
+    "latitude": 37.55545505,
+    "longitude": 126.97550007,
+    "matchedName": "밀레니엄 힐튼 서울(구) · 폐관 전",
+    "source": "https://vmspace.com/news/news_view.html?base_seq=Mjk0Nw%3D%3D",
+    "coordinateNote": "중구 소월로 50"
+  },
+  {
+    "id": "PT-564",
+    "name": "그래픽 이태원",
+    "filename": "PT-564_GraphicBookstore_v01",
+    "district": "용산구",
+    "latitude": 37.54093128,
+    "longitude": 126.99358431,
+    "matchedName": "그래픽 이태원",
+    "source": "https://news.nate.com/view/20220407n01085",
+    "coordinateNote": "용산구 회나무로39길 33"
+  },
+  {
+    "id": "PT-567",
+    "name": "핸즈코퍼레이션 한남동 사옥",
+    "filename": "PT-567_HandsHannam_v01",
+    "district": "용산구",
+    "latitude": 37.537709,
+    "longitude": 127.0049748,
+    "matchedName": "핸즈코퍼레이션 한남동 사옥",
+    "source": "https://www.archdaily.com/610002/hannam-dong-hands-corporation-headquarters-the_system-lab",
+    "coordinateNote": "용산구 한남동 · 설계 자료 위치"
+  },
+  {
+    "id": "PT-568",
+    "name": "로우클래식 미래빌딩",
+    "filename": "PT-568_LowClassicMirae_v01",
+    "district": "중구",
+    "latitude": 37.55495067,
+    "longitude": 127.00873693,
+    "matchedName": "로우클래식 미래빌딩",
+    "source": "https://www.ktnews.com/news/articleView.html?idxno=143985&replyAll=&reply_sc_order_by=C",
+    "coordinateNote": "중구 동호로15길 43"
+  },
+  {
+    "id": "PT-549",
+    "name": "코엑스 전시컨벤션센터",
+    "filename": "PT-549_Coex_v01",
+    "district": "강남구",
+    "latitude": 37.51182418,
+    "longitude": 127.05915859,
+    "matchedName": "코엑스 전시컨벤션센터",
+    "source": "https://www.icr2027.org/2027/pages/venue.vm",
+    "coordinateNote": "강남구 영동대로 513"
+  },
+  {
+    "id": "PT-553",
+    "name": "반얀트리 클럽 앤 스파 서울",
+    "filename": "PT-553_BanyanSeoul_v01",
+    "district": "중구",
+    "latitude": 37.55069828,
+    "longitude": 127.00118824,
+    "matchedName": "반얀트리 클럽 앤 스파 서울",
+    "source": "https://www.goody25.com/mind9869423",
+    "coordinateNote": "중구 장충단로 60"
+  },
+  {
+    "id": "PT-555",
+    "name": "노원교보타워 · 교보생명 상계동 사옥",
+    "filename": "PT-555_NowonKyobo_v01",
+    "district": "노원구",
+    "latitude": 37.65442138,
+    "longitude": 127.05977583,
+    "matchedName": "노원교보타워 · 교보생명 상계동 사옥",
+    "source": "https://www.aurum.re.kr/Bits/BuildingDoc.aspx?num=185&page=1&tb=A",
+    "coordinateNote": "노원구 노해로 467"
+  },
+  {
+    "id": "PT-558",
+    "name": "대법원 서초 청사",
+    "filename": "PT-558_SupremeCourt_v01",
+    "district": "서초구",
+    "latitude": 37.49275468,
+    "longitude": 127.00514508,
+    "matchedName": "대법원 서초 청사",
+    "source": "https://en.fnnews.com/news/202510271057291372",
+    "coordinateNote": "서초구 서초대로 219"
+  },
+  {
+    "id": "PT-504",
+    "name": "세빛섬 · 가빛섬·채빛섬·솔빛섬",
+    "filename": "PT-504_SomeSevit_v02",
+    "district": "서초구",
+    "latitude": 37.51233177,
+    "longitude": 126.99588852,
+    "matchedName": "세빛섬 · 가빛섬·채빛섬·솔빛섬",
+    "source": "https://www.newdaily.co.kr/site/data/html/2011/06/30/2011063000108.html",
+    "coordinateNote": "서초구 올림픽대로 2085-14"
+  },
+  {
+    "id": "PT-563",
+    "name": "서울역 · 신역사",
+    "filename": "PT-563_SeoulStation_v01",
+    "district": "중구",
+    "latitude": 37.55406889,
+    "longitude": 126.97070335,
+    "matchedName": "서울역 · 신역사",
+    "source": "https://ameblo.jp/kupo0925/entry-12948878351.html",
+    "coordinateNote": "중구 한강대로 405"
+  },
+  {
+    "id": "PT-565",
+    "name": "우영미 이태원 플래그십",
+    "filename": "PT-565_Wooyoungmi_v01",
+    "district": "용산구",
+    "latitude": 37.53568569,
+    "longitude": 126.99424665,
+    "matchedName": "우영미 이태원 플래그십",
+    "source": "https://www.wallpaper.com/architecture/wooyoungmi-seoul-flagship-store-korea",
+    "coordinateNote": "용산구 이태원로27길 34-1"
+  },
+  {
+    "id": "PT-569",
+    "name": "서울스퀘어",
+    "filename": "PT-569_SeoulSquare_v01",
+    "district": "중구",
+    "latitude": 37.55546164,
+    "longitude": 126.97373472,
+    "matchedName": "서울스퀘어",
+    "source": "https://v.daum.net/v/20160702070905762?s=print_news",
+    "coordinateNote": "중구 한강대로 416"
+  },
+  {
+    "id": "PT-557",
+    "name": "서리풀 보이는 수장고 · 공모 당선안",
+    "filename": "PT-557_SeoripulStorage_v01",
+    "district": "서초구",
+    "latitude": 37.49157824,
+    "longitude": 127.00356947,
+    "matchedName": "서리풀 보이는 수장고 · 공모 당선안",
+    "source": "https://www.archdaily.com/1012878/herzog-and-de-meuron-win-competition-for-seoripul-an-open-art-storage-facility-in-seoul-south-korea",
+    "coordinateNote": "서초구 서초동 산170-15 · 공모안 부지"
+  },
+  {
+    "id": "PT-562",
+    "name": "피크닉 · 회현동 본관과 별관",
+    "filename": "PT-562_Piknic_v01",
+    "district": "중구",
+    "latitude": 37.55694738,
+    "longitude": 126.97812881,
+    "matchedName": "피크닉 · 회현동 본관과 별관",
+    "source": "https://monthlyart.com/%ED%9A%8C%ED%98%84%EB%8F%99%EC%97%90-%ED%94%BC%ED%81%AC%EB%8B%89piknic%EA%B0%88%EA%B9%8C-%EC%8B%A0%EC%83%9D-%EB%B3%B5%ED%95%A9%EB%AC%B8%ED%99%94%EA%B3%B5%EA%B0%84-%ED%94%BC%ED%81%AC%EB%8B%89/",
+    "coordinateNote": "중구 퇴계로6가길 30"
+  },
+  {
+    "id": "PT-566",
+    "name": "이슬람교 서울중앙성원",
+    "filename": "PT-566_CentralMosque_v01",
+    "district": "용산구",
+    "latitude": 37.53340087,
+    "longitude": 126.9975788,
+    "matchedName": "이슬람교 서울중앙성원",
+    "source": "https://archive.much.go.kr/data/01/folderView.do?idnbr=2016038572&jobdirSeq=595",
+    "coordinateNote": "용산구 우사단로10길 39"
   }
 ]

@@ -2,8 +2,8 @@ import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {trafficColor,trafficScale,trafficLife,TRAFFIC_TRANSITION_SECONDS,CAR_COLORS,BUS_COLORS,voxelTrafficMaterial} from './trafficAppearance.ts';
 import {vehicleGeometry} from './cityLifeModels.ts';
-test('cars halve their former scale, use eight colors, and bus fleet stays mostly green/blue',()=>{
- assert.equal(trafficScale('car'),.7/2);assert.equal(trafficScale('bus'),.7);
+test('cars retain their larger street scale, use eight colors, and bus fleet stays mostly green/blue',()=>{
+ assert.equal(trafficScale('car'),.84);assert.equal(trafficScale('bus'),.7);
  assert.equal(new Set(Array.from({length:8},(_,i)=>trafficColor('car',i,0))).size,8);
  const all=new Set();for(let seed=0;seed<20;seed++){const colors=Array.from({length:4},(_,i)=>trafficColor('bus',i,seed));assert.equal(colors.filter(c=>BUS_COLORS.slice(0,2).includes(c)).length,3);colors.forEach(c=>all.add(c));}assert.equal(all.size,4);
 });

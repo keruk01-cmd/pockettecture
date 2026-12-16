@@ -595,29 +595,45 @@
     "id": "PT-016",
     "number": 16,
     "district": "성동구",
-    "name": "성수문화복지회관(성수아트홀)",
-    "brief": "회관 외형에 공연장과 가로 출입구의 위치를 표시한다.",
-    "english": "SeoulAsset016",
-    "description": "회관 외형에 공연장과 가로 출입구의 위치를 표시한다.",
-    "filename": "PT-016_SeoulAsset016_v01",
-    "voxels": 28637,
-    "triangles": 19984,
-    "voxelMeters": 2,
+    "name": "성동구립성수도서관 · 성수문화복지회관(성수아트홀)",
+    "brief": "네 모서리를 돌아 높이가 바뀌는 흰 외부 통로와 그 위의 수직 핀 유리층",
+    "english": "SeongsuLibrary",
+    "description": "네 모서리를 돌아 높이가 바뀌는 흰 외부 통로와 그 위의 수직 핀 유리층",
+    "filename": "PT-016_SeongsuLibrary_v03",
+    "voxels": 39843,
+    "triangles": 3156,
+    "voxelMeters": 0.95,
     "dimensions": [
-      114,
-      62,
-      86
+      42.75,
+      38.949999999999996,
+      37.05
     ],
     "palette": [
       "#9a8c73",
       "#bec4b5",
-      "#aa624c",
-      "#427985",
-      "#eee4cd",
-      "#e1e9e7",
-      "#4d5554"
+      "#bcb9af",
+      "#819da5",
+      "#526c77",
+      "#d2d6d1",
+      "#e0ded4"
     ],
-    "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요"
+    "reviewStatus": "실물·설계 도판 대조 완료",
+    "revision": 3,
+    "massConcept": "네 모서리를 돌아 높이가 바뀌는 흰 외부 통로와 그 위의 수직 핀 유리층",
+    "concept": "네 모서리를 돌아 높이가 바뀌는 흰 외부 통로와 그 위의 수직 핀 유리층",
+    "batch": "2026-12-seongsu",
+    "referenceStatus": "제작 메모에 시점별 관찰 기록",
+    "sources": [
+      "https://www.aurum.re.kr/Bits/BuildingDoc.aspx?mm=4&num=2543&ss=1"
+    ],
+    "views": [
+      "PT-016_SeongsuLibrary_v03-rear.png",
+      "PT-016_SeongsuLibrary_v03-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
   },
   {
     "id": "PT-017",
@@ -751,30 +767,56 @@
     "id": "PT-021",
     "number": 21,
     "district": "마포구",
-    "name": "문화비축기지 T6",
-    "brief": "원통형 문화동과 출입부를 모델링한다.",
-    "english": "SeoulAsset021",
-    "description": "원통형 문화동과 출입부를 모델링한다.",
-    "filename": "PT-021_SeoulAsset021_v01",
-    "voxels": 14981,
-    "triangles": 23776,
-    "voxelMeters": 2,
+    "name": "문화비축기지 · T1–T6",
+    "brief": "문화마당을 감싼 유리 파빌리온, 열린 공연장, 보존·전시 탱크와 가운데가 열린 T6",
+    "english": "OilTankPark",
+    "description": "문화마당을 감싼 유리 파빌리온, 열린 공연장, 보존·전시 탱크와 가운데가 열린 T6",
+    "filename": "PT-021_OilTankPark_v03",
+    "voxels": 28238,
+    "triangles": 3462,
+    "voxelMeters": 4,
     "dimensions": [
-      102,
-      44,
-      98
+      308,
+      64,
+      268
     ],
     "palette": [
       "#9a8c73",
       "#bec4b5",
-      "#d4c7ad",
-      "#b4b6ac",
-      "#4d5554",
-      "#eee4cd"
+      "#d4c9b5",
+      "#849473",
+      "#b6b2ab",
+      "#9d765d",
+      "#926f58",
+      "#acc4c1",
+      "#a6b2b3",
+      "#7f9fa7",
+      "#a77d61",
+      "#a68164",
+      "#a48a69",
+      "#786953",
+      "#345e51",
+      "#64866a"
     ],
-    "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
+    "reviewStatus": "실물·설계 도판 대조 완료",
     "catalogNumber": 141,
-    "buildingId": "BLD-0288"
+    "buildingId": "BLD-0288",
+    "revision": 3,
+    "massConcept": "문화마당을 감싼 유리 파빌리온, 열린 공연장, 보존·전시 탱크와 가운데가 열린 T6",
+    "concept": "문화마당을 감싼 유리 파빌리온, 열린 공연장, 보존·전시 탱크와 가운데가 열린 T6",
+    "batch": "2026-12-requested",
+    "referenceStatus": "제작 메모에 시점별 관찰 기록",
+    "sources": [
+      "https://parks.seoul.go.kr/content.do?key=2604300014"
+    ],
+    "views": [
+      "PT-021_OilTankPark_v03-rear.png",
+      "PT-021_OilTankPark_v03-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
   },
   {
     "id": "PT-022",
@@ -4294,47 +4336,51 @@
   },
   {
     "id": "PT-125",
-    "name": "한국은행 화폐박물관 본관",
-    "english": "PT-125",
+    "name": "한국은행 화폐박물관 · 옛 본관",
+    "english": "BokMuseum",
     "district": "중구",
-    "description": "석조 르네상스 본관 · 대칭 날개 · 양끝 둥근 지붕",
-    "brief": "석조 르네상스 본관 · 대칭 날개 · 양끝 둥근 지붕",
-    "massConcept": "석조 르네상스 본관 · 대칭 날개 · 양끝 둥근 지붕",
-    "filename": "PT-125_SeoulAsset125_v01",
-    "revision": 1,
-    "batch": "2026-12-b03",
+    "description": "화강석 날개 끝의 작은 지붕과 중앙 현관 열주, 돌출된 처마와 짧은 석조 계단",
+    "brief": "화강석 날개 끝의 작은 지붕과 중앙 현관 열주, 돌출된 처마와 짧은 석조 계단",
+    "massConcept": "화강석 날개 끝의 작은 지붕과 중앙 현관 열주, 돌출된 처마와 짧은 석조 계단",
+    "filename": "PT-125_BokMuseum_v02",
+    "revision": 2,
+    "batch": "2026-12-requested",
     "catalogNumber": 42,
-    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
-    "referenceStatus": "공개 시설 자료 참고",
+    "reviewStatus": "실물·설계 도판 대조 완료",
+    "referenceStatus": "제작 메모에 시점별 관찰 기록",
     "sources": [
-      "https://ko.wikipedia.org/wiki/%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%ED%99%94%ED%8F%90%EB%B0%95%EB%AC%BC%EA%B4%80"
+      "https://www.valley.town/space/%40kindknight/articles/69d084d1db7d53aeed3efed8"
     ],
-    "voxels": 64490,
-    "triangles": 39664,
-    "voxelMeters": 1.25,
+    "voxels": 17840,
+    "triangles": 1126,
+    "voxelMeters": 1.4,
     "dimensions": [
-      106.25,
-      41.25,
-      71.25
+      68.6,
+      33.599999999999994,
+      49
     ],
     "palette": [
       "#9a8c73",
       "#bec4b5",
-      "#cec7b5",
-      "#83aab1",
-      "#48565b",
-      "#536e6c",
-      "#e3e1d5"
+      "#e3dfd0",
+      "#657f88",
+      "#c7c3b7",
+      "#526e77",
+      "#78847a",
+      "#85908a",
+      "#a6b2b3",
+      "#b6b2ab"
     ],
     "views": [
-      "PT-125_SeoulAsset125_v01-rear.png",
-      "PT-125_SeoulAsset125_v01-top.png"
+      "PT-125_BokMuseum_v02-rear.png",
+      "PT-125_BokMuseum_v02-top.png"
     ],
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
     ],
-    "buildingId": "BLD-0058"
+    "buildingId": "BLD-0058",
+    "concept": "화강석 날개 끝의 작은 지붕과 중앙 현관 열주, 돌출된 처마와 짧은 석조 계단"
   },
   {
     "id": "PT-126",
@@ -6008,45 +6054,47 @@
   {
     "id": "PT-164",
     "name": "국회도서관 본관",
-    "english": "PT-164",
+    "english": "AssemblyLibrary",
     "district": "영등포구",
-    "description": "넓은 도서관 본관 · 깊은 열주형 정면 · 중앙 출입 계단",
-    "brief": "넓은 도서관 본관 · 깊은 열주형 정면 · 중앙 출입 계단",
-    "massConcept": "넓은 도서관 본관 · 깊은 열주형 정면 · 중앙 출입 계단",
-    "filename": "PT-164_SeoulAsset164_v01",
-    "revision": 1,
-    "batch": "2026-12-b03",
+    "description": "넓은 전면 계단과 높은 흰 열주, 중앙홀 위가 뚫린 사각 지붕",
+    "brief": "넓은 전면 계단과 높은 흰 열주, 중앙홀 위가 뚫린 사각 지붕",
+    "massConcept": "넓은 전면 계단과 높은 흰 열주, 중앙홀 위가 뚫린 사각 지붕",
+    "filename": "PT-164_AssemblyLibrary_v02",
+    "revision": 2,
+    "batch": "2026-12-requested",
     "catalogNumber": 99,
-    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
-    "referenceStatus": "공개 시설 자료 참고",
+    "reviewStatus": "실물·설계 도판 대조 완료",
+    "referenceStatus": "제작 메모에 시점별 관찰 기록",
     "sources": [
-      "https://ko.wikipedia.org/wiki/%EA%B5%AD%ED%9A%8C%EB%8F%84%EC%84%9C%EA%B4%80"
+      "https://vop.co.kr/A00001191331.html"
     ],
-    "voxels": 99684,
-    "triangles": 57768,
-    "voxelMeters": 1.25,
+    "voxels": 33860,
+    "triangles": 812,
+    "voxelMeters": 2,
     "dimensions": [
-      108.75,
-      42.5,
-      78.75
+      110,
+      48,
+      102
     ],
     "palette": [
       "#9a8c73",
       "#bec4b5",
-      "#cec7b5",
-      "#83aab1",
-      "#e3e1d5",
-      "#3c494d"
+      "#c7c3b7",
+      "#7f9fa7",
+      "#526e77",
+      "#e3dfd0",
+      "#b6b2ab"
     ],
     "views": [
-      "PT-164_SeoulAsset164_v01-rear.png",
-      "PT-164_SeoulAsset164_v01-top.png"
+      "PT-164_AssemblyLibrary_v02-rear.png",
+      "PT-164_AssemblyLibrary_v02-top.png"
     ],
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
     ],
-    "buildingId": "BLD-0379"
+    "buildingId": "BLD-0379",
+    "concept": "넓은 전면 계단과 높은 흰 열주, 중앙홀 위가 뚫린 사각 지붕"
   },
   {
     "id": "PT-165",
@@ -6094,87 +6142,100 @@
   {
     "id": "PT-166",
     "name": "국립극장 해오름극장",
-    "english": "PT-166",
+    "english": "Haeoreum",
     "district": "중구",
-    "description": "높은 무대 상자 · 긴 전면 열주 · 넓은 계단과 마당",
-    "brief": "높은 무대 상자 · 긴 전면 열주 · 넓은 계단과 마당",
-    "massConcept": "높은 무대 상자 · 긴 전면 열주 · 넓은 계단과 마당",
-    "filename": "PT-166_SeoulAsset166_v01",
-    "revision": 1,
-    "batch": "2026-12-b03",
+    "description": "광장에서 바로 들어가는 출입층과 열주 뒤 유리 회랑, 뒤쪽에 솟은 무대 상자",
+    "brief": "광장에서 바로 들어가는 출입층과 열주 뒤 유리 회랑, 뒤쪽에 솟은 무대 상자",
+    "massConcept": "광장에서 바로 들어가는 출입층과 열주 뒤 유리 회랑, 뒤쪽에 솟은 무대 상자",
+    "filename": "PT-166_Haeoreum_v02",
+    "revision": 2,
+    "batch": "2026-12-seongsu",
     "catalogNumber": 104,
-    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
-    "referenceStatus": "공개 시설 자료 참고",
+    "reviewStatus": "실물·설계 도판 대조 완료",
+    "referenceStatus": "제작 메모에 시점별 관찰 기록",
     "sources": [
-      "https://ko.wikipedia.org/wiki/%EA%B5%AD%EB%A6%BD%EA%B7%B9%EC%9E%A5"
+      "https://www.ntok.go.kr/ntok/cm/cntnts/cntntsView.do?cntntsId=2541&mi=21226"
     ],
-    "voxels": 101620,
-    "triangles": 58744,
+    "voxels": 94359,
+    "triangles": 3124,
     "voxelMeters": 1.25,
     "dimensions": [
       108.75,
-      56.25,
-      83.75
+      48.75,
+      91.25
     ],
     "palette": [
       "#9a8c73",
       "#bec4b5",
-      "#cec7b5",
-      "#e3e1d5",
-      "#3c494d"
+      "#9c9e94",
+      "#bbbab1",
+      "#dedacd",
+      "#3e555a",
+      "#a8b7b9",
+      "#bdb9af",
+      "#a5a397",
+      "#64838c",
+      "#b7b5aa",
+      "#c9c6ba"
     ],
     "views": [
-      "PT-166_SeoulAsset166_v01-rear.png",
-      "PT-166_SeoulAsset166_v01-top.png"
+      "PT-166_Haeoreum_v02-rear.png",
+      "PT-166_Haeoreum_v02-top.png"
     ],
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
     ],
-    "buildingId": "BLD-0075"
+    "buildingId": "BLD-0075",
+    "nameEn": "Haeoreum",
+    "concept": "광장에서 바로 들어가는 출입층과 열주 뒤 유리 회랑, 뒤쪽에 솟은 무대 상자"
   },
   {
     "id": "PT-167",
     "name": "명동예술극장",
-    "english": "PT-167",
+    "english": "MyeongdongTheatre",
     "district": "중구",
-    "description": "곡선 모서리의 옛 극장 · 수직 창 · 둥근 중앙 전면",
-    "brief": "곡선 모서리의 옛 극장 · 수직 창 · 둥근 중앙 전면",
-    "massConcept": "곡선 모서리의 옛 극장 · 수직 창 · 둥근 중앙 전면",
-    "filename": "PT-167_SeoulAsset167_v01",
-    "revision": 1,
-    "batch": "2026-12-b03",
+    "description": "모서리 곡면을 따라 솟은 긴 창과 가로 캐노피 뒤에 높이 오른 공연장",
+    "brief": "모서리 곡면을 따라 솟은 긴 창과 가로 캐노피 뒤에 높이 오른 공연장",
+    "massConcept": "모서리 곡면을 따라 솟은 긴 창과 가로 캐노피 뒤에 높이 오른 공연장",
+    "filename": "PT-167_MyeongdongTheatre_v02",
+    "revision": 2,
+    "batch": "2026-12-requested",
     "catalogNumber": 105,
-    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
-    "referenceStatus": "공개 시설 자료 참고",
+    "reviewStatus": "실물·설계 도판 대조 완료",
+    "referenceStatus": "제작 메모에 시점별 관찰 기록",
     "sources": [
-      "https://ko.wikipedia.org/wiki/%EB%AA%85%EB%8F%99%EC%98%88%EC%88%A0%EA%B7%B9%EC%9E%A5"
+      "https://www.ntck.or.kr/ko/information/facilities"
     ],
-    "voxels": 64026,
-    "triangles": 26584,
+    "voxels": 16415,
+    "triangles": 472,
     "voxelMeters": 1.25,
     "dimensions": [
-      78.75,
-      42.5,
-      66.25
+      48.75,
+      32.5,
+      38.75
     ],
     "palette": [
       "#9a8c73",
       "#bec4b5",
-      "#cec7b5",
-      "#83aab1",
-      "#3c494d",
-      "#e3e1d5"
+      "#cdc1aa",
+      "#a6b2b3",
+      "#e3dfd0",
+      "#7f9fa7",
+      "#526e77",
+      "#b6b2ab",
+      "#c7c3b7"
     ],
     "views": [
-      "PT-167_SeoulAsset167_v01-rear.png",
-      "PT-167_SeoulAsset167_v01-top.png"
+      "PT-167_MyeongdongTheatre_v02-rear.png",
+      "PT-167_MyeongdongTheatre_v02-top.png"
     ],
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
     ],
-    "buildingId": "BLD-0076"
+    "buildingId": "BLD-0076",
+    "concept": "모서리 곡면을 따라 솟은 긴 창과 가로 캐노피 뒤에 높이 오른 공연장"
   },
   {
     "id": "PT-168",
@@ -6317,50 +6378,49 @@
   },
   {
     "id": "PT-171",
-    "name": "KBS 본관",
-    "english": "PT-171",
+    "name": "KBS 여의도 본관",
+    "english": "KbsMain",
     "district": "영등포구",
-    "description": "넓은 방송국 본관 · 중앙 높은 코어 · 낮은 스튜디오 동",
-    "brief": "넓은 방송국 본관 · 중앙 높은 코어 · 낮은 스튜디오 동",
-    "massConcept": "넓은 방송국 본관 · 중앙 높은 코어 · 낮은 스튜디오 동",
-    "filename": "PT-171_SeoulAsset171_v01",
-    "revision": 1,
-    "batch": "2026-12-b03",
+    "description": "광장의 계단에서 전면 열주 뒤의 주출입문까지 같은 참으로 이어지는 여의도 방송 본관",
+    "brief": "광장의 계단에서 전면 열주 뒤의 주출입문까지 같은 참으로 이어지는 여의도 방송 본관",
+    "massConcept": "광장의 계단에서 전면 열주 뒤의 주출입문까지 같은 참으로 이어지는 여의도 방송 본관",
+    "filename": "PT-171_KbsMain_v02",
+    "revision": 2,
+    "batch": "2026-12-requested",
     "catalogNumber": 109,
-    "reviewStatus": "전체 검토용 1차 매스 시안 · 세부 배치·입면 추가 검토 필요",
-    "referenceStatus": "공개 검색·시설 자료 참고",
+    "reviewStatus": "실물·설계 도판 대조 완료",
+    "referenceStatus": "제작 메모에 시점별 관찰 기록",
     "sources": [
-      "https://kbsarchive.com/contact/",
-      "https://open.kbs.co.kr/index.html?sname=kbs&stype=location",
-      "https://about.kbs.co.kr/index.html?sname=kbs&stype=location"
+      "https://www.konest.com/contents/spot_mise_detail.html?id=17092"
     ],
-    "voxels": 92141,
-    "triangles": 41968,
-    "voxelMeters": 1.25,
+    "voxels": 33291,
+    "triangles": 556,
+    "voxelMeters": 2.25,
     "dimensions": [
-      113.75,
-      73.75,
-      81.25
+      132.75,
+      54,
+      96.75
     ],
     "palette": [
       "#9a8c73",
       "#bec4b5",
-      "#b2b7b2",
-      "#83aab1",
-      "#e3e1d5",
-      "#cec7b5",
-      "#3c494d",
-      "#bdc9ca"
+      "#c7c3b7",
+      "#7f9fa7",
+      "#b6b2ab",
+      "#526e77",
+      "#e3dfd0",
+      "#a6b2b3"
     ],
     "views": [
-      "PT-171_SeoulAsset171_v01-rear.png",
-      "PT-171_SeoulAsset171_v01-top.png"
+      "PT-171_KbsMain_v02-rear.png",
+      "PT-171_KbsMain_v02-top.png"
     ],
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
     ],
-    "buildingId": "BLD-0380"
+    "buildingId": "BLD-0380",
+    "concept": "광장의 계단에서 전면 열주 뒤의 주출입문까지 같은 참으로 이어지는 여의도 방송 본관"
   },
   {
     "id": "PT-172",
@@ -10262,32 +10322,49 @@
   {
     "id": "PT-265",
     "buildingId": "BLD-0116",
-    "name": "서울숲 디타워",
+    "name": "아크로 서울포레스트 · 서울숲 디타워",
     "district": "성동구",
-    "english": "PT-265",
-    "description": "저층 기단과 수직 업무동",
-    "brief": "저층 기단과 수직 업무동",
-    "massConcept": "저층 기단과 수직 업무동",
-    "filename": "PT-265_SeoulAsset265_v01",
+    "english": "AcroSeoulForest",
+    "description": "십자 평면의 주거동 두 동, 바둑판 무늬 업무동과 낮은 유리 공연장",
+    "brief": "십자 평면의 주거동 두 동, 바둑판 무늬 업무동과 낮은 유리 공연장",
+    "massConcept": "십자 평면의 주거동 두 동, 바둑판 무늬 업무동과 낮은 유리 공연장",
+    "filename": "PT-265_AcroSeoulForest_v04",
     "views": [
-      "PT-265_SeoulAsset265_v01-rear.png",
-      "PT-265_SeoulAsset265_v01-top.png"
+      "PT-265_AcroSeoulForest_v04-rear.png",
+      "PT-265_AcroSeoulForest_v04-top.png"
     ],
-    "revision": 1,
-    "reviewStatus": "유형 기반 개념 모델 · 개별 외관과 치수 미검증",
-    "voxels": 4070,
-    "triangles": 3980,
-    "voxelMeters": 1,
+    "revision": 4,
+    "reviewStatus": "실물·설계 도판 대조 완료",
+    "voxels": 49990,
+    "triangles": 4514,
+    "voxelMeters": 2.8,
     "dimensions": [
-      19,
-      26,
-      13
+      221.2,
+      207.2,
+      198.79999999999998
     ],
     "palette": [
-      "#d4c7ad",
-      "#83bfc8",
-      "#eee4cd",
-      "#b9c9cf"
+      "#9a8c73",
+      "#bec4b5",
+      "#e0ded4",
+      "#d2d6d1",
+      "#526c77",
+      "#bcb9af",
+      "#819da5",
+      "#b7aea2",
+      "#786953",
+      "#345e51",
+      "#64866a"
+    ],
+    "concept": "십자 평면의 주거동 두 동, 바둑판 무늬 업무동과 낮은 유리 공연장",
+    "batch": "2026-12-seongsu",
+    "referenceStatus": "제작 메모에 시점별 관찰 기록",
+    "sources": [
+      "https://junglim.com/acro-seoul-forest/"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
     ]
   },
   {
@@ -18313,40 +18390,48 @@
   {
     "id": "PT-504",
     "buildingId": "BLD-0437",
-    "name": "세빛섬 가빛섬",
+    "name": "세빛섬 · 가빛섬·채빛섬·솔빛섬",
     "district": "서초구",
-    "english": "PT-504",
-    "description": "수면 위 부체와 부풀어 오르는 꽃잎형 외피",
-    "brief": "수면 위 부체와 부풀어 오르는 꽃잎형 외피",
-    "massConcept": "수면 위 부체와 부풀어 오르는 꽃잎형 외피",
-    "filename": "PT-504_SeoulAsset504_v01",
+    "english": "SomeSevit",
+    "description": "세 부유 건물의 서로 다른 높이와 지붕 형상, 한강 둔치에서 섬 사이로 뻗는 보행교",
+    "brief": "세 부유 건물의 서로 다른 높이와 지붕 형상, 한강 둔치에서 섬 사이로 뻗는 보행교",
+    "massConcept": "세 부유 건물의 서로 다른 높이와 지붕 형상, 한강 둔치에서 섬 사이로 뻗는 보행교",
+    "filename": "PT-504_SomeSevit_v02",
     "views": [
-      "PT-504_SeoulAsset504_v01-rear.png",
-      "PT-504_SeoulAsset504_v01-top.png"
+      "PT-504_SomeSevit_v02-rear.png",
+      "PT-504_SomeSevit_v02-top.png"
     ],
-    "revision": 1,
-    "reviewStatus": "운영사 수변 전경·반포공원 원경(2015.03) 대조 · 층별 곡면 유리와 옥상 윤곽 반영",
-    "voxels": 9760,
-    "triangles": 9956,
-    "voxelMeters": 1.8,
+    "revision": 2,
+    "reviewStatus": "실물·설계 도판 대조 완료",
+    "voxels": 25577,
+    "triangles": 3454,
+    "voxelMeters": 2,
     "dimensions": [
-      88.2,
-      37.800000000000004,
-      55.800000000000004
+      158,
+      36,
+      118
     ],
     "palette": [
-      "#d4c7ad",
-      "#829fa3",
-      "#386875",
-      "#6697a1",
-      "#b9c9cf"
+      "#9a8c73",
+      "#87a7a8",
+      "#b6b2ab",
+      "#a48a69",
+      "#e3dfd0",
+      "#7f9fa7",
+      "#a6b2b3"
     ],
     "sources": [
-      "https://www.somesevit.co.kr/kr/business/gavit/introduce.do",
-      "https://www.sfac.or.kr/down/daisy/munhwa_202605.pdf"
+      "https://www.newdaily.co.kr/site/data/html/2011/06/30/2011063000108.html"
     ],
     "photoUrl": "https://www.somesevit.co.kr/images/business/sub_visual_gavit2.jpg",
-    "streetUrl": "https://map.kakao.com/?panoid=1039022408&pan=278&tilt=5&zoom=0&map_attribute=ROADVIEW"
+    "streetUrl": "https://map.kakao.com/?panoid=1039022408&pan=278&tilt=5&zoom=0&map_attribute=ROADVIEW",
+    "concept": "세 부유 건물의 서로 다른 높이와 지붕 형상, 한강 둔치에서 섬 사이로 뻗는 보행교",
+    "batch": "2026-12-requested",
+    "referenceStatus": "제작 메모에 시점별 관찰 기록",
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
   },
   {
     "id": "PT-505",
@@ -19643,6 +19728,1252 @@
       "#eee4cd",
       "#83bfc8",
       "#36545b"
+    ]
+  },
+  {
+    "id": "PT-543",
+    "name": "젠틀몬스터 사옥 · 하우스 노웨어 서울",
+    "district": "성동구",
+    "nameEn": "HausNowhere",
+    "filename": "PT-543_HausNowhere_v02",
+    "revision": 2,
+    "brief": "둥근 저층 위로 유리면을 뚫고 내민 보들이 반복되고 상부에서는 두 축이 교차해 네 방향으로 뻗는다.",
+    "massConcept": "둥근 저층 위로 유리면을 뚫고 내민 보들이 반복되고 상부에서는 두 축이 교차해 네 방향으로 뻗는다.",
+    "concept": "둥근 저층 위로 유리면을 뚫고 내민 보들이 반복되고 상부에서는 두 축이 교차해 네 방향으로 뻗는다.",
+    "batch": "2026-12-seongsu",
+    "buildingId": "BLD-0505",
+    "reviewStatus": "실물·설계 도판 대조 완료",
+    "referenceStatus": "제작 메모에 시점별 관찰 기록",
+    "sources": [
+      "https://www.thesystemlab.com/work/haus-nowhere-seoul"
+    ],
+    "voxels": 57292,
+    "triangles": 5660,
+    "voxelMeters": 1.25,
+    "dimensions": [
+      63.75,
+      76.25,
+      56.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#e0ded4",
+      "#526c77",
+      "#bcb9af",
+      "#d2d6d1",
+      "#819da5"
+    ],
+    "views": [
+      "PT-543_HausNowhere_v02-rear.png",
+      "PT-543_HausNowhere_v02-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ],
+    "english": "HausNowhere",
+    "description": "둥근 저층 위로 유리면을 뚫고 내민 보들이 반복되고 상부에서는 두 축이 교차해 네 방향으로 뻗는다."
+  },
+  {
+    "id": "PT-544",
+    "name": "디올 성수",
+    "district": "성동구",
+    "nameEn": "DiorSeongsu",
+    "filename": "PT-544_DiorSeongsu_v01",
+    "revision": 1,
+    "brief": "정원을 따라 꺾이는 금속 메시 창열과 그 뒤의 낮은 유리 부티크",
+    "massConcept": "정원을 따라 꺾이는 금속 메시 창열과 그 뒤의 낮은 유리 부티크",
+    "concept": "정원을 따라 꺾이는 금속 메시 창열과 그 뒤의 낮은 유리 부티크",
+    "batch": "2026-12-seongsu",
+    "buildingId": "BLD-0506",
+    "reviewStatus": "실물·설계 도판 대조 완료",
+    "referenceStatus": "제작 메모에 시점별 관찰 기록",
+    "sources": [
+      "https://www.dior.com/ko_kr/fashion/news-savoir-faire/folder-news-and-events/korea-seongsu"
+    ],
+    "voxels": 19516,
+    "triangles": 4956,
+    "voxelMeters": 0.65,
+    "dimensions": [
+      38.35,
+      17.55,
+      30.55
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#9aa189",
+      "#c9c6b8",
+      "#d7d5c4",
+      "#e9e7da",
+      "#dedacd",
+      "#a8b7b9",
+      "#b2bcbc",
+      "#847b69",
+      "#75856c",
+      "#6c845e",
+      "#345e51",
+      "#c8cbbe",
+      "#64838c",
+      "#3e555a",
+      "#93adb1",
+      "#786953",
+      "#64866a",
+      "#a38189"
+    ],
+    "views": [
+      "PT-544_DiorSeongsu_v01-rear.png",
+      "PT-544_DiorSeongsu_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ],
+    "english": "DiorSeongsu",
+    "description": "정원을 따라 꺾이는 금속 메시 창열과 그 뒤의 낮은 유리 부티크"
+  },
+  {
+    "id": "PT-545",
+    "name": "크래프톤 성수 신사옥 · 설계안",
+    "district": "성동구",
+    "nameEn": "KraftonSeongsu",
+    "filename": "PT-545_KraftonSeongsu_v02",
+    "revision": 2,
+    "brief": "낮게 떠 있는 원형 유리층을 큰 사각 상판이 가로지른다. 원통 코어 여덟 개가 여러 층에 걸쳐 정원 사이로 드러난다.",
+    "massConcept": "낮게 떠 있는 원형 유리층을 큰 사각 상판이 가로지른다. 원통 코어 여덟 개가 여러 층에 걸쳐 정원 사이로 드러난다.",
+    "concept": "낮게 떠 있는 원형 유리층을 큰 사각 상판이 가로지른다. 원통 코어 여덟 개가 여러 층에 걸쳐 정원 사이로 드러난다.",
+    "batch": "2026-12-seongsu",
+    "buildingId": "BLD-0507",
+    "reviewStatus": "실물·설계 도판 대조 완료",
+    "referenceStatus": "제작 메모에 시점별 관찰 기록",
+    "sources": [
+      "https://davidchipperfield.com/projects/k-project"
+    ],
+    "voxels": 63320,
+    "triangles": 13000,
+    "voxelMeters": 2,
+    "dimensions": [
+      134,
+      110,
+      134
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#bcb9af",
+      "#e0ded4",
+      "#819da5",
+      "#d2d6d1",
+      "#345e51",
+      "#839078",
+      "#64866a",
+      "#786953",
+      "#526c77"
+    ],
+    "views": [
+      "PT-545_KraftonSeongsu_v02-rear.png",
+      "PT-545_KraftonSeongsu_v02-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ],
+    "english": "KraftonSeongsu",
+    "description": "낮게 떠 있는 원형 유리층을 큰 사각 상판이 가로지른다. 원통 코어 여덟 개가 여러 층에 걸쳐 정원 사이로 드러난다."
+  },
+  {
+    "id": "PT-546",
+    "name": "JKND 성수 사옥",
+    "district": "성동구",
+    "nameEn": "JKND",
+    "filename": "PT-546_JKND_v02",
+    "revision": 2,
+    "brief": "긴 사무층 양끝의 승강기와 중앙의 공용부로 분산된 코어, 기준층의 사각 보와 중앙 가위계단",
+    "massConcept": "긴 사무층 양끝의 승강기와 중앙의 공용부로 분산된 코어, 기준층의 사각 보와 중앙 가위계단",
+    "concept": "긴 사무층 양끝의 승강기와 중앙의 공용부로 분산된 코어, 기준층의 사각 보와 중앙 가위계단",
+    "batch": "2026-12-seongsu",
+    "buildingId": "BLD-0508",
+    "reviewStatus": "실물·설계 도판 대조 완료",
+    "referenceStatus": "제작 메모에 시점별 관찰 기록",
+    "sources": [
+      "https://masilground.com/4081"
+    ],
+    "voxels": 12291,
+    "triangles": 3764,
+    "voxelMeters": 1,
+    "dimensions": [
+      49,
+      48,
+      25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#e0ded4",
+      "#bcb9af",
+      "#d2d6d1",
+      "#819da5",
+      "#839078"
+    ],
+    "views": [
+      "PT-546_JKND_v02-rear.png",
+      "PT-546_JKND_v02-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ],
+    "english": "JKND",
+    "description": "긴 사무층 양끝의 승강기와 중앙의 공용부로 분산된 코어, 기준층의 사각 보와 중앙 가위계단"
+  },
+  {
+    "id": "PT-547",
+    "name": "더블유미션 사옥",
+    "district": "성동구",
+    "english": "WMission",
+    "description": "지붕으로 갈수록 깊어지는 서측 벽돌 주름, 단변의 불규칙한 창과 동측의 열린 정원",
+    "filename": "PT-547_WMission_v01",
+    "revision": 1,
+    "brief": "지붕으로 갈수록 깊어지는 서측 벽돌 주름, 단변의 불규칙한 창과 동측의 열린 정원",
+    "massConcept": "지붕으로 갈수록 깊어지는 서측 벽돌 주름, 단변의 불규칙한 창과 동측의 열린 정원",
+    "concept": "지붕으로 갈수록 깊어지는 서측 벽돌 주름, 단변의 불규칙한 창과 동측의 열린 정원",
+    "batch": "2026-12-seongsu",
+    "buildingId": "BLD-0509",
+    "reviewStatus": "실물·설계 도판 대조 완료",
+    "referenceStatus": "제작 메모에 시점별 관찰 기록",
+    "sources": [
+      "https://www.archdaily.com/1017709/w-mission-headquarters-behet-bondzio-lin-architekten"
+    ],
+    "voxels": 54856,
+    "triangles": 4300,
+    "voxelMeters": 0.55,
+    "dimensions": [
+      46.75000000000001,
+      45.1,
+      25.85
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#bfb8a9",
+      "#9b9f9d",
+      "#718a90",
+      "#3e555a",
+      "#ae704e",
+      "#aaa69a",
+      "#bdb9af",
+      "#85837d",
+      "#847b69",
+      "#75856c",
+      "#786953",
+      "#345e51",
+      "#64866a",
+      "#96958e",
+      "#918c82"
+    ],
+    "views": [
+      "PT-547_WMission_v01-rear.png",
+      "PT-547_WMission_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-548",
+    "name": "클리오 사옥",
+    "district": "성동구",
+    "english": "Clio",
+    "description": "흰 프레임 안에서 층마다 뒤로 물러나는 창면과 사선으로 올라가는 테라스",
+    "filename": "PT-548_Clio_v02",
+    "revision": 2,
+    "brief": "흰 프레임 안에서 층마다 뒤로 물러나는 창면과 사선으로 올라가는 테라스",
+    "massConcept": "흰 프레임 안에서 층마다 뒤로 물러나는 창면과 사선으로 올라가는 테라스",
+    "concept": "흰 프레임 안에서 층마다 뒤로 물러나는 창면과 사선으로 올라가는 테라스",
+    "batch": "2026-12-seongsu",
+    "buildingId": "BLD-0510",
+    "reviewStatus": "실물·설계 도판 대조 완료",
+    "referenceStatus": "제작 메모에 시점별 관찰 기록",
+    "sources": [
+      "https://kiramonthly.com/788"
+    ],
+    "voxels": 16502,
+    "triangles": 490,
+    "voxelMeters": 0.85,
+    "dimensions": [
+      22.95,
+      48.449999999999996,
+      24.65
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#526c77",
+      "#c3ceca",
+      "#eee9df",
+      "#829f9e",
+      "#af8a6e"
+    ],
+    "views": [
+      "PT-548_Clio_v02-rear.png",
+      "PT-548_Clio_v02-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-550",
+    "name": "삼성동 하나은행 · PLACE1",
+    "district": "강남구",
+    "english": "PlaceOne",
+    "description": "좌우로 기울어지는 흰 원통 외피와 발코니의 수평 띠",
+    "filename": "PT-550_PlaceOne_v01",
+    "revision": 1,
+    "brief": "좌우로 기울어지는 흰 원통 외피와 발코니의 수평 띠",
+    "massConcept": "좌우로 기울어지는 흰 원통 외피와 발코니의 수평 띠",
+    "concept": "좌우로 기울어지는 흰 원통 외피와 발코니의 수평 띠",
+    "batch": "2026-12-requested",
+    "buildingId": "BLD-0512",
+    "reviewStatus": "실물·설계 도판 대조 완료",
+    "referenceStatus": "제작 메모에 시점별 관찰 기록",
+    "sources": [
+      "https://www.seoul.go.kr/story/architecture/2021/m_stroll_03.html"
+    ],
+    "voxels": 34162,
+    "triangles": 4358,
+    "voxelMeters": 1.1,
+    "dimensions": [
+      42.900000000000006,
+      48.400000000000006,
+      34.1
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#a6b2b3",
+      "#e3dfd0",
+      "#526e77"
+    ],
+    "views": [
+      "PT-550_PlaceOne_v01-rear.png",
+      "PT-550_PlaceOne_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-551",
+    "name": "더한섬하우스 서울",
+    "district": "강남구",
+    "english": "HandsomeHaus",
+    "description": "둥근 흰 매스가 비껴가며 뚫린 상층 테라스와 후퇴한 지상 유리 출입층",
+    "filename": "PT-551_HandsomeHaus_v01",
+    "revision": 1,
+    "brief": "둥근 흰 매스가 비껴가며 뚫린 상층 테라스와 후퇴한 지상 유리 출입층",
+    "massConcept": "둥근 흰 매스가 비껴가며 뚫린 상층 테라스와 후퇴한 지상 유리 출입층",
+    "concept": "둥근 흰 매스가 비껴가며 뚫린 상층 테라스와 후퇴한 지상 유리 출입층",
+    "batch": "2026-12-requested",
+    "buildingId": "BLD-0513",
+    "reviewStatus": "실물·설계 도판 대조 완료",
+    "referenceStatus": "제작 메모에 시점별 관찰 기록",
+    "sources": [
+      "https://www.mt.co.kr/living/2026/02/05/2026020508414462783"
+    ],
+    "voxels": 21169,
+    "triangles": 422,
+    "voxelMeters": 0.7,
+    "dimensions": [
+      21.7,
+      28.7,
+      20.299999999999997
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#e3dfd0",
+      "#7f9fa7",
+      "#526e77",
+      "#c7c3b7"
+    ],
+    "views": [
+      "PT-551_HandsomeHaus_v01-rear.png",
+      "PT-551_HandsomeHaus_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-552",
+    "name": "서울영화센터 · 서울시네마테크",
+    "district": "중구",
+    "english": "SeoulFilmCenter",
+    "description": "흰 외벽이 높이를 바꾸며 상영관을 감싸고 긴 창띠와 붉은 현관이 그 사이에서 드러난다.",
+    "filename": "PT-552_SeoulFilmCenter_v01",
+    "revision": 1,
+    "brief": "흰 외벽이 높이를 바꾸며 상영관을 감싸고 긴 창띠와 붉은 현관이 그 사이에서 드러난다.",
+    "massConcept": "흰 외벽이 높이를 바꾸며 상영관을 감싸고 긴 창띠와 붉은 현관이 그 사이에서 드러난다.",
+    "concept": "흰 외벽이 높이를 바꾸며 상영관을 감싸고 긴 창띠와 붉은 현관이 그 사이에서 드러난다.",
+    "batch": "2026-12-requested",
+    "buildingId": "BLD-0514",
+    "reviewStatus": "실물·설계 도판 대조 완료",
+    "referenceStatus": "제작 메모에 시점별 관찰 기록",
+    "sources": [
+      "https://mediahub.seoul.go.kr/archives/2016347"
+    ],
+    "voxels": 26518,
+    "triangles": 626,
+    "voxelMeters": 0.9,
+    "dimensions": [
+      29.7,
+      44.1,
+      24.3
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#a9534b",
+      "#9c514b",
+      "#e3dfd0",
+      "#7f9fa7",
+      "#526e77",
+      "#c7c3b7"
+    ],
+    "views": [
+      "PT-552_SeoulFilmCenter_v01-rear.png",
+      "PT-552_SeoulFilmCenter_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-554",
+    "name": "원불교 원남교당",
+    "district": "종로구",
+    "english": "Wonnam",
+    "description": "한옥과 굽은 유리면 사이의 석재 마당, 큰 아치가 난 흰 본당",
+    "filename": "PT-554_Wonnam_v01",
+    "revision": 1,
+    "brief": "한옥과 굽은 유리면 사이의 석재 마당, 큰 아치가 난 흰 본당",
+    "massConcept": "한옥과 굽은 유리면 사이의 석재 마당, 큰 아치가 난 흰 본당",
+    "concept": "한옥과 굽은 유리면 사이의 석재 마당, 큰 아치가 난 흰 본당",
+    "batch": "2026-12-requested",
+    "buildingId": "BLD-0516",
+    "reviewStatus": "실물·설계 도판 대조 완료",
+    "referenceStatus": "제작 메모에 시점별 관찰 기록",
+    "sources": [
+      "https://www.spacem.org/eng/project/project_view.html?base_seq=MjkxMw%3D%3D"
+    ],
+    "voxels": 21361,
+    "triangles": 440,
+    "voxelMeters": 0.85,
+    "dimensions": [
+      41.65,
+      22.95,
+      36.55
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#c7c3b7",
+      "#e3dfd0",
+      "#7f9fa7",
+      "#a6b2b3",
+      "#526e77",
+      "#a48a69",
+      "#657078"
+    ],
+    "views": [
+      "PT-554_Wonnam_v01-rear.png",
+      "PT-554_Wonnam_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-556",
+    "name": "뚝섬자벌레",
+    "district": "광진구",
+    "english": "Jabeolle",
+    "description": "고가 옆으로 휘는 몸체와 타원형 큰 창, 아래의 갈라지는 지지대",
+    "filename": "PT-556_Jabeolle_v01",
+    "revision": 1,
+    "brief": "고가 옆으로 휘는 몸체와 타원형 큰 창, 아래의 갈라지는 지지대",
+    "massConcept": "고가 옆으로 휘는 몸체와 타원형 큰 창, 아래의 갈라지는 지지대",
+    "concept": "고가 옆으로 휘는 몸체와 타원형 큰 창, 아래의 갈라지는 지지대",
+    "batch": "2026-12-requested",
+    "buildingId": "BLD-0518",
+    "reviewStatus": "실물·설계 도판 대조 완료",
+    "referenceStatus": "제작 메모에 시점별 관찰 기록",
+    "sources": [
+      "https://hangang.seoul.go.kr/www/contents/798.do?mid=990"
+    ],
+    "voxels": 23886,
+    "triangles": 3616,
+    "voxelMeters": 2.8,
+    "dimensions": [
+      237.99999999999997,
+      64.39999999999999,
+      103.6
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#d7d5c5",
+      "#b6b2ab",
+      "#7f9fa7",
+      "#e3dfd0",
+      "#a6b2b3",
+      "#c7c3b7"
+    ],
+    "views": [
+      "PT-556_Jabeolle_v01-rear.png",
+      "PT-556_Jabeolle_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-559",
+    "name": "국회소통관",
+    "district": "영등포구",
+    "english": "AssemblyCommunication",
+    "description": "공개공지와 안마당을 감싼 네 층, 돌출하는 처마 아래의 세로 핀과 후퇴한 외벽",
+    "filename": "PT-559_AssemblyCommunication_v01",
+    "revision": 1,
+    "brief": "공개공지와 안마당을 감싼 네 층, 돌출하는 처마 아래의 세로 핀과 후퇴한 외벽",
+    "massConcept": "공개공지와 안마당을 감싼 네 층, 돌출하는 처마 아래의 세로 핀과 후퇴한 외벽",
+    "concept": "공개공지와 안마당을 감싼 네 층, 돌출하는 처마 아래의 세로 핀과 후퇴한 외벽",
+    "batch": "2026-12-requested",
+    "buildingId": "BLD-0521",
+    "reviewStatus": "실물·설계 도판 대조 완료",
+    "referenceStatus": "제작 메모에 시점별 관찰 기록",
+    "sources": [
+      "https://www.haeahn.com/ko/project/detail.do?prjctSeq=2670"
+    ],
+    "voxels": 49244,
+    "triangles": 1298,
+    "voxelMeters": 2.2,
+    "dimensions": [
+      138.60000000000002,
+      55.00000000000001,
+      129.8
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#a6b2b3",
+      "#526e77",
+      "#e3dfd0",
+      "#a48a69",
+      "#849473",
+      "#c7c3b7"
+    ],
+    "views": [
+      "PT-559_AssemblyCommunication_v01-rear.png",
+      "PT-559_AssemblyCommunication_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-560",
+    "name": "안중근의사기념관",
+    "district": "중구",
+    "english": "AhnMemorial",
+    "description": "남산 사면에 묻힌 기단과 열두 개의 반투명 유리 상자 사이로 내려가는 길",
+    "filename": "PT-560_AhnMemorial_v01",
+    "revision": 1,
+    "brief": "남산 사면에 묻힌 기단과 열두 개의 반투명 유리 상자 사이로 내려가는 길",
+    "massConcept": "남산 사면에 묻힌 기단과 열두 개의 반투명 유리 상자 사이로 내려가는 길",
+    "concept": "남산 사면에 묻힌 기단과 열두 개의 반투명 유리 상자 사이로 내려가는 길",
+    "batch": "2026-12-requested",
+    "buildingId": "BLD-0522",
+    "reviewStatus": "실물·설계 도판 대조 완료",
+    "referenceStatus": "제작 메모에 시점별 관찰 기록",
+    "sources": [
+      "https://www.archdaily.com/335043/ahn-jung-geun-memorial-hall-d-percent-c2-percent-b7lim-architects"
+    ],
+    "voxels": 27045,
+    "triangles": 522,
+    "voxelMeters": 1.5,
+    "dimensions": [
+      79.5,
+      33,
+      70.5
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#b6b2ab",
+      "#c7c3b7",
+      "#d0dace",
+      "#bccdc2",
+      "#7f9fa7",
+      "#526e77",
+      "#859e9b",
+      "#c6d6cd",
+      "#a6b2b3",
+      "#657f88"
+    ],
+    "views": [
+      "PT-560_AhnMemorial_v01-rear.png",
+      "PT-560_AhnMemorial_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-561",
+    "name": "밀레니엄 힐튼 서울(구) · 폐관 전",
+    "district": "중구",
+    "english": "MillenniumHilton",
+    "description": "서울역에서 보였던 얕게 꺾인 객실동과 돌출 현관. 2022년 폐관 전 외관을 표현한다.",
+    "filename": "PT-561_MillenniumHilton_v01",
+    "revision": 1,
+    "brief": "서울역에서 보였던 얕게 꺾인 객실동과 돌출 현관. 2022년 폐관 전 외관을 표현한다.",
+    "massConcept": "서울역에서 보였던 얕게 꺾인 객실동과 돌출 현관. 2022년 폐관 전 외관을 표현한다.",
+    "concept": "서울역에서 보였던 얕게 꺾인 객실동과 돌출 현관. 2022년 폐관 전 외관을 표현한다.",
+    "batch": "2026-12-requested",
+    "buildingId": "BLD-0523",
+    "reviewStatus": "실물·설계 도판 대조 완료",
+    "referenceStatus": "제작 메모에 시점별 관찰 기록",
+    "sources": [
+      "https://vmspace.com/news/news_view.html?base_seq=Mjk0Nw%3D%3D"
+    ],
+    "voxels": 31357,
+    "triangles": 4220,
+    "voxelMeters": 2.1,
+    "dimensions": [
+      132.3,
+      86.10000000000001,
+      86.10000000000001
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#526e77",
+      "#a6b2b3",
+      "#695f5b",
+      "#81766b",
+      "#7f9fa7",
+      "#b7b1a7",
+      "#b6b2ab"
+    ],
+    "views": [
+      "PT-561_MillenniumHilton_v01-rear.png",
+      "PT-561_MillenniumHilton_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-564",
+    "name": "그래픽 이태원",
+    "district": "용산구",
+    "english": "GraphicBookstore",
+    "description": "골목에서 후퇴하는 둥근 흰 벽 네 겹, 닫힌 하부에 깊이 파인 서점 입구",
+    "filename": "PT-564_GraphicBookstore_v01",
+    "revision": 1,
+    "brief": "골목에서 후퇴하는 둥근 흰 벽 네 겹, 닫힌 하부에 깊이 파인 서점 입구",
+    "massConcept": "골목에서 후퇴하는 둥근 흰 벽 네 겹, 닫힌 하부에 깊이 파인 서점 입구",
+    "concept": "골목에서 후퇴하는 둥근 흰 벽 네 겹, 닫힌 하부에 깊이 파인 서점 입구",
+    "batch": "2026-12-requested",
+    "buildingId": "BLD-0526",
+    "reviewStatus": "실물·설계 도판 대조 완료",
+    "referenceStatus": "제작 메모에 시점별 관찰 기록",
+    "sources": [
+      "https://news.nate.com/view/20220407n01085"
+    ],
+    "voxels": 12177,
+    "triangles": 456,
+    "voxelMeters": 0.55,
+    "dimensions": [
+      17.05,
+      14.850000000000001,
+      17.05
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#d7d6ca",
+      "#e5e2d7",
+      "#a48a69"
+    ],
+    "views": [
+      "PT-564_GraphicBookstore_v01-rear.png",
+      "PT-564_GraphicBookstore_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-567",
+    "name": "핸즈코퍼레이션 한남동 사옥",
+    "district": "용산구",
+    "english": "HandsHannam",
+    "description": "유리창 앞 테라스를 감싸며 여러 층을 잇는 백색 콘크리트 곡면 격자",
+    "filename": "PT-567_HandsHannam_v01",
+    "revision": 1,
+    "brief": "유리창 앞 테라스를 감싸며 여러 층을 잇는 백색 콘크리트 곡면 격자",
+    "massConcept": "유리창 앞 테라스를 감싸며 여러 층을 잇는 백색 콘크리트 곡면 격자",
+    "concept": "유리창 앞 테라스를 감싸며 여러 층을 잇는 백색 콘크리트 곡면 격자",
+    "batch": "2026-12-requested",
+    "buildingId": "BLD-0529",
+    "reviewStatus": "실물·설계 도판 대조 완료",
+    "referenceStatus": "제작 메모에 시점별 관찰 기록",
+    "sources": [
+      "https://www.archdaily.com/610002/hannam-dong-hands-corporation-headquarters-the_system-lab"
+    ],
+    "voxels": 19216,
+    "triangles": 1008,
+    "voxelMeters": 0.85,
+    "dimensions": [
+      34.85,
+      23.8,
+      24.65
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#7f9fa7",
+      "#c7c3b7",
+      "#e3dfd0"
+    ],
+    "views": [
+      "PT-567_HandsHannam_v01-rear.png",
+      "PT-567_HandsHannam_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-568",
+    "name": "로우클래식 미래빌딩",
+    "district": "중구",
+    "english": "LowClassicMirae",
+    "description": "중앙 원통과 그 양쪽 붉은 벽돌 반원기둥, 옛 현관과 뒤뜰",
+    "filename": "PT-568_LowClassicMirae_v01",
+    "revision": 1,
+    "brief": "중앙 원통과 그 양쪽 붉은 벽돌 반원기둥, 옛 현관과 뒤뜰",
+    "massConcept": "중앙 원통과 그 양쪽 붉은 벽돌 반원기둥, 옛 현관과 뒤뜰",
+    "concept": "중앙 원통과 그 양쪽 붉은 벽돌 반원기둥, 옛 현관과 뒤뜰",
+    "batch": "2026-12-requested",
+    "buildingId": "BLD-0530",
+    "reviewStatus": "실물·설계 도판 대조 완료",
+    "referenceStatus": "제작 메모에 시점별 관찰 기록",
+    "sources": [
+      "https://www.ktnews.com/news/articleView.html?idxno=143985&replyAll=&reply_sc_order_by=C"
+    ],
+    "voxels": 16983,
+    "triangles": 648,
+    "voxelMeters": 0.7,
+    "dimensions": [
+      31.499999999999996,
+      16.799999999999997,
+      23.099999999999998
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#a46d57",
+      "#526e77",
+      "#c7c3b7",
+      "#849473",
+      "#786953",
+      "#345e51",
+      "#64866a"
+    ],
+    "views": [
+      "PT-568_LowClassicMirae_v01-rear.png",
+      "PT-568_LowClassicMirae_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-549",
+    "name": "코엑스 전시컨벤션센터",
+    "district": "강남구",
+    "english": "Coex",
+    "description": "세로로 깊은 전시장과 영동대로 쪽 원형 유리 로비, 갈라지는 두 날의 캐노피",
+    "filename": "PT-549_Coex_v01",
+    "revision": 1,
+    "brief": "세로로 깊은 전시장과 영동대로 쪽 원형 유리 로비, 갈라지는 두 날의 캐노피",
+    "massConcept": "세로로 깊은 전시장과 영동대로 쪽 원형 유리 로비, 갈라지는 두 날의 캐노피",
+    "concept": "세로로 깊은 전시장과 영동대로 쪽 원형 유리 로비, 갈라지는 두 날의 캐노피",
+    "batch": "2026-12-requested",
+    "buildingId": "BLD-0511",
+    "reviewStatus": "실물·설계 도판 대조 완료",
+    "referenceStatus": "제작 메모에 시점별 관찰 기록",
+    "sources": [
+      "https://www.icr2027.org/2027/pages/venue.vm"
+    ],
+    "voxels": 51663,
+    "triangles": 982,
+    "voxelMeters": 3.8,
+    "dimensions": [
+      285,
+      68.39999999999999,
+      231.79999999999998
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#a6b2b3",
+      "#7f9fa7",
+      "#c7c3b7",
+      "#e3dfd0",
+      "#657f88"
+    ],
+    "views": [
+      "PT-549_Coex_v01-rear.png",
+      "PT-549_Coex_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-553",
+    "name": "반얀트리 클럽 앤 스파 서울",
+    "district": "중구",
+    "english": "BanyanSeoul",
+    "description": "경사지에 솟은 호텔탑과 낮은 클럽동, 오아시스 야외 수영장",
+    "filename": "PT-553_BanyanSeoul_v01",
+    "revision": 1,
+    "brief": "경사지에 솟은 호텔탑과 낮은 클럽동, 오아시스 야외 수영장",
+    "massConcept": "경사지에 솟은 호텔탑과 낮은 클럽동, 오아시스 야외 수영장",
+    "concept": "경사지에 솟은 호텔탑과 낮은 클럽동, 오아시스 야외 수영장",
+    "batch": "2026-12-requested",
+    "buildingId": "BLD-0515",
+    "reviewStatus": "실물·설계 도판 대조 완료",
+    "referenceStatus": "제작 메모에 시점별 관찰 기록",
+    "sources": [
+      "https://www.goody25.com/mind9869423"
+    ],
+    "voxels": 27106,
+    "triangles": 1864,
+    "voxelMeters": 1.7,
+    "dimensions": [
+      124.1,
+      90.1,
+      100.3
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#b6b2ab",
+      "#c7c3b7",
+      "#e3dfd0",
+      "#7f9fa7",
+      "#a6b2b3",
+      "#526e77",
+      "#80babc",
+      "#786953",
+      "#345e51",
+      "#64866a"
+    ],
+    "views": [
+      "PT-553_BanyanSeoul_v01-rear.png",
+      "PT-553_BanyanSeoul_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-555",
+    "name": "노원교보타워 · 교보생명 상계동 사옥",
+    "district": "노원구",
+    "english": "NowonKyobo",
+    "description": "벽돌 원호를 따라 늘어선 작은 창, 중앙의 높은 세로 홈과 양쪽의 낮은 날개",
+    "filename": "PT-555_NowonKyobo_v01",
+    "revision": 1,
+    "brief": "벽돌 원호를 따라 늘어선 작은 창, 중앙의 높은 세로 홈과 양쪽의 낮은 날개",
+    "massConcept": "벽돌 원호를 따라 늘어선 작은 창, 중앙의 높은 세로 홈과 양쪽의 낮은 날개",
+    "concept": "벽돌 원호를 따라 늘어선 작은 창, 중앙의 높은 세로 홈과 양쪽의 낮은 날개",
+    "batch": "2026-12-requested",
+    "buildingId": "BLD-0517",
+    "reviewStatus": "실물·설계 도판 대조 완료",
+    "referenceStatus": "제작 메모에 시점별 관찰 기록",
+    "sources": [
+      "https://www.aurum.re.kr/Bits/BuildingDoc.aspx?num=185&page=1&tb=A"
+    ],
+    "voxels": 35417,
+    "triangles": 1974,
+    "voxelMeters": 1.4,
+    "dimensions": [
+      65.8,
+      56,
+      54.599999999999994
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#a46d57",
+      "#526e77",
+      "#c7c3b7",
+      "#657f88"
+    ],
+    "views": [
+      "PT-555_NowonKyobo_v01-rear.png",
+      "PT-555_NowonKyobo_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-558",
+    "name": "대법원 서초 청사",
+    "district": "서초구",
+    "english": "SupremeCourt",
+    "description": "가운데 갈라진 높은 본관과 양쪽 낮은 날개동, 회차 마당과 이어지는 주현관",
+    "filename": "PT-558_SupremeCourt_v01",
+    "revision": 1,
+    "brief": "가운데 갈라진 높은 본관과 양쪽 낮은 날개동, 회차 마당과 이어지는 주현관",
+    "massConcept": "가운데 갈라진 높은 본관과 양쪽 낮은 날개동, 회차 마당과 이어지는 주현관",
+    "concept": "가운데 갈라진 높은 본관과 양쪽 낮은 날개동, 회차 마당과 이어지는 주현관",
+    "batch": "2026-12-requested",
+    "buildingId": "BLD-0520",
+    "reviewStatus": "실물·설계 도판 대조 완료",
+    "referenceStatus": "제작 메모에 시점별 관찰 기록",
+    "sources": [
+      "https://en.fnnews.com/news/202510271057291372"
+    ],
+    "voxels": 43018,
+    "triangles": 2622,
+    "voxelMeters": 2.5,
+    "dimensions": [
+      192.5,
+      117.5,
+      147.5
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#e3dfd0",
+      "#657f88",
+      "#526e77",
+      "#c7c3b7",
+      "#b6b2ab",
+      "#849473"
+    ],
+    "views": [
+      "PT-558_SupremeCourt_v01-rear.png",
+      "PT-558_SupremeCourt_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-563",
+    "name": "서울역 · 신역사",
+    "district": "중구",
+    "english": "SeoulStation",
+    "description": "광장에서 올라가는 계단, 대합실을 감싼 큰 유리 정면과 앞으로 내민 지붕",
+    "filename": "PT-563_SeoulStation_v01",
+    "revision": 1,
+    "brief": "광장에서 올라가는 계단, 대합실을 감싼 큰 유리 정면과 앞으로 내민 지붕",
+    "massConcept": "광장에서 올라가는 계단, 대합실을 감싼 큰 유리 정면과 앞으로 내민 지붕",
+    "concept": "광장에서 올라가는 계단, 대합실을 감싼 큰 유리 정면과 앞으로 내민 지붕",
+    "batch": "2026-12-requested",
+    "buildingId": "BLD-0525",
+    "reviewStatus": "실물·설계 도판 대조 완료",
+    "referenceStatus": "제작 메모에 시점별 관찰 기록",
+    "sources": [
+      "https://ameblo.jp/kupo0925/entry-12948878351.html"
+    ],
+    "voxels": 49152,
+    "triangles": 984,
+    "voxelMeters": 3,
+    "dimensions": [
+      243,
+      84,
+      159
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#a6b2b3",
+      "#b6b2ab",
+      "#7f9fa7",
+      "#e3dfd0",
+      "#c7c3b7"
+    ],
+    "views": [
+      "PT-563_SeoulStation_v01-rear.png",
+      "PT-563_SeoulStation_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-565",
+    "name": "우영미 이태원 플래그십",
+    "district": "용산구",
+    "english": "Wooyoungmi",
+    "description": "언덕 아래 석재 현관과 위쪽 골목을 둥글게 도는 유리블록 벽, 평평한 옥상 정원",
+    "filename": "PT-565_Wooyoungmi_v01",
+    "revision": 1,
+    "brief": "언덕 아래 석재 현관과 위쪽 골목을 둥글게 도는 유리블록 벽, 평평한 옥상 정원",
+    "massConcept": "언덕 아래 석재 현관과 위쪽 골목을 둥글게 도는 유리블록 벽, 평평한 옥상 정원",
+    "concept": "언덕 아래 석재 현관과 위쪽 골목을 둥글게 도는 유리블록 벽, 평평한 옥상 정원",
+    "batch": "2026-12-requested",
+    "buildingId": "BLD-0527",
+    "reviewStatus": "실물·설계 도판 대조 완료",
+    "referenceStatus": "제작 메모에 시점별 관찰 기록",
+    "sources": [
+      "https://www.wallpaper.com/architecture/wooyoungmi-seoul-flagship-store-korea"
+    ],
+    "voxels": 21512,
+    "triangles": 1782,
+    "voxelMeters": 0.7,
+    "dimensions": [
+      27.299999999999997,
+      21,
+      21.7
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#b6b2ab",
+      "#bec9c6",
+      "#9daead",
+      "#526e77",
+      "#849473",
+      "#c7c3b7"
+    ],
+    "views": [
+      "PT-565_Wooyoungmi_v01-rear.png",
+      "PT-565_Wooyoungmi_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-569",
+    "name": "서울스퀘어",
+    "district": "중구",
+    "english": "SeoulSquare",
+    "description": "서울역과 마주보는 넓은 붉은 정면, 촘촘한 창 사이 세로 기둥과 낮은 가로층",
+    "filename": "PT-569_SeoulSquare_v01",
+    "revision": 1,
+    "brief": "서울역과 마주보는 넓은 붉은 정면, 촘촘한 창 사이 세로 기둥과 낮은 가로층",
+    "massConcept": "서울역과 마주보는 넓은 붉은 정면, 촘촘한 창 사이 세로 기둥과 낮은 가로층",
+    "concept": "서울역과 마주보는 넓은 붉은 정면, 촘촘한 창 사이 세로 기둥과 낮은 가로층",
+    "batch": "2026-12-requested",
+    "buildingId": "BLD-0531",
+    "reviewStatus": "실물·설계 도판 대조 완료",
+    "referenceStatus": "제작 메모에 시점별 관찰 기록",
+    "sources": [
+      "https://v.daum.net/v/20160702070905762?s=print_news"
+    ],
+    "voxels": 35293,
+    "triangles": 3304,
+    "voxelMeters": 2.4,
+    "dimensions": [
+      136.79999999999998,
+      108,
+      69.6
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#a46d57",
+      "#526e77",
+      "#ac785d",
+      "#b6b2ab"
+    ],
+    "views": [
+      "PT-569_SeoulSquare_v01-rear.png",
+      "PT-569_SeoulSquare_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-557",
+    "name": "서리풀 보이는 수장고 · 공모 당선안",
+    "district": "서초구",
+    "english": "SeoripulStorage",
+    "description": "정원에 열린 기단 위로 밝은 수장층이 서고 중앙에는 여러 층 높이의 원형 채광 공간이 열린다.",
+    "filename": "PT-557_SeoripulStorage_v01",
+    "revision": 1,
+    "brief": "정원에 열린 기단 위로 밝은 수장층이 서고 중앙에는 여러 층 높이의 원형 채광 공간이 열린다.",
+    "massConcept": "정원에 열린 기단 위로 밝은 수장층이 서고 중앙에는 여러 층 높이의 원형 채광 공간이 열린다.",
+    "concept": "정원에 열린 기단 위로 밝은 수장층이 서고 중앙에는 여러 층 높이의 원형 채광 공간이 열린다.",
+    "batch": "2026-12-requested",
+    "buildingId": "BLD-0519",
+    "reviewStatus": "실물·설계 도판 대조 완료",
+    "referenceStatus": "제작 메모에 시점별 관찰 기록",
+    "sources": [
+      "https://www.archdaily.com/1012878/herzog-and-de-meuron-win-competition-for-seoripul-an-open-art-storage-facility-in-seoul-south-korea"
+    ],
+    "voxels": 39939,
+    "triangles": 1600,
+    "voxelMeters": 1.5,
+    "dimensions": [
+      73.5,
+      61.5,
+      70.5
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#849473",
+      "#7f9fa7",
+      "#c7c3b7",
+      "#a48a69",
+      "#d0d5cd",
+      "#e0e2d7",
+      "#e3dfd0",
+      "#786953",
+      "#345e51",
+      "#64866a"
+    ],
+    "views": [
+      "PT-557_SeoripulStorage_v01-rear.png",
+      "PT-557_SeoripulStorage_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-562",
+    "name": "피크닉 · 회현동 본관과 별관",
+    "district": "중구",
+    "english": "Piknic",
+    "description": "벽돌 공장 본관과 유리 온실 옆 높은 별관. 경사 골목을 따라 노출된 계단과 지붕 테라스로 오른다.",
+    "filename": "PT-562_Piknic_v01",
+    "revision": 1,
+    "brief": "벽돌 공장 본관과 유리 온실 옆 높은 별관. 경사 골목을 따라 노출된 계단과 지붕 테라스로 오른다.",
+    "massConcept": "벽돌 공장 본관과 유리 온실 옆 높은 별관. 경사 골목을 따라 노출된 계단과 지붕 테라스로 오른다.",
+    "concept": "벽돌 공장 본관과 유리 온실 옆 높은 별관. 경사 골목을 따라 노출된 계단과 지붕 테라스로 오른다.",
+    "batch": "2026-12-requested",
+    "buildingId": "BLD-0524",
+    "reviewStatus": "실물·설계 도판 대조 완료",
+    "referenceStatus": "제작 메모에 시점별 관찰 기록",
+    "sources": [
+      "https://monthlyart.com/%ED%9A%8C%ED%98%84%EB%8F%99%EC%97%90-%ED%94%BC%ED%81%AC%EB%8B%89piknic%EA%B0%88%EA%B9%8C-%EC%8B%A0%EC%83%9D-%EB%B3%B5%ED%95%A9%EB%AC%B8%ED%99%94%EA%B3%B5%EA%B0%84-%ED%94%BC%ED%81%AC%EB%8B%89/"
+    ],
+    "voxels": 19694,
+    "triangles": 958,
+    "voxelMeters": 0.85,
+    "dimensions": [
+      45.05,
+      19.55,
+      38.25
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#a46d57",
+      "#7f9fa7",
+      "#526e77",
+      "#a6b2b3",
+      "#a48a69",
+      "#e3dfd0",
+      "#b6b2ab",
+      "#786953",
+      "#345e51",
+      "#64866a",
+      "#aa776a",
+      "#657f88",
+      "#b78a78",
+      "#b69180",
+      "#b58072"
+    ],
+    "views": [
+      "PT-562_Piknic_v01-rear.png",
+      "PT-562_Piknic_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
+    ]
+  },
+  {
+    "id": "PT-566",
+    "name": "이슬람교 서울중앙성원",
+    "district": "용산구",
+    "english": "CentralMosque",
+    "description": "흰 기단과 아치 세 개가 있는 중앙 현관, 두 첨탑 아래로 연결된 긴 계단",
+    "filename": "PT-566_CentralMosque_v01",
+    "revision": 1,
+    "brief": "흰 기단과 아치 세 개가 있는 중앙 현관, 두 첨탑 아래로 연결된 긴 계단",
+    "massConcept": "흰 기단과 아치 세 개가 있는 중앙 현관, 두 첨탑 아래로 연결된 긴 계단",
+    "concept": "흰 기단과 아치 세 개가 있는 중앙 현관, 두 첨탑 아래로 연결된 긴 계단",
+    "batch": "2026-12-requested",
+    "buildingId": "BLD-0528",
+    "reviewStatus": "실물·설계 도판 대조 완료",
+    "referenceStatus": "제작 메모에 시점별 관찰 기록",
+    "sources": [
+      "https://archive.much.go.kr/data/01/folderView.do?idnbr=2016038572&jobdirSeq=595"
+    ],
+    "voxels": 23747,
+    "triangles": 1320,
+    "voxelMeters": 1.2,
+    "dimensions": [
+      61.199999999999996,
+      43.199999999999996,
+      54
+    ],
+    "palette": [
+      "#9a8c73",
+      "#bec4b5",
+      "#e3dfd0",
+      "#526e77",
+      "#c7c3b7",
+      "#a1aba3",
+      "#a6b2b3"
+    ],
+    "views": [
+      "PT-566_CentralMosque_v01-rear.png",
+      "PT-566_CentralMosque_v01-top.png"
+    ],
+    "viewLabels": [
+      "반대편 보기",
+      "배치 보기"
     ]
   }
 ]

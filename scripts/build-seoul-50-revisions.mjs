@@ -351,6 +351,8 @@ for(const id of process.argv.slice(2)){
   assert.ok(recipes[id],'Unknown revision '+id);
   const [revision,revise,note]=recipes[id],row=manifest.find(x=>x.id===id);
   const memo=path.join(root,'docs/modeling/records',id+'_'+revision+'.md');
+  // This generator reproduces the December 11 revisions from their original voxel studies.
+  assert.match(fs.readFileSync(memo,'utf8'),/^guide: buildings@1\.12\r?$/m,'Use the reconstruction generator for newly designed massing');
   run('record-model.mjs','--check-sources',memo);
   const original=fs.readFileSync(path.join(base,row.filename+'.glb'));
   const src=JSON.parse(fs.readFileSync(path.join(base,row.filename+'.voxels.json')));
@@ -373,7 +375,7 @@ for(const id of process.argv.slice(2)){
   run('record-model.mjs',memo,file);
   run('record-model.mjs','--check',memo,file);
   const existing=catalog.find(x=>x.id===id);
-  if(existing){existing.versions=existing.versions.filter(v=>v.key!==revision).concat(current);existing.note=note;}
+  if(existing){existing.versions=existing.versions.filter(v=>v.key!==revision).concat(current).sort((a,b)=>Number(a.key.slice(1))-Number(b.key.slice(1)));if(existing.versions.at(-1).key===revision)existing.note=note;}
   else catalog.push({id,name:row.name,type:row.district,category:'building',note,versions:[old,current]});
   fs.writeFileSync(catalogFile,JSON.stringify(catalog,null,2)+'\n');
 }

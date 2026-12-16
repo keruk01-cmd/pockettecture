@@ -200,7 +200,8 @@ function selectEntry(id){
   document.querySelectorAll('[data-group]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.group===entry.category)));
   for(const [i,s] of selectors.entries()){
     s.replaceChildren(...entry.versions.map(v=>new Option(v.key,v.key)));
-    s.selectedIndex=entry.versions.length-2+i;
+    s.selectedIndex=Math.max(0,entry.versions.length-2+i);
+    s.disabled=entry.versions.length===1;
   }
   byId('type').textContent=entry.type;
   byId('feature').hidden=!entry.reviewView;
@@ -225,7 +226,7 @@ byId('feature').onclick=()=>{
   view(new THREE.Vector3(...v.direction),fit*v.distance,focus);
 };
 byId('front').onclick=()=>view(entry?.category==='animal'?new THREE.Vector3(1,0,0):new THREE.Vector3(0,0,1));
-byId('side').onclick=()=>view(new THREE.Vector3(0,0,1));
+byId('side').onclick=()=>view(entry?.category==='animal'?new THREE.Vector3(0,0,1):new THREE.Vector3(1,0,0));
 for(const button of poseButtons){
   button.onclick=()=>{
     animalPose=button.dataset.pose;

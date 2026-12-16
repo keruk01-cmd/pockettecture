@@ -22,6 +22,40 @@ const origin={longitude:126.991,latitude:37.566};
 function fixture(){const p=Object.create(PlanetScene.prototype);Object.assign(p,{radius:PLANET_RADIUS,models:new THREE.Group(),studyModels:new THREE.Group(),visited:new Set(),terrain:{height:()=>0},previewReveal:null,person:new THREE.Group(),origin:{...origin},viewCenter:{...origin},targetCenter:{...origin},displayPosition:null,position:null,following:false,flight:null});return p;}
 const fix=p=>({...p,accuracy:5,timestamp:Date.now()});
 
+test('the camera can frame the plaza but has no avatar until a Seoul fix',()=>{
+ const p=fixture();
+ Object.assign(p,{avatar:new THREE.Group(),sky:{bearing:()=>.6},terrain:{height:()=>120}});
+ p.startCamera();
+ assert.equal(p.person.visible,false);
+ p.updatePosition(fix({longitude:129.07,latitude:35.17}));
+ assert.equal(p.person.visible,false);p.updatePosition(null);
+ assert.equal(p.position,null);assert.equal(p.displayPosition,null);
+ assert.equal(p.visited.size,0);
+ assert.equal(p.altitude,182);assert.equal(p.yaw,.6);
+ const target=fromMeters(150,40,origin);
+ p.updatePosition(fix(target));p.focusAvatar(target);
+ assert.equal(p.flight.duration,1);
+ assert.deepEqual(p.displayPosition,target);
+ assert.equal(p.targetDistance,205);
+ assert.equal(p.avatarFrame,true);
+ p.faceSky();
+ assert.equal(p.avatarFrame,false);
+ assert.equal(p.targetYaw,.6);
+ assert.equal(p.targetPitch,7);
+});
+
+test('night light follows the avatar and turns off in daylight or away from the user',()=>{
+ const p=fixture();
+ Object.assign(p,{camera:new THREE.PerspectiveCamera(),avatarLamp:new THREE.PointLight(),avatarView:{value:new THREE.Vector3()},
+  lanterns:[],sky:{lightCycle:{value:0}},distance:205,yaw:0});
+ p.camera.position.z=205;p.updatePosition(fix(origin));p.lightLandmarks();
+ assert.ok(p.avatarLamp.intensity>0&&p.avatarView.value.z>0);
+ p.person.position.x+=8;p.lightLandmarks();assert.equal(p.avatarLamp.position.x,8);
+ p.sky.lightCycle.value=1;p.lightLandmarks();assert.equal(p.avatarLamp.intensity,0);
+ p.sky.lightCycle.value=0;p.person.visible=false;p.lightLandmarks();
+ assert.equal(p.avatarLamp.intensity,0);assert.equal(p.avatarView.value.z,0);
+});
+
 test('tile commits update during dragging, wait for complete tiles, and coalesce duplicate idle events',()=>{
  const p=fixture();let moving=false,loaded=false,rebuilds=0,paints=0,city=0,routes=0;
  p.pointers=new Map([[1,{x:1,y:1}]]);p.map={getCenter:()=>({lng:127,lat:37.56}),getZoom:()=>15,isMoving:()=>moving,areTilesLoaded:()=>loaded};
@@ -73,7 +107,8 @@ test('development preview keeps unexplored models colored without changing explo
 
 test('study GLBs share the map sphere and hide outside their geographic neighborhood',()=>{
  const p=fixture();p.content=new THREE.Group();p.studyModels=new THREE.Group();const root=new THREE.Group();
- p.addStudyModel('PT-005',root,origin);assert.equal(p.studyModels.parent,p.content);assert.equal(p.studyModels.children[0].children[0],root);assert.equal(p.studyModels.children[0].visible,true);
+ p.addStudyModel('PT-005',root,origin);assert.equal(p.studyModels.parent,p.content);assert.equal(p.studyModels.children[0].children[0],root);assert.equal(p.studyModels.children[0].visible,false);
+ p.studyModels.children[0].userData.motion.start-=1000;p.placeStudyModels();assert.equal(p.studyModels.children[0].visible,true);
  p.viewCenter=fromMeters(5000,0,origin);p.placeStudyModels();assert.equal(p.studyModels.children[0].visible,false);
  p.viewCenter={...origin};p.placeStudyModels();assert.equal(p.studyModels.children[0].visible,true);
 });
@@ -133,4 +168,28 @@ test('moving origin follows every movement frame while cached geographic anchors
  const p=fixture();p.ground=new THREE.Mesh(new THREE.PlaneGeometry());p.city=new THREE.Group();const anchor=fromMeters(600,-300,origin),point={...localMeters(anchor,origin),height:50};p.ground.geometry.userData.surfacePoints=[point];
  for(let i=1;i<=20;i++){p.viewCenter=fromMeters(i*10,0,origin);p.advanceOrigin();assert.deepEqual(p.origin,p.viewCenter);const recovered=fromMeters(point.x,point.z,p.origin);assert.ok(Math.abs(recovered.longitude-anchor.longitude)<1e-10);assert.ok(Math.abs(recovered.latitude-anchor.latitude)<1e-10);assert.equal(point.height,50);}
  p.ground.geometry.dispose();p.ground.material.dispose();
+});
+
+test('a small pan updates the globe orientation without rebuilding terrain buffers',()=>{
+ const p=fixture();p.radius=30000;p.world=new THREE.Group();p.viewCenter=fromMeters(16,0,origin);
+ p.advanceOrigin();p.alignWorld();assert.deepEqual(p.origin,origin);
+ const {x,z}=localMeters(p.viewCenter,p.origin);
+ const normal=new THREE.Vector3(Math.sin(x/p.radius),Math.cos(x/p.radius),z/p.radius).normalize().applyQuaternion(p.world.quaternion);
+ assert.ok(normal.distanceTo(new THREE.Vector3(0,1,0))<1e-7);
+});
+
+test('split a city after its individual models arrive and finish at their anchors',()=>{
+ const p=fixture(),marker=new THREE.Group(),members=['a','b','c'].map(id=>({id,name:id,...origin}));
+ marker.userData={coordinate:origin,members};
+ Object.assign(p,{groupedLandmarks:new Set(),distance:250,openingCities:new Map([['city',{marker,queued:0}]])});
+ p.animateCityOpenings(3000);
+ assert.equal(p.openingCities.size,1);
+ for(const member of members){const model=new THREE.Group();model.userData.id=member.id;p.studyModels.add(model);}
+ const frame=t=>{
+  p.studyModels.children.forEach((model,i)=>{model.position.set(12*(i+1),0,0);model.visible=true;model.scale.setScalar(.6);});
+  p.animateCityOpenings(t);
+ };
+ frame(3100);assert.ok(p.studyModels.children.every(model=>!model.visible));
+ frame(3375);assert.ok(p.studyModels.children.every(model=>model.visible&&model.scale.x>0&&model.scale.x<.6));
+ frame(3650);assert.equal(p.openingCities.size,0);assert.equal(p.studyModels.children[2].position.x,36);
 });

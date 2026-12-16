@@ -1,3 +1,4 @@
+import {runtimeModelUrl} from './mobileModels';
 import {useEffect,useRef,useState} from 'react';
 import {Map,setWorkerUrl} from 'maplibre-gl';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
@@ -25,7 +26,7 @@ export default function StudyMap(){
    map.on('load',()=>{if(!active)return;target.showStudy(anchors[selection.current]);mapLoaded=true;setReady(true);if(modelsLoaded)setStatus('');});
    void fetch(BASE+'manifest.json',{signal:controller.signal}).then(r=>{if(!r.ok)throw Error();return r.json();}).then(async(list:Study[])=>{
     if(!active)return;setStudies(list);
-    await Promise.all(list.map(async(study,i)=>{const response=await fetch(BASE+study.filename+'.glb',{signal:controller.signal});if(!response.ok)throw Error();const gltf=await new GLTFLoader().parseAsync(await response.arrayBuffer(),BASE);if(!active){release(gltf.scene);return;}
+    await Promise.all(list.map(async(study,i)=>{const response=await fetch(runtimeModelUrl(BASE+study.filename+'.glb'),{signal:controller.signal});if(!response.ok)throw Error();const gltf=await new GLTFLoader().parseAsync(await response.arrayBuffer(),BASE);if(!active){release(gltf.scene);return;}
      const root=gltf.scene,bounds=new THREE.Box3().setFromObject(root),extent=bounds.getSize(new THREE.Vector3()),center=bounds.getCenter(new THREE.Vector3()),scale=70/Math.max(extent.x,extent.y,extent.z);root.scale.setScalar(scale);root.position.set(-center.x*scale,-bounds.min.y*scale,-center.z*scale);
      const holder=new THREE.Group();holder.add(root);models.current[i]=holder;holder.scale.setScalar(scaleRef.current);target.addStudyModel(study.id,holder,anchors[i]);
     }));modelsLoaded=true;if(active&&mapLoaded)setStatus('');

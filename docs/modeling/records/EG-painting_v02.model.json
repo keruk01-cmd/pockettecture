@@ -1,0 +1,35 @@
+{
+  "modelId": "EG-painting",
+  "revision": "v02",
+  "guide": "discoveries@1.5",
+  "guideDocument": "docs/modeling/animals-and-easter-eggs.md",
+  "guideSha256": "0de8d5ff9bcf38f0f2529d97055d4dbb543683240d85a78cd7ae1c4bd6e74181",
+  "memo": "docs/modeling/records/EG-painting_v02.md",
+  "memoSha256": "b835aef9cc37b6267b32a97f9749f972c433f74f8d14f4da55ecd913008db0bd",
+  "artifacts": [
+    {
+      "file": "apps/web/src/mapEggs.ts",
+      "sha256": "b385264a13e07bd32f76067962140effd7947925d0edd392873cbc866bdd00a5"
+    },
+    {
+      "file": "apps/web/src/reviewedAnimals.ts",
+      "sha256": "d06c31869e46428b0e559e9ce7b4657d8b7a04861dce07d1684c638b69a54a00"
+    },
+    {
+      "file": "scripts/animal-study-shapes.mjs",
+      "sha256": "bae242b2aebb7e6657507bc0f6d008c5dccde215597e34ce4acc3c672b5daabd"
+    },
+    {
+      "file": "scripts/animal-study-motion.mjs",
+      "sha256": "ea2a87b00261ccc3782cc4768bbc02030c8f29b51bd5311bda435d70f60ed752"
+    },
+    {
+      "file": "apps/web/src/habitatFigures.ts",
+      "sha256": "6ba899714792dc2586d92a9f49b8c3af4beef96d7db4d7c3b6fe25d7f5870546"
+    },
+    {
+      "file": "apps/web/src/animalFigures.ts",
+      "sha256": "3adaadb55dd05075b054a8e1d9bb224cf60e6bec86d4a754e394c5518bd5da5c"
+    }
+  ]
+}

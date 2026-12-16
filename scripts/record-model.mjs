@@ -6,6 +6,7 @@ import {fileURLToPath} from 'node:url';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const guidePaths = {
+  pixelate: 'docs/PIXELATE_Design_Guide_v0.4.md',
   buildings: 'docs/modeling/buildings.md',
   discoveries: 'docs/modeling/animals-and-easter-eggs.md'
 };
@@ -54,7 +55,7 @@ function checkBuildingSources(memo, flexibleViews) {
 
 // A memo identifies one authored revision. Derived meshes and procedural source
 // can both be named as artifacts of that revision.
-function main(args) {
+async function main(args) {
   const runAt = args.indexOf('--run');
   const generator = runAt < 0 ? [] : args.splice(runAt).slice(1);
   const check = args[0] === '--check';
@@ -73,12 +74,14 @@ function main(args) {
     return value;
   };
   const modelId = field('modelId'), revision = field('revision'), guide = field('guide');
-  const match = /^(buildings|discoveries)@(\d+\.\d+(?:\.\d+)?)$/.exec(guide);
+  const match = /^(buildings|discoveries|pixelate)@(\d+\.\d+(?:\.\d+)?)$/.exec(guide);
   if (!match) throw Error('알 수 없는 제작 지침: ' + guide);
+  if (match[1] === 'pixelate' && !modelId.startsWith('ENV-')) throw Error('PIXELATE 환경 모델은 ENV- ID를 사용하세요.');
   const currentPath = guidePaths[match[1]];
   const candidates = [currentPath, 'docs/modeling/archive/' + guide + '.md'];
   const guideFile = candidates.find(file => {
     const absolute = path.join(root, file);
+    if (match[1] === 'pixelate') return fs.existsSync(absolute) && textFile(absolute).split('\n').some(line=>line.startsWith('> Version '+match[2]+' · '));
     return fs.existsSync(absolute) && textFile(absolute).split('\n').includes('제작 지침 버전: ' + guide);
   });
   if (!guideFile) throw Error('해당 버전의 지침 원문을 찾을 수 없습니다: ' + guide);
@@ -98,6 +101,14 @@ function main(args) {
   }
   if (runAt >= 0) execFileSync(process.execPath, generator, {stdio:'inherit'});
 
+  if (match[1]==='buildings' && (major>1 || minor>=13)) {
+    const {inspectSupports}=await import('./inspect-seoul-supports.mjs');
+    const {approachProfiles}=await import('./check-seoul-approaches.mjs');
+    for (const file of artifacts.filter(name=>name.toLowerCase().endsWith('.glb'))) {
+      const {detached}=await inspectSupports(path.resolve(file),approachProfiles[modelId+'_'+revision]);
+      if(detached.length)throw Error(modelId+' · 받침에서 떨어진 부품 '+detached.length+'개. 가장 큰 부품의 격자 좌표 '+JSON.stringify(detached[0]));
+    }
+  }
   const record = {
     modelId, revision, guide, guideDocument:currentPath, guideSha256:guideDigest,
     memo:repoPath(memoPath), memoSha256:sha256(memo),
@@ -116,5 +127,5 @@ function main(args) {
   console.log((check ? '확인 ' : '기록 ') + repoPath(output));
 }
 
-try { main(process.argv.slice(2)); }
+try { await main(process.argv.slice(2)); }
 catch (error) { console.error(error.message); process.exitCode = 1; }

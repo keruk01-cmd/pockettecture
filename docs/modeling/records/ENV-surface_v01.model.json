@@ -1,0 +1,43 @@
+{
+  "modelId": "ENV-surface",
+  "revision": "v01",
+  "guide": "pixelate@0.6",
+  "guideDocument": "docs/PIXELATE_Design_Guide_v0.4.md",
+  "guideSha256": "b5da44ed9a5f0ea3828d6f8ea7007e947fa1bfee90caee07bd565d4127c19276",
+  "memo": "docs/modeling/records/ENV-surface_v01.md",
+  "memoSha256": "e0a2af1ad2d0bd90619f1ea32258a8799dca5eed2201d6dcff9e5d2cb34fd6f1",
+  "artifacts": [
+    {
+      "file": "apps/web/src/wavePattern.ts",
+      "sha256": "7856ded7d9e4072514860c88f7be936c3cd4768fe88dbf61a18b552d5ff18130"
+    },
+    {
+      "file": "apps/web/src/naturalSurface.ts",
+      "sha256": "815648a49424b0d62f1ac7f12e7a26c437686ce514f562728d1ff96d7042515d"
+    },
+    {
+      "file": "apps/web/src/cityLight.ts",
+      "sha256": "645b8ff7fcf64a3714277e5eccd32cb1f14b758484d4e12c0fb16b41864c50ab"
+    },
+    {
+      "file": "apps/web/src/trafficAppearance.ts",
+      "sha256": "387c3c7983ab310dd56ea7164059a4432a0427c332d7443a40b947085efc95a5"
+    },
+    {
+      "file": "apps/web/src/CityLife.ts",
+      "sha256": "5f622b4680af75d83a65d5050d2ebf67aba9e87fbb0d6a0924ce05a431e1daa5"
+    },
+    {
+      "file": "apps/web/src/skyArt.ts",
+      "sha256": "045ce95d9e3c2fbcc02318c2b14eca370afbbf8304e15c8f442acb33b6069acf"
+    },
+    {
+      "file": "apps/web/src/WeatherSky.ts",
+      "sha256": "2d94cb2046ae022cf4b4e0d959511d7eda9cac360528eae7807147b9d33ddbc2"
+    },
+    {
+      "file": "apps/web/src/PlanetScene.ts",
+      "sha256": "80e1f86e757341492dac381ed792bdd480da88c7f22bae53745d7341a2f3fd6e"
+    }
+  ]
+}

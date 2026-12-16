@@ -1,0 +1,27 @@
+{
+  "modelId": "ENV-surface",
+  "revision": "v04",
+  "guide": "pixelate@0.9",
+  "guideDocument": "docs/PIXELATE_Design_Guide_v0.4.md",
+  "guideSha256": "5674a3ce394564c5e35b8391dc9aa14c14b35eaf3f870a3804e9fca69a0395b8",
+  "memo": "docs/modeling/records/ENV-surface_v04.md",
+  "memoSha256": "5e5dce5fa1cdd6503c0f335133c87f84d3fc5a32026c7514a951f0d5b097850f",
+  "artifacts": [
+    {
+      "file": "apps/web/src/cloudLayers.ts",
+      "sha256": "7ee5edef238dedfb858e5e68e2eb309ebb0497aa7a231fdf697806c4ac2d1d7b"
+    },
+    {
+      "file": "apps/web/src/WeatherSky.ts",
+      "sha256": "7d451d339dae9ebc70e2401d2fe129fb346cb303218e68115994bbd72179deb1"
+    },
+    {
+      "file": "apps/web/src/DistantTerrain.ts",
+      "sha256": "44977101b29087a6396a03c2a9e125490d6618f93623d8d4c9ae35f2e627737f"
+    },
+    {
+      "file": "apps/web/src/PlanetScene.ts",
+      "sha256": "f662d90b2933a903829b42ce5050ad3cb0ab7a8b6741dae23b4ad17559a1e0ef"
+    }
+  ]
+}

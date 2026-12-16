@@ -929,7 +929,7 @@
     "category": "building",
     "phase": 1,
     "reference": "./seoul-50.html#PT-519",
-    "note": "중앙 여객홀의 높이와 깊이, 양끝 금속 외피와 안쪽 유리 출입면을 광장과 상공에서 확인하세요.",
+    "note": "금속 띠 안의 유리 여객홀과 현관",
     "versions": [
       {
         "key": "v01",
@@ -953,6 +953,14 @@
         "bytes": 52028,
         "gzip": 17925,
         "triangles": 2134,
+        "meshes": 3
+      },
+      {
+        "key": "v04",
+        "url": "models/PT-519_v04.glb",
+        "bytes": 16592,
+        "gzip": 5160,
+        "triangles": 572,
         "meshes": 3
       }
     ]
@@ -1040,12 +1048,12 @@
   },
   {
     "id": "PT-265",
-    "name": "서울숲 디타워",
-    "type": "3차 · 매스 검토본",
+    "name": "아크로 서울포레스트 · 서울숲 디타워",
+    "type": "복합단지",
     "category": "building",
     "phase": 3,
-    "reference": "https://place.map.kakao.com/206584319",
-    "note": "주거 타워 옆 33층 업무동의 수직 외피을 중심으로 원본과 비교하세요. 공개 공간자료를 큐브로 옮긴 1차 시안이며 개구부·입면 검수가 남았습니다.",
+    "reference": "https://junglim.com/acro-seoul-forest/",
+    "note": "십자 평면의 주거동 두 동, 바둑판 무늬 업무동과 낮은 유리 공연장",
     "versions": [
       {
         "key": "v01",
@@ -1061,6 +1069,22 @@
         "bytes": 113656,
         "gzip": 32848,
         "triangles": 3104,
+        "meshes": 3
+      },
+      {
+        "key": "v03",
+        "url": "models/PT-265_v03.glb",
+        "bytes": 128924,
+        "gzip": 38927,
+        "triangles": 4538,
+        "meshes": 3
+      },
+      {
+        "key": "v04",
+        "url": "models/PT-265_v04.glb",
+        "bytes": 140380,
+        "gzip": 40862,
+        "triangles": 4514,
         "meshes": 3
       }
     ]
@@ -2239,7 +2263,7 @@
     "name": "종묘 정전",
     "type": "종로구",
     "category": "building",
-    "note": "월대 앞 신로와 긴 기둥열 뒤로 물러난 신실 문을 비교하세요.",
+    "note": "긴 월대 위 19칸 툇간과 신실",
     "versions": [
       {
         "key": "v02",
@@ -2256,6 +2280,14 @@
         "gzip": 14228,
         "triangles": 1718,
         "meshes": 3
+      },
+      {
+        "key": "v04",
+        "url": "models/PT-002_v04.glb",
+        "bytes": 23324,
+        "gzip": 7624,
+        "triangles": 942,
+        "meshes": 2
       }
     ],
     "phase": 2,
@@ -2266,7 +2298,7 @@
     "name": "경복궁 근정전",
     "type": "종로구",
     "category": "building",
-    "note": "두 월대 난간이 끊기는 계단과 들린 처마 귀를 비교하세요.",
+    "note": "겹월대 위 세 계단과 팔작지붕",
     "versions": [
       {
         "key": "v01",
@@ -2283,6 +2315,14 @@
         "gzip": 15010,
         "triangles": 1972,
         "meshes": 2
+      },
+      {
+        "key": "v03",
+        "url": "models/PT-112_v03.glb",
+        "bytes": 44372,
+        "gzip": 15067,
+        "triangles": 1908,
+        "meshes": 2
       }
     ],
     "phase": 2,
@@ -2293,7 +2333,7 @@
     "name": "명동대성당",
     "type": "중구",
     "category": "building",
-    "note": "첨탑 반대편의 다각 후진과 양 측랑의 버팀벽을 확인하세요.",
+    "note": "시계탑과 첨탑, 측랑 창과 후진",
     "versions": [
       {
         "key": "v01",
@@ -2310,6 +2350,14 @@
         "gzip": 34504,
         "triangles": 3866,
         "meshes": 2
+      },
+      {
+        "key": "v03",
+        "url": "models/PT-135_v03.glb",
+        "bytes": 26248,
+        "gzip": 8357,
+        "triangles": 954,
+        "meshes": 2
       }
     ],
     "phase": 2,
@@ -2320,7 +2368,7 @@
     "name": "서울로봇인공지능과학관",
     "type": "도봉구",
     "category": "building",
-    "note": "둥근 외피 아래 열린 중앙 출입구와 경사진 양옆 벽을 확인하세요.",
+    "note": "은빛 외피 아래의 아치형 입구",
     "versions": [
       {
         "key": "v01",
@@ -2337,6 +2385,14 @@
         "gzip": 37840,
         "triangles": 5358,
         "meshes": 3
+      },
+      {
+        "key": "v03",
+        "url": "models/PT-045_v03.glb",
+        "bytes": 106060,
+        "gzip": 44643,
+        "triangles": 6426,
+        "meshes": 2
       }
     ],
     "phase": 2,
@@ -2347,7 +2403,7 @@
     "name": "문화역서울284",
     "type": "중구",
     "category": "building",
-    "note": "중앙 돔 앞의 아치형 창과 현관 아래 세 입구를 확인하세요.",
+    "note": "역 광장 쪽 반원 아치와 뒤의 녹청 돔",
     "versions": [
       {
         "key": "v01",
@@ -2364,6 +2420,14 @@
         "gzip": 11528,
         "triangles": 1518,
         "meshes": 2
+      },
+      {
+        "key": "v03",
+        "url": "models/PT-010_v03.glb",
+        "bytes": 38168,
+        "gzip": 14359,
+        "triangles": 1890,
+        "meshes": 2
       }
     ],
     "phase": 2,
@@ -2374,7 +2438,7 @@
     "name": "대한성공회 서울주교좌성당",
     "type": "중구",
     "category": "building",
-    "note": "후진의 낮은 곡면과 작은 부속부를 높은 교차부와 비교하세요.",
+    "note": "교차부 탑과 반원형 후진",
     "versions": [
       {
         "key": "v01",
@@ -2391,6 +2455,14 @@
         "gzip": 19670,
         "triangles": 2260,
         "meshes": 2
+      },
+      {
+        "key": "v03",
+        "url": "models/PT-134_v03.glb",
+        "bytes": 17276,
+        "gzip": 5962,
+        "triangles": 704,
+        "meshes": 2
       }
     ],
     "phase": 2,
@@ -2401,7 +2473,7 @@
     "name": "구산동도서관마을",
     "type": "은평구",
     "category": "building",
-    "note": "회색 동과 황토색 연결벽, 흰 주택 코너 사이의 골목을 보세요.",
+    "note": "골목에 면한 박공지붕과 서로 다른 주택동",
     "versions": [
       {
         "key": "v01",
@@ -2418,6 +2490,14 @@
         "gzip": 11722,
         "triangles": 1384,
         "meshes": 2
+      },
+      {
+        "key": "v03",
+        "url": "models/PT-053_v03.glb",
+        "bytes": 11044,
+        "gzip": 3443,
+        "triangles": 350,
+        "meshes": 2
       }
     ],
     "phase": 2,
@@ -2428,7 +2508,7 @@
     "name": "서울대학교 미술관 MoA",
     "type": "관악구",
     "category": "building",
-    "note": "전시동 아래 보행로와 중앙 지지부, 외피 안쪽 트러스의 깊이를 확인하세요.",
+    "note": "경사진 지면 위 캔틸레버와 트러스",
     "versions": [
       {
         "key": "v03",
@@ -2445,6 +2525,14 @@
         "gzip": 50053,
         "triangles": 6454,
         "meshes": 2
+      },
+      {
+        "key": "v05",
+        "url": "models/PT-082_v05.glb",
+        "bytes": 25228,
+        "gzip": 7268,
+        "triangles": 882,
+        "meshes": 3
       }
     ],
     "phase": 2,
@@ -2455,7 +2543,7 @@
     "name": "국립현대미술관 서울",
     "type": "종로구",
     "category": "building",
-    "note": "중정에 면한 출입층을 뒤로 물리고 상층 아래 갤러리의 그늘을 비교하세요.",
+    "note": "낮은 진입부와 전시동 사이 마당",
     "versions": [
       {
         "key": "v01",
@@ -2472,6 +2560,14 @@
         "gzip": 8024,
         "triangles": 980,
         "meshes": 3
+      },
+      {
+        "key": "v03",
+        "url": "models/PT-068_v03.glb",
+        "bytes": 6248,
+        "gzip": 1975,
+        "triangles": 154,
+        "meshes": 3
       }
     ],
     "phase": 2,
@@ -2482,7 +2578,7 @@
     "name": "경동교회",
     "type": "중구",
     "category": "building",
-    "note": "가로 쪽 벽돌 벽의 높이와 꺾임, 벽 사이 어두운 틈을 확인하세요.",
+    "note": "부채처럼 돌아서며 높아지는 벽돌 벽",
     "versions": [
       {
         "key": "v01",
@@ -2499,6 +2595,14 @@
         "gzip": 60777,
         "triangles": 7886,
         "meshes": 2
+      },
+      {
+        "key": "v03",
+        "url": "models/PT-145_v03.glb",
+        "bytes": 65092,
+        "gzip": 26494,
+        "triangles": 3612,
+        "meshes": 2
       }
     ],
     "phase": 2,
@@ -2509,7 +2613,7 @@
     "name": "공간사옥·아라리오뮤지엄 인 스페이스",
     "type": "종로구",
     "category": "building",
-    "note": "중간 마당에서 유리 신관 너머 층 바닥과 떠 있는 연결부를 확인하세요.",
+    "note": "벽돌 구관과 유리 신관 사이 마당",
     "versions": [
       {
         "key": "v03",
@@ -2526,6 +2630,14 @@
         "gzip": 16927,
         "triangles": 1972,
         "meshes": 4
+      },
+      {
+        "key": "v05",
+        "url": "models/PT-142_v05.glb",
+        "bytes": 14788,
+        "gzip": 4443,
+        "triangles": 476,
+        "meshes": 4
       }
     ],
     "phase": 2,
@@ -2536,7 +2648,7 @@
     "name": "진관사 대웅전",
     "type": "은평구",
     "category": "building",
-    "note": "기단 위 기둥과 한 칸 뒤 창호를 계단 방향에서 확인하세요.",
+    "note": "월대와 얇게 들린 처마 아래의 툇간",
     "versions": [
       {
         "key": "v01",
@@ -2553,6 +2665,14 @@
         "gzip": 11895,
         "triangles": 1588,
         "meshes": 3
+      },
+      {
+        "key": "v03",
+        "url": "models/PT-056_v03.glb",
+        "bytes": 11520,
+        "gzip": 3964,
+        "triangles": 474,
+        "meshes": 2
       }
     ],
     "phase": 2,
@@ -2563,7 +2683,7 @@
     "name": "숭례문",
     "type": "중구",
     "category": "building",
-    "note": "석축 중앙의 홍예를 양쪽에서 관통해 보고 성벽과 문루의 단차를 확인하세요.",
+    "note": "성벽을 관통하는 홍예와 이층 문루",
     "versions": [
       {
         "key": "v01",
@@ -2580,6 +2700,14 @@
         "gzip": 6894,
         "triangles": 854,
         "meshes": 2
+      },
+      {
+        "key": "v03",
+        "url": "models/PT-035_v03.glb",
+        "bytes": 25044,
+        "gzip": 8485,
+        "triangles": 1026,
+        "meshes": 2
       }
     ],
     "phase": 2,
@@ -2590,7 +2718,7 @@
     "name": "창경궁 대온실",
     "type": "종로구",
     "category": "building",
-    "note": "정면 소현관의 흰 박공과 본체의 긴 유리면을 비교하세요.",
+    "note": "흰 박공과 낮은 온실 유리 지붕",
     "versions": [
       {
         "key": "v01",
@@ -2607,6 +2735,14 @@
         "gzip": 28046,
         "triangles": 3430,
         "meshes": 3
+      },
+      {
+        "key": "v03",
+        "url": "models/PT-118_v03.glb",
+        "bytes": 69432,
+        "gzip": 21147,
+        "triangles": 2616,
+        "meshes": 3
       }
     ],
     "phase": 2,
@@ -2617,7 +2753,7 @@
     "name": "덕수궁 석조전",
     "type": "중구",
     "category": "building",
-    "note": "전면 열주 뒤 그늘과 삼각 박공이 두 날개에 닿는 높이를 보세요.",
+    "note": "정원 계단과 중앙 박공 열주의 접점",
     "versions": [
       {
         "key": "v01",
@@ -2634,6 +2770,14 @@
         "gzip": 11841,
         "triangles": 1536,
         "meshes": 2
+      },
+      {
+        "key": "v03",
+        "url": "models/PT-060_v03.glb",
+        "bytes": 20924,
+        "gzip": 6476,
+        "triangles": 744,
+        "meshes": 3
       }
     ],
     "phase": 2,
@@ -2644,7 +2788,7 @@
     "name": "서울식물원 주제원 온실",
     "type": "강서구",
     "category": "building",
-    "note": "높은 외곽에서 낮은 중앙으로 모이는 지붕 골과 외벽 지지부를 보세요.",
+    "note": "낮은 중심에서 물결치는 테두리까지 이어지는 온실 지붕",
     "versions": [
       {
         "key": "v01",
@@ -2661,6 +2805,14 @@
         "gzip": 55816,
         "triangles": 7442,
         "meshes": 2
+      },
+      {
+        "key": "v03",
+        "url": "models/PT-061_v03.glb",
+        "bytes": 149812,
+        "gzip": 54921,
+        "triangles": 7062,
+        "meshes": 3
       }
     ],
     "phase": 2,
@@ -2671,7 +2823,7 @@
     "name": "종로타워",
     "type": "종로구",
     "category": "building",
-    "note": "공중층을 지지하는 세 코어와 뒤로 보이는 하늘을 돌려 보세요.",
+    "note": "곡면 유리 몸체 위 공중층과 세 지지축",
     "versions": [
       {
         "key": "v01",
@@ -2687,6 +2839,14 @@
         "bytes": 278792,
         "gzip": 93352,
         "triangles": 11996,
+        "meshes": 2
+      },
+      {
+        "key": "v03",
+        "url": "models/PT-102_v03.glb",
+        "bytes": 124512,
+        "gzip": 41887,
+        "triangles": 5502,
         "meshes": 2
       }
     ],
@@ -2722,10 +2882,10 @@
   },
   {
     "id": "PT-021",
-    "name": "문화비축기지 T6",
-    "type": "마포구",
+    "name": "문화비축기지 · T1–T6",
+    "type": "공원·문화시설",
     "category": "building",
-    "note": "원통의 재사용 철판과 광장 쪽 돌출창, 지붕의 빈 부분을 보세요.",
+    "note": "문화마당을 감싼 유리 파빌리온, 열린 공연장, 보존·전시 탱크와 가운데가 열린 T6",
     "versions": [
       {
         "key": "v01",
@@ -2742,17 +2902,25 @@
         "gzip": 18029,
         "triangles": 2092,
         "meshes": 3
+      },
+      {
+        "key": "v03",
+        "url": "models/PT-021_v03.glb",
+        "bytes": 75248,
+        "gzip": 26196,
+        "triangles": 3462,
+        "meshes": 3
       }
     ],
     "phase": 3,
-    "reference": "./seoul-50.html#PT-021"
+    "reference": "https://parks.seoul.go.kr/content.do?key=2604300014"
   },
   {
     "id": "PT-047",
     "name": "평화문화진지",
     "type": "도봉구",
     "category": "building",
-    "note": "열린 지붕보 사이로 마당과 후면 보행로가 통하는지 보세요.",
+    "note": "긴 콘크리트 골조의 열린 구간",
     "versions": [
       {
         "key": "v01",
@@ -2768,6 +2936,14 @@
         "bytes": 13940,
         "gzip": 4308,
         "triangles": 492,
+        "meshes": 2
+      },
+      {
+        "key": "v03",
+        "url": "models/PT-047_v03.glb",
+        "bytes": 22600,
+        "gzip": 6985,
+        "triangles": 834,
         "meshes": 2
       }
     ],
@@ -2860,7 +3036,7 @@
     "name": "수도박물관 옛 완속여과지",
     "type": "성동구",
     "category": "building",
-    "note": "지상 잔디에서 내려가는 입구와 절개해 보여 주는 여과지 아치를 보세요.",
+    "note": "잔디 지면 아래의 아치 열과 출입 단면",
     "versions": [
       {
         "key": "v01",
@@ -2877,6 +3053,14 @@
         "gzip": 13411,
         "triangles": 1660,
         "meshes": 2
+      },
+      {
+        "key": "v03",
+        "url": "models/PT-013_v03.glb",
+        "bytes": 30628,
+        "gzip": 10939,
+        "triangles": 1464,
+        "meshes": 2
       }
     ],
     "phase": 3,
@@ -2887,7 +3071,7 @@
     "name": "낙원상가",
     "type": "종로구",
     "category": "building",
-    "note": "차도 위 바닥보와 뒷쪽 주거동의 복도 띠를 보세요.",
+    "note": "차로 양끝을 여는 기둥과 가로보 위 주거동",
     "versions": [
       {
         "key": "v03",
@@ -2904,6 +3088,14 @@
         "gzip": 75055,
         "triangles": 10116,
         "meshes": 2
+      },
+      {
+        "key": "v05",
+        "url": "models/PT-179_v05.glb",
+        "bytes": 83040,
+        "gzip": 22831,
+        "triangles": 2336,
+        "meshes": 3
       }
     ],
     "phase": 3,
@@ -2914,7 +3106,7 @@
     "name": "세운상가 본동",
     "type": "종로구",
     "category": "building",
-    "note": "데크 연결부와 끝면의 수직 띠, 열린 하층을 함께 보세요.",
+    "note": "긴 양옆 데크와 상부동의 수직 코어",
     "versions": [
       {
         "key": "v01",
@@ -2931,6 +3123,14 @@
         "gzip": 23022,
         "triangles": 2516,
         "meshes": 2
+      },
+      {
+        "key": "v03",
+        "url": "models/PT-178_v03.glb",
+        "bytes": 34772,
+        "gzip": 9622,
+        "triangles": 1010,
+        "meshes": 2
       }
     ],
     "phase": 3,
@@ -2941,7 +3141,7 @@
     "name": "쌈지길",
     "type": "종로구",
     "category": "building",
-    "note": "길에서 안마당으로 들어가며 네 변의 회랑 높이가 이어지는지 살펴보세요.",
+    "note": "마당을 한 바퀴 돌며 올라가는 회랑",
     "versions": [
       {
         "key": "v01",
@@ -2958,6 +3158,14 @@
         "gzip": 17480,
         "triangles": 1880,
         "meshes": 2
+      },
+      {
+        "key": "v03",
+        "url": "models/PT-150_v03.glb",
+        "bytes": 32260,
+        "gzip": 10263,
+        "triangles": 1184,
+        "meshes": 2
       }
     ],
     "phase": 3,
@@ -2968,7 +3176,7 @@
     "name": "은평구립도서관",
     "type": "은평구",
     "category": "building",
-    "note": "산쪽 두 탑과 낮은 테라스를 앞마당의 유리 현관과 비교하세요.",
+    "note": "경사지 계단과 테라스 위 열린 콘크리트 틀",
     "versions": [
       {
         "key": "v01",
@@ -2984,6 +3192,14 @@
         "bytes": 30752,
         "gzip": 10189,
         "triangles": 1290,
+        "meshes": 3
+      },
+      {
+        "key": "v03",
+        "url": "models/PT-055_v03.glb",
+        "bytes": 12428,
+        "gzip": 3874,
+        "triangles": 398,
         "meshes": 3
       }
     ],
@@ -3022,7 +3238,7 @@
     "name": "배봉산 숲속도서관",
     "type": "동대문구",
     "category": "building",
-    "note": "꺾이는 두 열람동의 공원쪽 창과 지붕 아래 통로를 보세요.",
+    "note": "수목 사이의 낮은 처마와 높이가 다른 두 출입면",
     "versions": [
       {
         "key": "v01",
@@ -3039,6 +3255,14 @@
         "gzip": 4530,
         "triangles": 512,
         "meshes": 4
+      },
+      {
+        "key": "v03",
+        "url": "models/PT-031_v03.glb",
+        "bytes": 11416,
+        "gzip": 3483,
+        "triangles": 364,
+        "meshes": 3
       }
     ],
     "phase": 3,
@@ -3076,7 +3300,7 @@
     "name": "서울시립과학관",
     "type": "노원구",
     "category": "building",
-    "note": "경사에 걸친 전시동의 긴 틈창과 단부의 후퇴한 지지부를 보세요.",
+    "note": "경사면에서 꺾여 연결되는 전시동과 녹지 지붕",
     "versions": [
       {
         "key": "v01",
@@ -3092,6 +3316,14 @@
         "bytes": 55912,
         "gzip": 20605,
         "triangles": 2782,
+        "meshes": 3
+      },
+      {
+        "key": "v03",
+        "url": "models/PT-050_v03.glb",
+        "bytes": 27008,
+        "gzip": 9066,
+        "triangles": 1118,
         "meshes": 3
       }
     ],
@@ -3130,7 +3362,7 @@
     "name": "예술의전당 오페라하우스",
     "type": "서초구",
     "category": "building",
-    "note": "넓은 지붕 아래의 밝은 열주와 작은 중앙 솟음을 보세요.",
+    "note": "옆계단과 하부 유리문, 띠창과 처마 아래 회랑",
     "versions": [
       {
         "key": "v01",
@@ -3147,6 +3379,14 @@
         "gzip": 30778,
         "triangles": 4240,
         "meshes": 2
+      },
+      {
+        "key": "v03",
+        "url": "models/PT-085_v03.glb",
+        "bytes": 123308,
+        "gzip": 39609,
+        "triangles": 4748,
+        "meshes": 3
       }
     ],
     "phase": 3,
@@ -3157,7 +3397,7 @@
     "name": "LG아트센터 서울",
     "type": "강서구",
     "category": "building",
-    "note": "유리 로비를 가로지르는 따뜻한 색 통로와 높은 공연장 외곽을 보세요.",
+    "note": "유리 로비 안쪽의 열린 튜브와 둥근 공연장 상부",
     "versions": [
       {
         "key": "v01",
@@ -3174,6 +3414,14 @@
         "gzip": 43537,
         "triangles": 6514,
         "meshes": 2
+      },
+      {
+        "key": "v03",
+        "url": "models/PT-169_v03.glb",
+        "bytes": 29000,
+        "gzip": 10611,
+        "triangles": 1470,
+        "meshes": 3
       }
     ],
     "phase": 3,
@@ -3184,7 +3432,7 @@
     "name": "장충체육관",
     "type": "중구",
     "category": "building",
-    "note": "경사진 현관 벽과 옆 계단이 낮은 돔 앞에서 어떻게 만나는지 보세요.",
+    "note": "둘레벽에 앉은 돔과 비스듬한 진입동",
     "versions": [
       {
         "key": "v01",
@@ -3201,6 +3449,14 @@
         "gzip": 50438,
         "triangles": 7110,
         "meshes": 2
+      },
+      {
+        "key": "v03",
+        "url": "models/PT-173_v03.glb",
+        "bytes": 70924,
+        "gzip": 26964,
+        "triangles": 3700,
+        "meshes": 3
       }
     ],
     "phase": 3,
@@ -3211,7 +3467,7 @@
     "name": "고척스카이돔",
     "type": "구로구",
     "category": "building",
-    "note": "은빛 돔의 하부를 돌아보며 외피 뒤로 물러난 지지부를 확인하세요.",
+    "note": "높은 은색 띠와 한 장으로 덮인 야구장 지붕",
     "versions": [
       {
         "key": "v03",
@@ -3228,6 +3484,14 @@
         "gzip": 155281,
         "triangles": 20544,
         "meshes": 2
+      },
+      {
+        "key": "v05",
+        "url": "models/PT-065_v05.glb",
+        "bytes": 153264,
+        "gzip": 57491,
+        "triangles": 7712,
+        "meshes": 3
       }
     ],
     "phase": 3,
@@ -3238,7 +3502,7 @@
     "name": "서울월드컵경기장",
     "type": "마포구",
     "category": "building",
-    "note": "외곽 마스트에서 지붕까지 이어진 선과 중앙 경기면을 보세요.",
+    "note": "관중석의 붉은 점과 지붕에 닿는 지지선",
     "versions": [
       {
         "key": "v01",
@@ -3255,6 +3519,14 @@
         "gzip": 61399,
         "triangles": 8224,
         "meshes": 2
+      },
+      {
+        "key": "v03",
+        "url": "models/PT-022_v03.glb",
+        "bytes": 301484,
+        "gzip": 111045,
+        "triangles": 14662,
+        "meshes": 2
       }
     ],
     "phase": 3,
@@ -3265,7 +3537,7 @@
     "name": "국회의사당 본관",
     "type": "영등포구",
     "category": "building",
-    "note": "독립된 전면 기둥 뒤로 물러난 벽과 녹청색 돔을 보세요.",
+    "note": "대계단에서 열주 뒤 현관까지 이어지는 참",
     "versions": [
       {
         "key": "v01",
@@ -3282,6 +3554,14 @@
         "gzip": 18226,
         "triangles": 2406,
         "meshes": 3
+      },
+      {
+        "key": "v03",
+        "url": "models/PT-073_v03.glb",
+        "bytes": 82040,
+        "gzip": 26562,
+        "triangles": 3216,
+        "meshes": 3
       }
     ],
     "phase": 3,
@@ -3292,7 +3572,7 @@
     "name": "남산서울타워",
     "type": "용산구",
     "category": "building",
-    "note": "정상 저층 테라스에서 통신 링과 전망대까지의 높이를 비교하세요.",
+    "note": "흰 탑신과 두 전망 높이, 방송 안테나",
     "versions": [
       {
         "key": "v01",
@@ -3309,6 +3589,14 @@
         "gzip": 29265,
         "triangles": 4038,
         "meshes": 4
+      },
+      {
+        "key": "v03",
+        "url": "models/PT-024_v03.glb",
+        "bytes": 37732,
+        "gzip": 13451,
+        "triangles": 1750,
+        "meshes": 2
       }
     ],
     "phase": 3,
@@ -3319,7 +3607,7 @@
     "name": "트레이드타워",
     "type": "강남구",
     "category": "building",
-    "note": "유리 틈을 따라 기단 캐노피에서 계단형 상단까지 올려 보세요.",
+    "note": "옆면에서 도로 반대쪽으로 물러나는 다섯 단",
     "versions": [
       {
         "key": "v01",
@@ -3336,6 +3624,14 @@
         "gzip": 18518,
         "triangles": 1924,
         "meshes": 3
+      },
+      {
+        "key": "v03",
+        "url": "models/PT-107_v03.glb",
+        "bytes": 233492,
+        "gzip": 57878,
+        "triangles": 6334,
+        "meshes": 3
       }
     ],
     "phase": 3,
@@ -3346,7 +3642,7 @@
     "name": "강남 교보타워",
     "type": "서초구",
     "category": "building",
-    "note": "두 벽돌 탑 사이에서 상부 연결다리 아래로 보이는 틈과 뒤쪽 개구를 보세요.",
+    "note": "안으로 들어간 현관과 높은 유리 연결다리",
     "versions": [
       {
         "key": "v01",
@@ -3363,6 +3659,14 @@
         "gzip": 16328,
         "triangles": 1990,
         "meshes": 3
+      },
+      {
+        "key": "v03",
+        "url": "models/PT-108_v03.glb",
+        "bytes": 41268,
+        "gzip": 11804,
+        "triangles": 1268,
+        "meshes": 3
       }
     ],
     "phase": 3,
@@ -3373,7 +3677,7 @@
     "name": "환구단 황궁우",
     "type": "중구",
     "category": "building",
-    "note": "팔각 기단의 돌난간이 계단 앞에서 열리고 그 안에 목조 열주가 서는지 보세요.",
+    "note": "팔각 기둥머리와 세 겹 처마의 접점",
     "versions": [
       {
         "key": "v01",
@@ -3390,9 +3694,725 @@
         "gzip": 29736,
         "triangles": 4040,
         "meshes": 2
+      },
+      {
+        "key": "v03",
+        "url": "models/PT-132_v03.glb",
+        "bytes": 221508,
+        "gzip": 78340,
+        "triangles": 10444,
+        "meshes": 2
       }
     ],
     "phase": 3,
     "reference": "./seoul-50.html#PT-132"
+  },
+  {
+    "id": "PT-543",
+    "name": "젠틀몬스터 사옥 · 하우스 노웨어 서울",
+    "category": "building",
+    "type": "업무",
+    "note": "둥근 저층 위로 유리면을 뚫고 내민 보들이 반복되고 상부에서는 두 축이 교차해 네 방향으로 뻗는다.",
+    "reference": "https://www.thesystemlab.com/work/haus-nowhere-seoul",
+    "versions": [
+      {
+        "key": "v01",
+        "url": "models/PT-543_v01.glb",
+        "bytes": 90304,
+        "gzip": 29998,
+        "triangles": 3796,
+        "meshes": 2
+      },
+      {
+        "key": "v02",
+        "url": "models/PT-543_v02.glb",
+        "bytes": 127564,
+        "gzip": 43665,
+        "triangles": 5660,
+        "meshes": 2
+      }
+    ]
+  },
+  {
+    "id": "PT-544",
+    "name": "디올 성수",
+    "category": "building",
+    "type": "상업",
+    "note": "정원을 따라 꺾이는 금속 메시 창열과 그 뒤의 낮은 유리 부티크",
+    "reference": "https://www.dior.com/ko_kr/fashion/news-savoir-faire/folder-news-and-events/korea-seongsu",
+    "versions": [
+      {
+        "key": "v01",
+        "url": "models/PT-544_v01.glb",
+        "bytes": 102564,
+        "gzip": 37974,
+        "triangles": 4956,
+        "meshes": 3
+      }
+    ]
+  },
+  {
+    "id": "PT-545",
+    "name": "크래프톤 성수 신사옥 · 설계안",
+    "category": "building",
+    "type": "업무",
+    "note": "낮게 떠 있는 원형 유리층을 큰 사각 상판이 가로지른다. 원통 코어 여덟 개가 여러 층에 걸쳐 정원 사이로 드러난다.",
+    "reference": "https://davidchipperfield.com/projects/k-project",
+    "versions": [
+      {
+        "key": "v01",
+        "url": "models/PT-545_v01.glb",
+        "bytes": 240120,
+        "gzip": 74234,
+        "triangles": 9080,
+        "meshes": 3
+      },
+      {
+        "key": "v02",
+        "url": "models/PT-545_v02.glb",
+        "bytes": 352108,
+        "gzip": 107662,
+        "triangles": 13000,
+        "meshes": 3
+      }
+    ]
+  },
+  {
+    "id": "PT-546",
+    "name": "JKND 성수 사옥",
+    "category": "building",
+    "type": "업무",
+    "note": "긴 사무층 양끝의 승강기와 중앙의 공용부로 분산된 코어, 기준층의 사각 보와 중앙 가위계단",
+    "reference": "https://masilground.com/4081",
+    "versions": [
+      {
+        "key": "v01",
+        "url": "models/PT-546_v01.glb",
+        "bytes": 49104,
+        "gzip": 14784,
+        "triangles": 1634,
+        "meshes": 3
+      },
+      {
+        "key": "v02",
+        "url": "models/PT-546_v02.glb",
+        "bytes": 105604,
+        "gzip": 32012,
+        "triangles": 3764,
+        "meshes": 2
+      }
+    ]
+  },
+  {
+    "id": "PT-166",
+    "name": "국립극장 해오름극장",
+    "category": "building",
+    "type": "공연",
+    "note": "광장에서 바로 들어가는 출입층과 열주 뒤 유리 회랑, 뒤쪽에 솟은 무대 상자",
+    "reference": "https://www.ntok.go.kr/ntok/cm/cntnts/cntntsView.do?cntntsId=2541&mi=21226",
+    "versions": [
+      {
+        "key": "v01",
+        "url": "../seoul-100/PT-166_SeoulAsset166_v01.glb",
+        "bytes": 4936628,
+        "gzip": 512768,
+        "triangles": 58744,
+        "meshes": 2
+      },
+      {
+        "key": "v02",
+        "url": "models/PT-166_v02.glb",
+        "bytes": 87784,
+        "gzip": 26690,
+        "triangles": 3124,
+        "meshes": 2
+      }
+    ]
+  },
+  {
+    "id": "PT-547",
+    "name": "더블유미션 사옥",
+    "category": "building",
+    "type": "업무",
+    "note": "지붕으로 갈수록 깊어지는 서측 벽돌 주름, 단변의 불규칙한 창과 동측의 열린 정원",
+    "reference": "https://www.archdaily.com/1017709/w-mission-headquarters-behet-bondzio-lin-architekten",
+    "versions": [
+      {
+        "key": "v01",
+        "url": "models/PT-547_v01.glb",
+        "bytes": 123888,
+        "gzip": 38910,
+        "triangles": 4300,
+        "meshes": 3
+      }
+    ]
+  },
+  {
+    "id": "PT-548",
+    "name": "클리오 사옥",
+    "category": "building",
+    "type": "업무",
+    "note": "흰 프레임 안에서 층마다 뒤로 물러나는 창면과 사선으로 올라가는 테라스",
+    "reference": "https://kiramonthly.com/788",
+    "versions": [
+      {
+        "key": "v01",
+        "url": "models/PT-548_v01.glb",
+        "bytes": 21164,
+        "gzip": 6656,
+        "triangles": 672,
+        "meshes": 2
+      },
+      {
+        "key": "v02",
+        "url": "models/PT-548_v02.glb",
+        "bytes": 14852,
+        "gzip": 4843,
+        "triangles": 490,
+        "meshes": 2
+      }
+    ]
+  },
+  {
+    "id": "PT-016",
+    "name": "성동구립성수도서관 · 성수문화복지회관(성수아트홀)",
+    "category": "building",
+    "type": "도서관",
+    "note": "네 모서리를 돌아 높이가 바뀌는 흰 외부 통로와 그 위의 수직 핀 유리층",
+    "reference": "https://www.aurum.re.kr/Bits/BuildingDoc.aspx?mm=4&num=2543&ss=1",
+    "versions": [
+      {
+        "key": "v01",
+        "url": "../seoul-100/PT-016_SeoulAsset016_v01.glb",
+        "bytes": 1680764,
+        "gzip": 180937,
+        "triangles": 19984,
+        "meshes": 2
+      },
+      {
+        "key": "v02",
+        "url": "models/PT-016_v02.glb",
+        "bytes": 44216,
+        "gzip": 14152,
+        "triangles": 1494,
+        "meshes": 2
+      },
+      {
+        "key": "v03",
+        "url": "models/PT-016_v03.glb",
+        "bytes": 84320,
+        "gzip": 27879,
+        "triangles": 3156,
+        "meshes": 2
+      }
+    ]
+  },
+  {
+    "id": "PT-550",
+    "name": "삼성동 하나은행 · PLACE1",
+    "category": "building",
+    "type": "업무",
+    "note": "좌우로 기울어지는 흰 원통 외피와 발코니의 수평 띠",
+    "reference": "https://www.seoul.go.kr/story/architecture/2021/m_stroll_03.html",
+    "versions": [
+      {
+        "key": "v01",
+        "url": "models/PT-550_v01.glb",
+        "bytes": 95656,
+        "gzip": 34741,
+        "triangles": 4358,
+        "meshes": 2
+      }
+    ]
+  },
+  {
+    "id": "PT-551",
+    "name": "더한섬하우스 서울",
+    "category": "building",
+    "type": "상업",
+    "note": "둥근 흰 매스가 비껴가며 뚫린 상층 테라스와 후퇴한 지상 유리 출입층",
+    "reference": "https://www.mt.co.kr/living/2026/02/05/2026020508414462783",
+    "versions": [
+      {
+        "key": "v01",
+        "url": "models/PT-551_v01.glb",
+        "bytes": 10668,
+        "gzip": 3882,
+        "triangles": 422,
+        "meshes": 2
+      }
+    ]
+  },
+  {
+    "id": "PT-552",
+    "name": "서울영화센터 · 서울시네마테크",
+    "category": "building",
+    "type": "영화관",
+    "note": "흰 외벽이 높이를 바꾸며 상영관을 감싸고 긴 창띠와 붉은 현관이 그 사이에서 드러난다.",
+    "reference": "https://mediahub.seoul.go.kr/archives/2016347",
+    "versions": [
+      {
+        "key": "v01",
+        "url": "models/PT-552_v01.glb",
+        "bytes": 15144,
+        "gzip": 5501,
+        "triangles": 626,
+        "meshes": 2
+      }
+    ]
+  },
+  {
+    "id": "PT-554",
+    "name": "원불교 원남교당",
+    "category": "building",
+    "type": "종교",
+    "note": "한옥과 굽은 유리면 사이의 석재 마당, 큰 아치가 난 흰 본당",
+    "reference": "https://www.spacem.org/eng/project/project_view.html?base_seq=MjkxMw%3D%3D",
+    "versions": [
+      {
+        "key": "v01",
+        "url": "models/PT-554_v01.glb",
+        "bytes": 11012,
+        "gzip": 4049,
+        "triangles": 440,
+        "meshes": 2
+      }
+    ]
+  },
+  {
+    "id": "PT-556",
+    "name": "뚝섬자벌레",
+    "category": "building",
+    "type": "공원·문화시설",
+    "note": "고가 옆으로 휘는 몸체와 타원형 큰 창, 아래의 갈라지는 지지대",
+    "reference": "https://hangang.seoul.go.kr/www/contents/798.do?mid=990",
+    "versions": [
+      {
+        "key": "v01",
+        "url": "models/PT-556_v01.glb",
+        "bytes": 71276,
+        "gzip": 28027,
+        "triangles": 3616,
+        "meshes": 2
+      }
+    ]
+  },
+  {
+    "id": "PT-559",
+    "name": "국회소통관",
+    "category": "building",
+    "type": "공공청사",
+    "note": "공개공지와 안마당을 감싼 네 층, 돌출하는 처마 아래의 세로 핀과 후퇴한 외벽",
+    "reference": "https://www.haeahn.com/ko/project/detail.do?prjctSeq=2670",
+    "versions": [
+      {
+        "key": "v01",
+        "url": "models/PT-559_v01.glb",
+        "bytes": 45440,
+        "gzip": 13126,
+        "triangles": 1298,
+        "meshes": 2
+      }
+    ]
+  },
+  {
+    "id": "PT-560",
+    "name": "안중근의사기념관",
+    "category": "building",
+    "type": "기념관",
+    "note": "남산 사면에 묻힌 기단과 열두 개의 반투명 유리 상자 사이로 내려가는 길",
+    "reference": "https://www.archdaily.com/335043/ahn-jung-geun-memorial-hall-d-percent-c2-percent-b7lim-architects",
+    "versions": [
+      {
+        "key": "v01",
+        "url": "models/PT-560_v01.glb",
+        "bytes": 15620,
+        "gzip": 4907,
+        "triangles": 522,
+        "meshes": 2
+      }
+    ]
+  },
+  {
+    "id": "PT-561",
+    "name": "밀레니엄 힐튼 서울(구) · 폐관 전",
+    "category": "building",
+    "type": "호텔",
+    "note": "서울역에서 보였던 얕게 꺾인 객실동과 돌출 현관. 2022년 폐관 전 외관을 표현한다.",
+    "reference": "https://vmspace.com/news/news_view.html?base_seq=Mjk0Nw%3D%3D",
+    "versions": [
+      {
+        "key": "v01",
+        "url": "models/PT-561_v01.glb",
+        "bytes": 130288,
+        "gzip": 38948,
+        "triangles": 4220,
+        "meshes": 2
+      }
+    ]
+  },
+  {
+    "id": "PT-564",
+    "name": "그래픽 이태원",
+    "category": "building",
+    "type": "상업",
+    "note": "골목에서 후퇴하는 둥근 흰 벽 네 겹, 닫힌 하부에 깊이 파인 서점 입구",
+    "reference": "https://news.nate.com/view/20220407n01085",
+    "versions": [
+      {
+        "key": "v01",
+        "url": "models/PT-564_v01.glb",
+        "bytes": 12704,
+        "gzip": 4272,
+        "triangles": 456,
+        "meshes": 2
+      }
+    ]
+  },
+  {
+    "id": "PT-567",
+    "name": "핸즈코퍼레이션 한남동 사옥",
+    "category": "building",
+    "type": "업무",
+    "note": "유리창 앞 테라스를 감싸며 여러 층을 잇는 백색 콘크리트 곡면 격자",
+    "reference": "https://www.archdaily.com/610002/hannam-dong-hands-corporation-headquarters-the_system-lab",
+    "versions": [
+      {
+        "key": "v01",
+        "url": "models/PT-567_v01.glb",
+        "bytes": 23664,
+        "gzip": 8470,
+        "triangles": 1008,
+        "meshes": 2
+      }
+    ]
+  },
+  {
+    "id": "PT-568",
+    "name": "로우클래식 미래빌딩",
+    "category": "building",
+    "type": "상업",
+    "note": "중앙 원통과 그 양쪽 붉은 벽돌 반원기둥, 옛 현관과 뒤뜰",
+    "reference": "https://www.ktnews.com/news/articleView.html?idxno=143985&replyAll=&reply_sc_order_by=C",
+    "versions": [
+      {
+        "key": "v01",
+        "url": "models/PT-568_v01.glb",
+        "bytes": 20012,
+        "gzip": 6305,
+        "triangles": 648,
+        "meshes": 3
+      }
+    ]
+  },
+  {
+    "id": "PT-549",
+    "name": "코엑스 전시컨벤션센터",
+    "category": "building",
+    "type": "전시·컨벤션",
+    "note": "세로로 깊은 전시장과 영동대로 쪽 원형 유리 로비, 갈라지는 두 날의 캐노피",
+    "reference": "https://www.icr2027.org/2027/pages/venue.vm",
+    "versions": [
+      {
+        "key": "v01",
+        "url": "models/PT-549_v01.glb",
+        "bytes": 27964,
+        "gzip": 9024,
+        "triangles": 982,
+        "meshes": 2
+      }
+    ]
+  },
+  {
+    "id": "PT-553",
+    "name": "반얀트리 클럽 앤 스파 서울",
+    "category": "building",
+    "type": "호텔",
+    "note": "경사지에 솟은 호텔탑과 낮은 클럽동, 오아시스 야외 수영장",
+    "reference": "https://www.goody25.com/mind9869423",
+    "versions": [
+      {
+        "key": "v01",
+        "url": "models/PT-553_v01.glb",
+        "bytes": 58416,
+        "gzip": 17978,
+        "triangles": 1864,
+        "meshes": 3
+      }
+    ]
+  },
+  {
+    "id": "PT-555",
+    "name": "노원교보타워 · 교보생명 상계동 사옥",
+    "category": "building",
+    "type": "업무",
+    "note": "벽돌 원호를 따라 늘어선 작은 창, 중앙의 높은 세로 홈과 양쪽의 낮은 날개",
+    "reference": "https://www.aurum.re.kr/Bits/BuildingDoc.aspx?num=185&page=1&tb=A",
+    "versions": [
+      {
+        "key": "v01",
+        "url": "models/PT-555_v01.glb",
+        "bytes": 57800,
+        "gzip": 18291,
+        "triangles": 1974,
+        "meshes": 2
+      }
+    ]
+  },
+  {
+    "id": "PT-558",
+    "name": "대법원 서초 청사",
+    "category": "building",
+    "type": "공공청사",
+    "note": "가운데 갈라진 높은 본관과 양쪽 낮은 날개동, 회차 마당과 이어지는 주현관",
+    "reference": "https://en.fnnews.com/news/202510271057291372",
+    "versions": [
+      {
+        "key": "v01",
+        "url": "models/PT-558_v01.glb",
+        "bytes": 91560,
+        "gzip": 24757,
+        "triangles": 2622,
+        "meshes": 2
+      }
+    ]
+  },
+  {
+    "id": "PT-171",
+    "name": "KBS 여의도 본관",
+    "category": "building",
+    "type": "방송시설",
+    "note": "광장의 계단에서 전면 열주 뒤의 주출입문까지 같은 참으로 이어지는 여의도 방송 본관",
+    "reference": "https://www.konest.com/contents/spot_mise_detail.html?id=17092",
+    "versions": [
+      {
+        "key": "v01",
+        "url": "../seoul-100/PT-171_SeoulAsset171_v01.glb",
+        "bytes": 3527440,
+        "gzip": 371108,
+        "triangles": 41968,
+        "meshes": 2
+      },
+      {
+        "key": "v02",
+        "url": "models/PT-171_v02.glb",
+        "bytes": 17784,
+        "gzip": 5376,
+        "triangles": 556,
+        "meshes": 2
+      }
+    ]
+  },
+  {
+    "id": "PT-504",
+    "name": "세빛섬 · 가빛섬·채빛섬·솔빛섬",
+    "category": "building",
+    "type": "공원·문화시설",
+    "note": "세 부유 건물의 서로 다른 높이와 지붕 형상, 한강 둔치에서 섬 사이로 뻗는 보행교",
+    "reference": "https://www.newdaily.co.kr/site/data/html/2011/06/30/2011063000108.html",
+    "versions": [
+      {
+        "key": "v01",
+        "url": "../seoul-100/PT-504_SeoulAsset504_v01.glb",
+        "bytes": 837636,
+        "gzip": 98240,
+        "triangles": 9956,
+        "meshes": 1
+      },
+      {
+        "key": "v02",
+        "url": "models/PT-504_v02.glb",
+        "bytes": 80168,
+        "gzip": 27305,
+        "triangles": 3454,
+        "meshes": 2
+      }
+    ]
+  },
+  {
+    "id": "PT-563",
+    "name": "서울역 · 신역사",
+    "category": "building",
+    "type": "철도역",
+    "note": "광장에서 올라가는 계단, 대합실을 감싼 큰 유리 정면과 앞으로 내민 지붕",
+    "reference": "https://ameblo.jp/kupo0925/entry-12948878351.html",
+    "versions": [
+      {
+        "key": "v01",
+        "url": "models/PT-563_v01.glb",
+        "bytes": 31972,
+        "gzip": 9337,
+        "triangles": 984,
+        "meshes": 2
+      }
+    ]
+  },
+  {
+    "id": "PT-565",
+    "name": "우영미 이태원 플래그십",
+    "category": "building",
+    "type": "상업",
+    "note": "언덕 아래 석재 현관과 위쪽 골목을 둥글게 도는 유리블록 벽, 평평한 옥상 정원",
+    "reference": "https://www.wallpaper.com/architecture/wooyoungmi-seoul-flagship-store-korea",
+    "versions": [
+      {
+        "key": "v01",
+        "url": "models/PT-565_v01.glb",
+        "bytes": 56056,
+        "gzip": 17366,
+        "triangles": 1782,
+        "meshes": 2
+      }
+    ]
+  },
+  {
+    "id": "PT-569",
+    "name": "서울스퀘어",
+    "category": "building",
+    "type": "업무",
+    "note": "서울역과 마주보는 넓은 붉은 정면, 촘촘한 창 사이 세로 기둥과 낮은 가로층",
+    "reference": "https://v.daum.net/v/20160702070905762?s=print_news",
+    "versions": [
+      {
+        "key": "v01",
+        "url": "models/PT-569_v01.glb",
+        "bytes": 120372,
+        "gzip": 33154,
+        "triangles": 3304,
+        "meshes": 2
+      }
+    ]
+  },
+  {
+    "id": "PT-167",
+    "name": "명동예술극장",
+    "category": "building",
+    "type": "극장",
+    "note": "모서리 곡면을 따라 솟은 긴 창과 가로 캐노피 뒤에 높이 오른 공연장",
+    "reference": "https://www.ntck.or.kr/ko/information/facilities",
+    "versions": [
+      {
+        "key": "v01",
+        "url": "../seoul-100/PT-167_SeoulAsset167_v01.glb",
+        "bytes": 2235184,
+        "gzip": 236963,
+        "triangles": 26584,
+        "meshes": 2
+      },
+      {
+        "key": "v02",
+        "url": "models/PT-167_v02.glb",
+        "bytes": 14232,
+        "gzip": 4505,
+        "triangles": 472,
+        "meshes": 2
+      }
+    ]
+  },
+  {
+    "id": "PT-557",
+    "name": "서리풀 보이는 수장고 · 공모 당선안",
+    "category": "building",
+    "type": "미술품 수장고",
+    "note": "정원에 열린 기단 위로 밝은 수장층이 서고 중앙에는 여러 층 높이의 원형 채광 공간이 열린다.",
+    "reference": "https://www.archdaily.com/1012878/herzog-and-de-meuron-win-competition-for-seoripul-an-open-art-storage-facility-in-seoul-south-korea",
+    "versions": [
+      {
+        "key": "v01",
+        "url": "models/PT-557_v01.glb",
+        "bytes": 38900,
+        "gzip": 12944,
+        "triangles": 1600,
+        "meshes": 3
+      }
+    ]
+  },
+  {
+    "id": "PT-164",
+    "name": "국회도서관 본관",
+    "category": "building",
+    "type": "도서관",
+    "note": "넓은 전면 계단과 높은 흰 열주, 중앙홀 위가 뚫린 사각 지붕",
+    "reference": "https://vop.co.kr/A00001191331.html",
+    "versions": [
+      {
+        "key": "v01",
+        "url": "../seoul-100/PT-164_SeoulAsset164_v01.glb",
+        "bytes": 4854640,
+        "gzip": 506545,
+        "triangles": 57768,
+        "meshes": 2
+      },
+      {
+        "key": "v02",
+        "url": "models/PT-164_v02.glb",
+        "bytes": 27720,
+        "gzip": 7765,
+        "triangles": 812,
+        "meshes": 2
+      }
+    ]
+  },
+  {
+    "id": "PT-562",
+    "name": "피크닉 · 회현동 본관과 별관",
+    "category": "building",
+    "type": "전시관",
+    "note": "벽돌 공장 본관과 유리 온실 옆 높은 별관. 경사 골목을 따라 노출된 계단과 지붕 테라스로 오른다.",
+    "reference": "https://monthlyart.com/%ED%9A%8C%ED%98%84%EB%8F%99%EC%97%90-%ED%94%BC%ED%81%AC%EB%8B%89piknic%EA%B0%88%EA%B9%8C-%EC%8B%A0%EC%83%9D-%EB%B3%B5%ED%95%A9%EB%AC%B8%ED%99%94%EA%B3%B5%EA%B0%84-%ED%94%BC%ED%81%AC%EB%8B%89/",
+    "versions": [
+      {
+        "key": "v01",
+        "url": "models/PT-562_v01.glb",
+        "bytes": 29544,
+        "gzip": 9325,
+        "triangles": 958,
+        "meshes": 3
+      }
+    ]
+  },
+  {
+    "id": "PT-566",
+    "name": "이슬람교 서울중앙성원",
+    "category": "building",
+    "type": "종교",
+    "note": "흰 기단과 아치 세 개가 있는 중앙 현관, 두 첨탑 아래로 연결된 긴 계단",
+    "reference": "https://archive.much.go.kr/data/01/folderView.do?idnbr=2016038572&jobdirSeq=595",
+    "versions": [
+      {
+        "key": "v01",
+        "url": "models/PT-566_v01.glb",
+        "bytes": 30596,
+        "gzip": 10875,
+        "triangles": 1320,
+        "meshes": 2
+      }
+    ]
+  },
+  {
+    "id": "PT-125",
+    "name": "한국은행 화폐박물관 · 옛 본관",
+    "category": "building",
+    "type": "박물관",
+    "note": "화강석 날개 끝의 작은 지붕과 중앙 현관 열주, 돌출된 처마와 짧은 석조 계단",
+    "reference": "https://www.valley.town/space/%40kindknight/articles/69d084d1db7d53aeed3efed8",
+    "versions": [
+      {
+        "key": "v01",
+        "url": "../seoul-100/PT-125_SeoulAsset125_v01.glb",
+        "bytes": 3333908,
+        "gzip": 353709,
+        "triangles": 39664,
+        "meshes": 2
+      },
+      {
+        "key": "v02",
+        "url": "models/PT-125_v02.glb",
+        "bytes": 28128,
+        "gzip": 9721,
+        "triangles": 1126,
+        "meshes": 2
+      }
+    ]
   }
 ]

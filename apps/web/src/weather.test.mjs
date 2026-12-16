@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {parseWeather,precipitation} from './weather.ts';
+import {parseWeather,precipitation,skySample} from './weather.ts';
 import SunCalc from 'suncalc';
 const now=Date.now(),current={time:Math.floor(now/1000),weather_code:3,cloud_cover:90,wind_speed_10m:18,wind_direction_10m:180,rain:0,showers:0,snowfall:0};
 test('weather accepts fresh complete data and rejects stale/missing/invalid observations',()=>{
@@ -17,3 +17,11 @@ test('Seoul daylight follows the actual instant, independent of browser timezone
  const noon=SunCalc.getPosition(new Date('2026-12-07T03:00:00Z'),37.5665,126.978),night=SunCalc.getPosition(new Date('2026-12-07T15:00:00Z'),37.5665,126.978);
  assert.ok(noon.altitude>0);assert.ok(night.altitude<-.12);assert.ok(Number.isFinite(SunCalc.getMoonPosition(new Date('2026-12-07T15:00:00Z'),37.5665,126.978).altitude));
 });
+test('Seoul preview dates cross UTC midnight without inventing live observations',()=>{
+ const now=Date.parse('2026-12-31T15:30:00Z');
+ assert.equal(skySample('live',now,null).weather,null);
+ assert.equal(skySample('clear',now,null).time,Date.parse('2027-01-01T03:00:00Z'));
+ assert.equal(skySample('night',now,null).time,Date.parse('2027-01-01T13:00:00Z'));
+ assert.equal(parseWeather({current:{...current,time:now/1000,temperature_2m:-4.3}},now).temperature,-4.3);
+});
+

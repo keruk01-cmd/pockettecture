@@ -3,6 +3,7 @@
     "priority": 1,
     "id": "PT-255",
     "name": "성수동 헤이그라운드 성수시작점",
+    "filename": "PT-255_SeoulAsset255_v01",
     "category": "동일 형상",
     "matches": [
       "PT-300",
@@ -10,12 +11,16 @@
       "PT-495",
       "PT-519",
       "PT-531"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-300, PT-366, PT-495, PT-519, PT-531"
   },
   {
     "priority": 1,
     "id": "PT-300",
     "name": "봉화산 옹기테마공원 옹기체험장",
+    "filename": "PT-300_SeoulAsset300_v01",
     "category": "동일 형상",
     "matches": [
       "PT-255",
@@ -23,12 +28,16 @@
       "PT-495",
       "PT-519",
       "PT-531"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-255, PT-366, PT-495, PT-519, PT-531"
   },
   {
     "priority": 1,
     "id": "PT-366",
     "name": "노원구 상계보건지소 건물",
+    "filename": "PT-366_SeoulAsset366_v01",
     "category": "동일 형상",
     "matches": [
       "PT-255",
@@ -36,12 +45,16 @@
       "PT-495",
       "PT-519",
       "PT-531"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-255, PT-300, PT-495, PT-519, PT-531"
   },
   {
     "priority": 1,
     "id": "PT-495",
     "name": "관악청소년센터",
+    "filename": "PT-495_SeoulAsset495_v01",
     "category": "동일 형상",
     "matches": [
       "PT-255",
@@ -49,12 +62,16 @@
       "PT-366",
       "PT-519",
       "PT-531"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-255, PT-300, PT-366, PT-519, PT-531"
   },
   {
     "priority": 1,
     "id": "PT-519",
     "name": "수서역 SRT 역사",
+    "filename": "PT-519_SeoulAsset519_v01",
     "category": "동일 형상",
     "matches": [
       "PT-255",
@@ -62,12 +79,16 @@
       "PT-366",
       "PT-495",
       "PT-531"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-255, PT-300, PT-366, PT-495, PT-531"
   },
   {
     "priority": 1,
     "id": "PT-531",
     "name": "강동청소년센터",
+    "filename": "PT-531_SeoulAsset531_v01",
     "category": "동일 형상",
     "matches": [
       "PT-255",
@@ -75,3927 +96,6409 @@
       "PT-366",
       "PT-495",
       "PT-519"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-255, PT-300, PT-366, PT-495, PT-519"
   },
   {
     "priority": 1,
     "id": "PT-254",
     "name": "숙명여자대학교 순헌관",
+    "filename": "PT-254_SeoulAsset254_v01",
     "category": "동일 형상",
     "matches": [
       "PT-336",
       "PT-343",
       "PT-395",
       "PT-400"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-336, PT-343, PT-395, PT-400"
   },
   {
     "priority": 1,
     "id": "PT-271",
     "name": "광진구청 신청사",
+    "filename": "PT-271_SeoulAsset271_v01",
     "category": "동일 형상",
     "matches": [
       "PT-402",
       "PT-425",
       "PT-477",
       "PT-515"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-402, PT-425, PT-477, PT-515"
   },
   {
     "priority": 1,
     "id": "PT-313",
     "name": "동부시장 대표 상가동",
+    "filename": "PT-313_SeoulAsset313_v01",
     "category": "동일 형상",
     "matches": [
       "PT-397",
       "PT-406",
       "PT-486",
       "PT-501"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-397, PT-406, PT-486, PT-501"
   },
   {
     "priority": 1,
     "id": "PT-336",
     "name": "성신여자대학교 운정그린캠퍼스 본관",
+    "filename": "PT-336_SeoulAsset336_v01",
     "category": "동일 형상",
     "matches": [
       "PT-254",
       "PT-343",
       "PT-395",
       "PT-400"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-254, PT-343, PT-395, PT-400"
   },
   {
     "priority": 1,
     "id": "PT-343",
     "name": "서울사이버대학교 본관",
+    "filename": "PT-343_SeoulAsset343_v01",
     "category": "동일 형상",
     "matches": [
       "PT-254",
       "PT-336",
       "PT-395",
       "PT-400"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-254, PT-336, PT-395, PT-400"
   },
   {
     "priority": 1,
     "id": "PT-395",
     "name": "서울여자간호대학교 본관",
+    "filename": "PT-395_SeoulAsset395_v01",
     "category": "동일 형상",
     "matches": [
       "PT-254",
       "PT-336",
       "PT-343",
       "PT-400"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-254, PT-336, PT-343, PT-400"
   },
   {
     "priority": 1,
     "id": "PT-397",
     "name": "모래내시장 대표 상가동",
+    "filename": "PT-397_SeoulAsset397_v01",
     "category": "동일 형상",
     "matches": [
       "PT-313",
       "PT-406",
       "PT-486",
       "PT-501"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-313, PT-406, PT-486, PT-501"
   },
   {
     "priority": 1,
     "id": "PT-398",
     "name": "북아현 e편한세상 신촌 대표 주동",
+    "filename": "PT-398_SeoulAsset398_v01",
     "category": "동일 형상",
     "matches": [
       "PT-433",
       "PT-446",
       "PT-461",
       "PT-510"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-433, PT-446, PT-461, PT-510"
   },
   {
     "priority": 1,
     "id": "PT-400",
     "name": "명지대학교 인문캠퍼스 본관",
+    "filename": "PT-400_SeoulAsset400_v01",
     "category": "동일 형상",
     "matches": [
       "PT-254",
       "PT-336",
       "PT-343",
       "PT-395"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-254, PT-336, PT-343, PT-395"
   },
   {
     "priority": 1,
     "id": "PT-402",
     "name": "마포구청",
+    "filename": "PT-402_SeoulAsset402_v01",
     "category": "동일 형상",
     "matches": [
       "PT-271",
       "PT-425",
       "PT-477",
       "PT-515"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-271, PT-425, PT-477, PT-515"
   },
   {
     "priority": 1,
     "id": "PT-406",
     "name": "망원시장 대표 상가동",
+    "filename": "PT-406_SeoulAsset406_v01",
     "category": "동일 형상",
     "matches": [
       "PT-313",
       "PT-397",
       "PT-486",
       "PT-501"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-313, PT-397, PT-486, PT-501"
   },
   {
     "priority": 1,
     "id": "PT-425",
     "name": "강서구청 본관",
+    "filename": "PT-425_SeoulAsset425_v01",
     "category": "동일 형상",
     "matches": [
       "PT-271",
       "PT-402",
       "PT-477",
       "PT-515"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-271, PT-402, PT-477, PT-515"
   },
   {
     "priority": 1,
     "id": "PT-433",
     "name": "방화 2단지 대표 주동",
+    "filename": "PT-433_SeoulAsset433_v01",
     "category": "동일 형상",
     "matches": [
       "PT-398",
       "PT-446",
       "PT-461",
       "PT-510"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-398, PT-446, PT-461, PT-510"
   },
   {
     "priority": 1,
     "id": "PT-446",
     "name": "신도림 대림1차 대표 주동",
+    "filename": "PT-446_SeoulAsset446_v01",
     "category": "동일 형상",
     "matches": [
       "PT-398",
       "PT-433",
       "PT-461",
       "PT-510"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-398, PT-433, PT-461, PT-510"
   },
   {
     "priority": 1,
     "id": "PT-461",
     "name": "시흥 벽산1단지 대표 주동",
+    "filename": "PT-461_SeoulAsset461_v01",
     "category": "동일 형상",
     "matches": [
       "PT-398",
       "PT-433",
       "PT-446",
       "PT-510"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-398, PT-433, PT-446, PT-510"
   },
   {
     "priority": 1,
     "id": "PT-477",
     "name": "동작구청 신청사",
+    "filename": "PT-477_SeoulAsset477_v01",
     "category": "동일 형상",
     "matches": [
       "PT-271",
       "PT-402",
       "PT-425",
       "PT-515"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-271, PT-402, PT-425, PT-515"
   },
   {
     "priority": 1,
     "id": "PT-486",
     "name": "남성사계시장 대표 상가동",
+    "filename": "PT-486_SeoulAsset486_v01",
     "category": "동일 형상",
     "matches": [
       "PT-313",
       "PT-397",
       "PT-406",
       "PT-501"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-313, PT-397, PT-406, PT-501"
   },
   {
     "priority": 1,
     "id": "PT-501",
     "name": "신원시장 대표 상가동",
+    "filename": "PT-501_SeoulAsset501_v01",
     "category": "동일 형상",
     "matches": [
       "PT-313",
       "PT-397",
       "PT-406",
       "PT-486"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-313, PT-397, PT-406, PT-486"
   },
   {
     "priority": 1,
     "id": "PT-510",
     "name": "방배 삼호1차 대표 주동",
+    "filename": "PT-510_SeoulAsset510_v01",
     "category": "동일 형상",
     "matches": [
       "PT-398",
       "PT-433",
       "PT-446",
       "PT-461"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-398, PT-433, PT-446, PT-461"
   },
   {
     "priority": 1,
     "id": "PT-515",
     "name": "강남구청",
+    "filename": "PT-515_SeoulAsset515_v01",
     "category": "동일 형상",
     "matches": [
       "PT-271",
       "PT-402",
       "PT-425",
       "PT-477"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-271, PT-402, PT-425, PT-477"
   },
   {
     "priority": 1,
     "id": "PT-253",
     "name": "왜고개성지 성당",
+    "filename": "PT-253_SeoulAsset253_v01",
     "category": "동일 형상",
     "matches": [
       "PT-327",
       "PT-399",
       "PT-502"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-327, PT-399, PT-502"
   },
   {
     "priority": 1,
     "id": "PT-267",
     "name": "성수 SK V1센터 I",
+    "filename": "PT-267_SeoulAsset267_v01",
     "category": "동일 형상",
     "matches": [
       "PT-311",
       "PT-435",
       "PT-475"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-311, PT-435, PT-475"
   },
   {
     "priority": 1,
     "id": "PT-311",
     "name": "신내역 금강펜테리움 센트럴파크 지식산업센터(정식 명칭 확인)",
+    "filename": "PT-311_SeoulAsset311_v01",
     "category": "동일 형상",
     "matches": [
       "PT-267",
       "PT-435",
       "PT-475"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-267, PT-435, PT-475"
   },
   {
     "priority": 1,
     "id": "PT-327",
     "name": "돈암동성당",
+    "filename": "PT-327_SeoulAsset327_v01",
     "category": "동일 형상",
     "matches": [
       "PT-253",
       "PT-399",
       "PT-502"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-253, PT-399, PT-502"
   },
   {
     "priority": 1,
     "id": "PT-350",
     "name": "창동 하나로마트 본점 건물",
+    "filename": "PT-350_SeoulAsset350_v01",
     "category": "동일 형상",
     "matches": [
       "PT-415",
       "PT-482",
       "PT-542"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-415, PT-482, PT-542"
   },
   {
     "priority": 1,
     "id": "PT-399",
     "name": "홍제동성당",
+    "filename": "PT-399_SeoulAsset399_v01",
     "category": "동일 형상",
     "matches": [
       "PT-253",
       "PT-327",
       "PT-502"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-253, PT-327, PT-502"
   },
   {
     "priority": 1,
     "id": "PT-415",
     "name": "이마트 목동점 건물",
+    "filename": "PT-415_SeoulAsset415_v01",
     "category": "동일 형상",
     "matches": [
       "PT-350",
       "PT-482",
       "PT-542"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-350, PT-482, PT-542"
   },
   {
     "priority": 1,
     "id": "PT-435",
     "name": "LG사이언스파크 E동 대표 연구동",
+    "filename": "PT-435_SeoulAsset435_v01",
     "category": "동일 형상",
     "matches": [
       "PT-267",
       "PT-311",
       "PT-475"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-267, PT-311, PT-475"
   },
   {
     "priority": 1,
     "id": "PT-475",
     "name": "여의도 한국수출입은행 본점",
+    "filename": "PT-475_SeoulAsset475_v01",
     "category": "동일 형상",
     "matches": [
       "PT-267",
       "PT-311",
       "PT-435"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-267, PT-311, PT-435"
   },
   {
     "priority": 1,
     "id": "PT-482",
     "name": "이마트 이수점 건물",
+    "filename": "PT-482_SeoulAsset482_v01",
     "category": "동일 형상",
     "matches": [
       "PT-350",
       "PT-415",
       "PT-542"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-350, PT-415, PT-542"
   },
   {
     "priority": 1,
     "id": "PT-502",
     "name": "삼성산 성지 성당",
+    "filename": "PT-502_SeoulAsset502_v01",
     "category": "동일 형상",
     "matches": [
       "PT-253",
       "PT-327",
       "PT-399"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-253, PT-327, PT-399"
   },
   {
     "priority": 1,
     "id": "PT-542",
     "name": "고덕비즈밸리 이케아 강동점 건물",
+    "filename": "PT-542_SeoulAsset542_v01",
     "category": "동일 형상",
     "matches": [
       "PT-350",
       "PT-415",
       "PT-482"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-350, PT-415, PT-482"
   },
   {
     "priority": 1,
     "id": "PT-328",
     "name": "국립4·19민주묘지 기념관",
+    "filename": "PT-328_SeoulAsset328_v01",
     "category": "동일 형상",
     "matches": [
       "PT-359",
       "PT-487"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-359, PT-487"
   },
   {
     "priority": 1,
     "id": "PT-359",
     "name": "육군사관학교 육군박물관",
+    "filename": "PT-359_SeoulAsset359_v01",
     "category": "동일 형상",
     "matches": [
       "PT-328",
       "PT-487"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-328, PT-487"
   },
   {
     "priority": 1,
     "id": "PT-487",
     "name": "중앙대학교 100주년기념관",
+    "filename": "PT-487_SeoulAsset487_v01",
     "category": "동일 형상",
     "matches": [
       "PT-328",
       "PT-359"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-328, PT-359"
   },
   {
     "priority": 1,
     "id": "PT-265",
-    "name": "서울숲 디타워",
-    "category": "동일 형상",
-    "matches": [
-      "PT-293"
-    ]
+    "name": "아크로 서울포레스트 · 서울숲 디타워",
+    "filename": "PT-265_AcroSeoulForest_v04",
+    "category": "개별 검토 대상",
+    "matches": [],
+    "stage": "실물 대조 개별 제작",
+    "verdict": "meets",
+    "reason": "두 주동의 기준층과 지붕에서 네 날개 사이의 5×5칸 홈을 확인했다. 두 십자 주동과 별도 격자 업무동을 상부에서 구분한다."
   },
   {
     "priority": 1,
     "id": "PT-293",
     "name": "청량리역 롯데캐슬 SKY-L65 섹션오피스 건물",
+    "filename": "PT-293_SeoulAsset293_v01",
     "category": "동일 형상",
     "matches": [
       "PT-265"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-265"
   },
   {
     "priority": 1,
     "id": "PT-317",
     "name": "한국가구박물관 대표 한옥",
+    "filename": "PT-317_SeoulAsset317_v01",
     "category": "동일 형상",
     "matches": [
       "PT-436"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-436"
   },
   {
     "priority": 1,
     "id": "PT-423",
     "name": "목동고등학교 본관",
+    "filename": "PT-423_SeoulAsset423_v01",
     "category": "동일 형상",
     "matches": [
       "PT-540"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-540"
   },
   {
     "priority": 1,
     "id": "PT-436",
     "name": "개화산 약사사 대웅전",
+    "filename": "PT-436_SeoulAsset436_v01",
     "category": "동일 형상",
     "matches": [
       "PT-317"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-317"
   },
   {
     "priority": 1,
     "id": "PT-540",
     "name": "한영외국어고등학교 본관",
+    "filename": "PT-540_SeoulAsset540_v01",
     "category": "동일 형상",
     "matches": [
       "PT-423"
-    ]
+    ],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "다른 건물과 같은 형상 · PT-423"
   },
   {
     "priority": 1,
     "id": "PT-262",
     "name": "성동 청년 1인주택(2025 서울건축상)",
+    "filename": "PT-262_SeoulAsset262_v01",
     "category": "유형 모델",
-    "matches": []
+    "matches": [],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "공통 건물 유형을 사용해 고유 매스와 입면을 다시 구성해야 합니다."
   },
   {
     "priority": 1,
     "id": "PT-354",
     "name": "창동 주공3단지 대표 주동",
+    "filename": "PT-354_SeoulAsset354_v01",
     "category": "유형 모델",
-    "matches": []
+    "matches": [],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "공통 건물 유형을 사용해 고유 매스와 입면을 다시 구성해야 합니다."
   },
   {
     "priority": 1,
     "id": "PT-427",
     "name": "강서기적의도서관",
+    "filename": "PT-427_SeoulAsset427_v01",
     "category": "유형 모델",
-    "matches": []
+    "matches": [],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "공통 건물 유형을 사용해 고유 매스와 입면을 다시 구성해야 합니다."
   },
   {
     "priority": 1,
     "id": "PT-437",
     "name": "김포공항 국내선 터미널",
+    "filename": "PT-437_SeoulAsset437_v01",
     "category": "유형 모델",
-    "matches": []
+    "matches": [],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "공통 건물 유형을 사용해 고유 매스와 입면을 다시 구성해야 합니다."
   },
   {
     "priority": 1,
     "id": "PT-471",
     "name": "대선제분 영등포공장 대표 건물",
+    "filename": "PT-471_SeoulAsset471_v01",
     "category": "유형 모델",
-    "matches": []
+    "matches": [],
+    "stage": "504 도감 제작",
+    "verdict": "improve",
+    "reason": "공통 건물 유형을 사용해 고유 매스와 입면을 다시 구성해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-244",
     "name": "용산철도고등학교 본관",
+    "filename": "PT-244_SeoulAsset244_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-245",
     "name": "용산역 역사",
+    "filename": "PT-245_SeoulAsset245_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-246",
     "name": "용산공예관",
+    "filename": "PT-246_SeoulAsset246_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-248",
     "name": "용산구청 종합행정타운",
+    "filename": "PT-248_SeoulAsset248_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-249",
     "name": "이촌 한강맨션 대표 주동(재건축 상태 확인)",
+    "filename": "PT-249_SeoulAsset249_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-250",
     "name": "한남더힐 대표 주동",
+    "filename": "PT-250_SeoulAsset250_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-251",
     "name": "LS용산타워",
+    "filename": "PT-251_SeoulAsset251_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-252",
     "name": "용산 전자랜드 본관",
+    "filename": "PT-252_SeoulAsset252_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-256",
     "name": "성동구청",
+    "filename": "PT-256_SeoulAsset256_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-257",
     "name": "성수동 서울숲 코오롱디지털타워 1차",
+    "filename": "PT-257_SeoulAsset257_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-258",
     "name": "성동구민종합체육센터",
+    "filename": "PT-258_SeoulAsset258_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-260",
     "name": "옥정초등학교 본관",
+    "filename": "PT-260_SeoulAsset260_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-261",
     "name": "서울숲 트리마제 대표 주동",
+    "filename": "PT-261_SeoulAsset261_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-263",
     "name": "성수동 에스팩토리 A동",
+    "filename": "PT-263_SeoulAsset263_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-264",
     "name": "마장축산물시장 대표 상가동",
+    "filename": "PT-264_SeoulAsset264_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-266",
     "name": "한양대학교 역사관(옛 본관)",
+    "filename": "PT-266_SeoulAsset266_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-268",
     "name": "왕십리역 민자역사",
+    "filename": "PT-268_SeoulAsset268_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-269",
     "name": "건국대학교 상허기념도서관",
+    "filename": "PT-269_SeoulAsset269_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-270",
     "name": "세종대학교 광개토관",
+    "filename": "PT-270_SeoulAsset270_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-272",
     "name": "자양한강도서관",
+    "filename": "PT-272_SeoulAsset272_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-273",
     "name": "아차산숲속도서관",
+    "filename": "PT-273_SeoulAsset273_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-274",
     "name": "자양동 동서울우편집중국 건물",
+    "filename": "PT-274_SeoulAsset274_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-275",
     "name": "중곡문화체육센터",
+    "filename": "PT-275_SeoulAsset275_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-277",
     "name": "광장 현대파크빌 대표 주동",
+    "filename": "PT-277_SeoulAsset277_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-279",
     "name": "자양 더샵스타시티 대표 주동",
+    "filename": "PT-279_SeoulAsset279_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-280",
     "name": "강변 테크노마트",
+    "filename": "PT-280_SeoulAsset280_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-281",
     "name": "광장동성당",
+    "filename": "PT-281_SeoulAsset281_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-282",
     "name": "동서울종합터미널",
+    "filename": "PT-282_SeoulAsset282_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-283",
     "name": "서울시립대학교 본관",
+    "filename": "PT-283_SeoulAsset283_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-286",
     "name": "동대문구정보화도서관",
+    "filename": "PT-286_SeoulAsset286_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-287",
     "name": "한국외국어대학교 서울캠퍼스 본관",
+    "filename": "PT-287_SeoulAsset287_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-288",
     "name": "장안동 바우하우스 쇼핑몰 건물(현존·용도 확인)",
+    "filename": "PT-288_SeoulAsset288_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-289",
     "name": "동대문구청",
+    "filename": "PT-289_SeoulAsset289_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-290",
     "name": "동대문구민체육센터",
+    "filename": "PT-290_SeoulAsset290_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-291",
     "name": "이문체육문화센터",
+    "filename": "PT-291_SeoulAsset291_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-292",
     "name": "답십리 래미안위브 대표 주동",
+    "filename": "PT-292_SeoulAsset292_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-294",
     "name": "휘경 SK뷰 대표 주동",
+    "filename": "PT-294_SeoulAsset294_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-295",
     "name": "경동시장 본관",
+    "filename": "PT-295_SeoulAsset295_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-296",
     "name": "롯데백화점 청량리점",
+    "filename": "PT-296_SeoulAsset296_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-297",
     "name": "전농동성당",
+    "filename": "PT-297_SeoulAsset297_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-298",
     "name": "청량리역 역사",
+    "filename": "PT-298_SeoulAsset298_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-301",
     "name": "중랑구청",
+    "filename": "PT-301_SeoulAsset301_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-302",
     "name": "중랑구민체육센터",
+    "filename": "PT-302_SeoulAsset302_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-303",
     "name": "중랑문화체육관",
+    "filename": "PT-303_SeoulAsset303_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-304",
     "name": "신내노인종합복지관",
+    "filename": "PT-304_SeoulAsset304_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-305",
     "name": "중랑구립정보도서관",
+    "filename": "PT-305_SeoulAsset305_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-306",
     "name": "중랑숲어린이도서관",
+    "filename": "PT-306_SeoulAsset306_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-307",
     "name": "상봉동 이마트 상봉점 건물(현존·용도 확인)",
+    "filename": "PT-307_SeoulAsset307_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-308",
     "name": "서울의료원 본관",
+    "filename": "PT-308_SeoulAsset308_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-309",
     "name": "신내 6단지 동성아파트 대표 주동",
+    "filename": "PT-309_SeoulAsset309_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-310",
     "name": "홈플러스 면목점 건물",
+    "filename": "PT-310_SeoulAsset310_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-312",
     "name": "코스트코 상봉점",
+    "filename": "PT-312_SeoulAsset312_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-314",
     "name": "서일대학교 배양관",
+    "filename": "PT-314_SeoulAsset314_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-315",
     "name": "망우동성당",
+    "filename": "PT-315_SeoulAsset315_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-316",
     "name": "상봉역 역사",
+    "filename": "PT-316_SeoulAsset316_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-318",
     "name": "성북구청",
+    "filename": "PT-318_SeoulAsset318_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-319",
     "name": "성북정보도서관",
+    "filename": "PT-319_SeoulAsset319_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-320",
     "name": "아리랑시네센터",
+    "filename": "PT-320_SeoulAsset320_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-321",
     "name": "성신여자대학교 수정관",
+    "filename": "PT-321_SeoulAsset321_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-322",
     "name": "길음 뉴타운 8단지 대표 주동",
+    "filename": "PT-322_SeoulAsset322_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-323",
     "name": "동덕여자대학교 본관",
+    "filename": "PT-323_SeoulAsset323_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-324",
     "name": "현대백화점 미아점 건물",
+    "filename": "PT-324_SeoulAsset324_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-325",
     "name": "국민대학교 본부관",
+    "filename": "PT-325_SeoulAsset325_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-326",
     "name": "한성대학교 상상관",
+    "filename": "PT-326_SeoulAsset326_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-330",
     "name": "강북구청 본관",
+    "filename": "PT-330_SeoulAsset330_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-331",
     "name": "강북웰빙스포츠센터",
+    "filename": "PT-331_SeoulAsset331_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-332",
     "name": "강북청소년센터",
+    "filename": "PT-332_SeoulAsset332_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-333",
     "name": "강북문화예술회관",
+    "filename": "PT-333_SeoulAsset333_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-334",
     "name": "강북구 보건소 본관",
+    "filename": "PT-334_SeoulAsset334_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-335",
     "name": "수유역 강북구 우체국 건물",
+    "filename": "PT-335_SeoulAsset335_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-337",
     "name": "강북구 미아동 복합청사(미아문화정보도서관 건물)",
+    "filename": "PT-337_SeoulAsset337_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-338",
     "name": "미아 SK북한산시티 대표 주동",
+    "filename": "PT-338_SeoulAsset338_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-339",
     "name": "번동 주공3단지 대표 주동",
+    "filename": "PT-339_SeoulAsset339_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-340",
     "name": "수유시장 대표 상가동",
+    "filename": "PT-340_SeoulAsset340_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-341",
     "name": "롯데백화점 미아점",
+    "filename": "PT-341_SeoulAsset341_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-344",
     "name": "김수영문학관",
+    "filename": "PT-344_SeoulAsset344_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-346",
     "name": "도봉산 광륜사 대웅전",
+    "filename": "PT-346_SeoulAsset346_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-347",
     "name": "도봉구청",
+    "filename": "PT-347_SeoulAsset347_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-348",
     "name": "창동문화체육센터",
+    "filename": "PT-348_SeoulAsset348_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-349",
     "name": "도봉구민회관",
+    "filename": "PT-349_SeoulAsset349_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-351",
     "name": "쌍문채움도서관",
+    "filename": "PT-351_SeoulAsset351_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-352",
     "name": "둘리뮤지엄",
+    "filename": "PT-352_SeoulAsset352_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-353",
     "name": "도봉우체국 건물",
+    "filename": "PT-353_SeoulAsset353_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-355",
     "name": "방학 신동아1단지 대표 주동",
+    "filename": "PT-355_SeoulAsset355_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-356",
     "name": "방학동 홈플러스 방학점 건물",
+    "filename": "PT-356_SeoulAsset356_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-357",
     "name": "덕성여자대학교 대강의동",
+    "filename": "PT-357_SeoulAsset357_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-358",
     "name": "도봉산역 역사",
+    "filename": "PT-358_SeoulAsset358_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-360",
     "name": "태릉선수촌 태릉국제스케이트장",
+    "filename": "PT-360_SeoulAsset360_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-361",
     "name": "노원구청",
+    "filename": "PT-361_SeoulAsset361_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-362",
     "name": "노원구민체육센터",
+    "filename": "PT-362_SeoulAsset362_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-363",
     "name": "노원문화예술회관",
+    "filename": "PT-363_SeoulAsset363_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-364",
     "name": "노원정보도서관",
+    "filename": "PT-364_SeoulAsset364_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-365",
     "name": "인덕대학교 인관",
+    "filename": "PT-365_SeoulAsset365_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-367",
     "name": "노원우체국 건물",
+    "filename": "PT-367_SeoulAsset367_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-368",
     "name": "상계 주공7단지 대표 주동",
+    "filename": "PT-368_SeoulAsset368_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-370",
     "name": "이마트 월계점 건물",
+    "filename": "PT-370_SeoulAsset370_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-372",
     "name": "서울과학기술대학교 다산관",
+    "filename": "PT-372_SeoulAsset372_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-373",
     "name": "광운대학교 80주년기념관",
+    "filename": "PT-373_SeoulAsset373_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-374",
     "name": "수락산 학림사 대웅전",
+    "filename": "PT-374_SeoulAsset374_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-375",
     "name": "삼각산금암미술관",
+    "filename": "PT-375_SeoulAsset375_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-376",
     "name": "은평구청",
+    "filename": "PT-376_SeoulAsset376_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-377",
     "name": "은평구민체육센터",
+    "filename": "PT-377_SeoulAsset377_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-378",
     "name": "은평청소년센터",
+    "filename": "PT-378_SeoulAsset378_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-379",
     "name": "은평문화예술회관",
+    "filename": "PT-379_SeoulAsset379_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-380",
     "name": "이마트 은평점 건물",
+    "filename": "PT-380_SeoulAsset380_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-381",
     "name": "은뜨락도서관 건물",
+    "filename": "PT-381_SeoulAsset381_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-382",
     "name": "내를건너서숲으로도서관",
+    "filename": "PT-382_SeoulAsset382_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-383",
     "name": "은평뉴타운 상림마을 8단지 대표 주동",
+    "filename": "PT-383_SeoulAsset383_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-384",
     "name": "서울특별시 서북병원 본관",
+    "filename": "PT-384_SeoulAsset384_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-385",
     "name": "수색 DMC 롯데캐슬 더 퍼스트 대표 주동",
+    "filename": "PT-385_SeoulAsset385_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-386",
     "name": "롯데몰 은평점",
+    "filename": "PT-386_SeoulAsset386_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-387",
     "name": "한국환경산업기술원 본관",
+    "filename": "PT-387_SeoulAsset387_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-388",
     "name": "응암동성당",
+    "filename": "PT-388_SeoulAsset388_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-389",
     "name": "연세대학교 스팀슨관",
+    "filename": "PT-389_SeoulAsset389_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-391",
     "name": "서대문구청",
+    "filename": "PT-391_SeoulAsset391_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-392",
     "name": "서대문문화체육회관",
+    "filename": "PT-392_SeoulAsset392_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-393",
     "name": "서대문구 충정로 동아일보 충정로사옥",
+    "filename": "PT-393_SeoulAsset393_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-394",
     "name": "서대문자연사박물관",
+    "filename": "PT-394_SeoulAsset394_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-396",
     "name": "홍제 현대아파트 대표 주동",
+    "filename": "PT-396_SeoulAsset396_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-401",
     "name": "상암 누리꿈스퀘어 비즈니스타워",
+    "filename": "PT-401_SeoulAsset401_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-403",
     "name": "마포아트센터",
+    "filename": "PT-403_SeoulAsset403_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-404",
     "name": "마포 래미안푸르지오 대표 주동",
+    "filename": "PT-404_SeoulAsset404_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-405",
     "name": "상암 DMC 첨단산업센터 본관",
+    "filename": "PT-405_SeoulAsset405_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-407",
     "name": "서강대학교 본관",
+    "filename": "PT-407_SeoulAsset407_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-408",
     "name": "목동종합운동장 주경기장",
+    "filename": "PT-408_SeoulAsset408_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-409",
     "name": "서서울예술교육센터",
+    "filename": "PT-409_SeoulAsset409_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-410",
     "name": "양천구청",
+    "filename": "PT-410_SeoulAsset410_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-411",
     "name": "양천구민체육센터",
+    "filename": "PT-411_SeoulAsset411_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-412",
     "name": "신월문화체육센터",
+    "filename": "PT-412_SeoulAsset412_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-413",
     "name": "목동문화체육센터",
+    "filename": "PT-413_SeoulAsset413_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-414",
     "name": "서울특별시 서남병원 본관",
+    "filename": "PT-414_SeoulAsset414_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-416",
     "name": "양천문화회관",
+    "filename": "PT-416_SeoulAsset416_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-417",
     "name": "목동 신시가지 7단지 대표 주동",
+    "filename": "PT-417_SeoulAsset417_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-418",
     "name": "신월 시영아파트 대표 주동",
+    "filename": "PT-418_SeoulAsset418_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-419",
     "name": "신정 이펜하우스 1단지 대표 주동",
+    "filename": "PT-419_SeoulAsset419_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-421",
     "name": "SBS 목동방송센터",
+    "filename": "PT-421_SeoulAsset421_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-422",
     "name": "신정동성당",
+    "filename": "PT-422_SeoulAsset422_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-426",
     "name": "강서구민올림픽체육센터",
+    "filename": "PT-426_SeoulAsset426_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-428",
     "name": "강서구 등촌3동 주민센터",
+    "filename": "PT-428_SeoulAsset428_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-429",
     "name": "마곡 롯데중앙연구소 본관",
+    "filename": "PT-429_SeoulAsset429_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-430",
     "name": "마곡 LG CNS 본사 건물(동 식별 확인)",
+    "filename": "PT-430_SeoulAsset430_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-431",
     "name": "홈플러스 가양점 건물",
+    "filename": "PT-431_SeoulAsset431_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-432",
     "name": "마곡엠밸리 7단지 대표 주동",
+    "filename": "PT-432_SeoulAsset432_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-434",
     "name": "NC백화점 강서점",
+    "filename": "PT-434_SeoulAsset434_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-438",
     "name": "구로 글마루한옥어린이도서관",
+    "filename": "PT-438_SeoulAsset438_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-439",
     "name": "구로구청",
+    "filename": "PT-439_SeoulAsset439_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-440",
     "name": "구로구민체육센터",
+    "filename": "PT-440_SeoulAsset440_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-441",
     "name": "구로청소년센터",
+    "filename": "PT-441_SeoulAsset441_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-442",
     "name": "궁동종합사회복지관",
+    "filename": "PT-442_SeoulAsset442_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-443",
     "name": "구로 지밸리비즈플라자",
+    "filename": "PT-443_SeoulAsset443_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-444",
     "name": "동양미래대학교 본관",
+    "filename": "PT-444_SeoulAsset444_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-445",
     "name": "구로 대륭포스트타워 1차",
+    "filename": "PT-445_SeoulAsset445_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-447",
     "name": "천왕 이펜하우스 3단지 대표 주동",
+    "filename": "PT-447_SeoulAsset447_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-449",
     "name": "현대백화점 디큐브시티 건물",
+    "filename": "PT-449_SeoulAsset449_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-450",
     "name": "구로 에이스하이엔드타워1차",
+    "filename": "PT-450_SeoulAsset450_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-451",
     "name": "오류동성당",
+    "filename": "PT-451_SeoulAsset451_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-452",
     "name": "신도림역 역사",
+    "filename": "PT-452_SeoulAsset452_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-453",
     "name": "금천구청 종합청사(금나래아트홀 포함)",
+    "filename": "PT-453_SeoulAsset453_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-454",
     "name": "금천구민문화체육센터",
+    "filename": "PT-454_SeoulAsset454_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-455",
     "name": "금천청소년센터",
+    "filename": "PT-455_SeoulAsset455_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-456",
     "name": "금천노인종합복지관",
+    "filename": "PT-456_SeoulAsset456_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-457",
     "name": "독산도서관",
+    "filename": "PT-457_SeoulAsset457_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-458",
     "name": "가산 우림라이온스밸리 A동",
+    "filename": "PT-458_SeoulAsset458_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-459",
     "name": "가산 대륭포스트타워 6차",
+    "filename": "PT-459_SeoulAsset459_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-460",
     "name": "독산 롯데캐슬 골드파크1차 대표 주동",
+    "filename": "PT-460_SeoulAsset460_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-463",
     "name": "마리오아울렛 1관",
+    "filename": "PT-463_SeoulAsset463_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-464",
     "name": "가산 에이스하이엔드타워3차",
+    "filename": "PT-464_SeoulAsset464_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-465",
     "name": "가산 대륭테크노타운 12차",
+    "filename": "PT-465_SeoulAsset465_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-466",
     "name": "시흥동성당",
+    "filename": "PT-466_SeoulAsset466_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-467",
     "name": "금천구청역 역사",
+    "filename": "PT-467_SeoulAsset467_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-468",
     "name": "영등포구청 본관",
+    "filename": "PT-468_SeoulAsset468_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-469",
     "name": "영등포아트홀",
+    "filename": "PT-469_SeoulAsset469_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-470",
     "name": "선유도서관",
+    "filename": "PT-470_SeoulAsset470_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-472",
     "name": "당산 삼성래미안 대표 주동",
+    "filename": "PT-472_SeoulAsset472_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-473",
     "name": "신길 보라매 SK뷰 대표 주동",
+    "filename": "PT-473_SeoulAsset473_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-474",
     "name": "여의도 한국거래소 서울사옥",
+    "filename": "PT-474_SeoulAsset474_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-476",
     "name": "숭실대학교 한국기독교박물관",
+    "filename": "PT-476_SeoulAsset476_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-478",
     "name": "동작구민체육센터",
+    "filename": "PT-478_SeoulAsset478_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-479",
     "name": "흑석체육센터",
+    "filename": "PT-479_SeoulAsset479_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-480",
     "name": "사당종합체육관",
+    "filename": "PT-480_SeoulAsset480_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-481",
     "name": "숭실대학교 베어드홀",
+    "filename": "PT-481_SeoulAsset481_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-483",
     "name": "흑석 아크로리버하임 대표 주동",
+    "filename": "PT-483_SeoulAsset483_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-484",
     "name": "상도 더샵 대표 주동",
+    "filename": "PT-484_SeoulAsset484_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-485",
     "name": "사당 우성2단지 대표 주동",
+    "filename": "PT-485_SeoulAsset485_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-488",
     "name": "흑석동성당",
+    "filename": "PT-488_SeoulAsset488_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-489",
     "name": "노량진역 역사",
+    "filename": "PT-489_SeoulAsset489_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-490",
     "name": "서울대학교 규장각한국학연구원",
+    "filename": "PT-490_SeoulAsset490_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-491",
     "name": "서울대학교 수의과대학 본관",
+    "filename": "PT-491_SeoulAsset491_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-492",
     "name": "관악구청",
+    "filename": "PT-492_SeoulAsset492_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-493",
     "name": "관악구민종합체육센터",
+    "filename": "PT-493_SeoulAsset493_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-494",
     "name": "신림체육센터",
+    "filename": "PT-494_SeoulAsset494_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-496",
     "name": "관악중앙도서관",
+    "filename": "PT-496_SeoulAsset496_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-497",
     "name": "관악구 삼성동 주민센터 건물",
+    "filename": "PT-497_SeoulAsset497_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-498",
     "name": "봉천 관악드림타운 대표 주동",
+    "filename": "PT-498_SeoulAsset498_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-499",
     "name": "신림 푸르지오1차 대표 주동",
+    "filename": "PT-499_SeoulAsset499_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-500",
     "name": "낙성대 현대아파트 대표 주동",
+    "filename": "PT-500_SeoulAsset500_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-503",
     "name": "서울대학교 중앙도서관 본관",
+    "filename": "PT-503_SeoulAsset503_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-505",
     "name": "서초구청",
+    "filename": "PT-505_SeoulAsset505_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-506",
     "name": "서초구립반포도서관",
+    "filename": "PT-506_SeoulAsset506_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-507",
     "name": "서초구립양재도서관",
+    "filename": "PT-507_SeoulAsset507_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-508",
     "name": "내곡동 주민센터 건물",
+    "filename": "PT-508_SeoulAsset508_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-509",
     "name": "반포 래미안퍼스티지 대표 주동",
+    "filename": "PT-509_SeoulAsset509_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-511",
     "name": "서초 네이처힐 3단지 대표 주동",
+    "filename": "PT-511_SeoulAsset511_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-513",
     "name": "방배동성당",
+    "filename": "PT-513_SeoulAsset513_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-514",
     "name": "밀알학교 본관",
+    "filename": "PT-514_SeoulAsset514_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-516",
     "name": "개포 래미안블레스티지 대표 주동",
+    "filename": "PT-516_SeoulAsset516_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-517",
     "name": "수서 까치마을아파트 대표 주동",
+    "filename": "PT-517_SeoulAsset517_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-518",
     "name": "현대백화점 무역센터점",
+    "filename": "PT-518_SeoulAsset518_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-521",
     "name": "송파구청",
+    "filename": "PT-521_SeoulAsset521_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-522",
     "name": "잠실 주공5단지 대표 주동",
+    "filename": "PT-522_SeoulAsset522_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-523",
     "name": "문정 올림픽훼밀리타운 대표 주동",
+    "filename": "PT-523_SeoulAsset523_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-524",
     "name": "위례 송파꿈에그린 대표 주동",
+    "filename": "PT-524_SeoulAsset524_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-525",
     "name": "문정 현대지식산업센터",
+    "filename": "PT-525_SeoulAsset525_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-526",
     "name": "오금동성당",
+    "filename": "PT-526_SeoulAsset526_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-527",
     "name": "서울 암사동 유적 전시관",
+    "filename": "PT-527_SeoulAsset527_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-528",
     "name": "강동구청",
+    "filename": "PT-528_SeoulAsset528_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-529",
     "name": "온조대왕문화체육관",
+    "filename": "PT-529_SeoulAsset529_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-530",
     "name": "강동구민회관",
+    "filename": "PT-530_SeoulAsset530_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-532",
     "name": "강동구립 해공도서관",
+    "filename": "PT-532_SeoulAsset532_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-533",
     "name": "성내동 JYP엔터테인먼트 사옥 건물(현존·용도 확인)",
+    "filename": "PT-533_SeoulAsset533_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-535",
     "name": "명일동 이마트 명일점 건물(현존 확인)",
+    "filename": "PT-535_SeoulAsset535_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-536",
     "name": "e편한세상 고덕 어반브릿지 대표 주동",
+    "filename": "PT-536_SeoulAsset536_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-537",
     "name": "강일 리버파크 3단지 대표 주동",
+    "filename": "PT-537_SeoulAsset537_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-538",
     "name": "둔촌 올림픽파크포레온 대표 주동",
+    "filename": "PT-538_SeoulAsset538_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 2,
     "id": "PT-541",
     "name": "명일동성당",
+    "filename": "PT-541_SeoulAsset541_v01",
     "category": "외곽선 모델",
-    "matches": []
+    "matches": [],
+    "stage": "공간자료 외곽선",
+    "verdict": "improve",
+    "reason": "평면 외곽선 중심 모델로 입면과 지붕을 보완해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-001",
     "name": "경복궁 경회루",
+    "filename": "PT-001_SeoulAsset001_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-002",
     "name": "종묘 정전",
+    "filename": "PT-002_SeoulAsset002_v02",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "자료 기반 개별 수정",
+    "verdict": "meets",
+    "reason": "직사각 담장·넓은 빈 중정·19칸 정전·직각 월랑",
+    "reference": "https://encykorea.aks.ac.kr/Article/E0052932"
   },
   {
     "priority": 3,
     "id": "PT-003",
     "name": "창덕궁 인정전",
+    "filename": "PT-003_SeoulAsset003_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-004",
     "name": "세종문화회관",
+    "filename": "PT-004_SeoulAsset004_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-005",
     "name": "서울도서관",
+    "filename": "PT-005_Civic_v02",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "v0.4 재모델링",
+    "verdict": "meets",
+    "reason": "화강석 대칭 입면의 세로 창, 중앙 시계와 낮은 녹청색 돔, 뒤쪽 옥상정원",
+    "reference": "https://digital.khs.go.kr/heri/heriDetail.do?ctptNo=4411100520000&ctptUid=13898859679969301209"
   },
   {
     "priority": 3,
     "id": "PT-006",
     "name": "서울시청 신청사",
+    "filename": "PT-006_Civic_v04",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "v0.4 재모델링",
+    "verdict": "meets",
+    "reason": "중앙에서 불룩해지는 유리 외피와 깊은 처마, 양끝의 절곡면 및 후면 지붕",
+    "reference": "https://www.archdaily.com/457570/seoul-new-city-hall-iarc-architects"
   },
   {
     "priority": 3,
     "id": "PT-007",
     "name": "동대문디자인플라자(DDP)",
+    "filename": "PT-007_DDP_v04",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "자료 기반 개별 수정",
+    "verdict": "meets",
+    "reason": "낮은 북측 몸체·높은 남측 전시 매스·세 지붕 영역·볼록한 외피와 말린 하부",
+    "reference": "https://www.archdaily.com/489604/dongdaemun-design-plaza-zaha-hadid-architects"
   },
   {
     "priority": 3,
     "id": "PT-008",
     "name": "서소문성지 역사박물관",
+    "filename": "PT-008_Civic_v02",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "v0.4 재모델링",
+    "verdict": "meets",
+    "reason": "공원 지면 아래 붉은 벽돌 하늘광장과 선큰 마당, 지상에서 내려가는 진입로",
+    "reference": "https://vmspace.com/eng/project/project_view.html?base_seq=NzY5&page=29"
   },
   {
     "priority": 3,
     "id": "PT-009",
     "name": "국립중앙박물관",
+    "filename": "PT-009_Civic_v02",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "v0.4 재모델링",
+    "verdict": "meets",
+    "reason": "긴 동측 전시동과 서측 시설 사이 열린마당, 연속 지붕과 거울못",
+    "reference": "https://www.museum.go.kr/ENG/contents/E0605010000.do"
   },
   {
     "priority": 3,
     "id": "PT-010",
     "name": "문화역서울284",
+    "filename": "PT-010_SeoulAsset010_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-011",
     "name": "전쟁기념관",
+    "filename": "PT-011_Civic_v02",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "v0.4 재모델링",
+    "verdict": "meets",
+    "reason": "중앙 기념홀과 대칭 전시동, 양측 기둥 회랑과 넓은 기념광장",
+    "reference": "https://www.mdpi.com/2075-5309/14/3/590"
   },
   {
     "priority": 3,
     "id": "PT-012",
     "name": "백범김구기념관",
+    "filename": "PT-012_Civic_v02",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "v0.4 재모델링",
+    "verdict": "meets",
+    "reason": "밝은 석재 전시동과 전면 독립 기둥, 뒤로 물린 유리 입구와 진입마당",
+    "reference": "https://mediahub.seoul.go.kr/archives/1223703"
   },
   {
     "priority": 3,
     "id": "PT-013",
     "name": "수도박물관 옛 완속여과지",
+    "filename": "PT-013_SeoulAsset013_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-014",
     "name": "서울새활용플라자",
+    "filename": "PT-014_Civic_v02",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "v0.4 재모델링",
+    "verdict": "meets",
+    "reason": "어두운 작업동과 수직 코어, 비워진 하부를 잇는 밝은 연결동과 계단광장",
+    "reference": "https://chinese.seoul.go.kr/wp-content/uploads/2024/04/Seoul-Design-Unlimited-Challenge.pdf#page=17"
   },
   {
     "priority": 3,
     "id": "PT-015",
     "name": "서울하수도과학관",
+    "filename": "PT-015_SeoulAsset015_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
-    "priority": 3,
+    "priority": 1,
     "id": "PT-016",
-    "name": "성수문화복지회관(성수아트홀)",
+    "name": "성동구립성수도서관 · 성수문화복지회관(성수아트홀)",
+    "filename": "PT-016_SeongsuLibrary_v03",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "실물 대조 개별 제작",
+    "verdict": "meets",
+    "reason": "네 입면의 흰 띠가 각 모서리에서 높이를 공유한다. 뒷면은 앞면과 다른 꺾임과 열린 창을 가지며 유리 상부와 분리된다."
   },
   {
     "priority": 3,
     "id": "PT-017",
     "name": "이화여자대학교 ECC",
+    "filename": "PT-017_Civic_v02",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "v0.4 재모델링",
+    "verdict": "meets",
+    "reason": "두 녹화 지붕 사이의 긴 계곡, 마주 보는 유리 입면과 한쪽 끝의 대계단",
+    "reference": "https://arquitecturaviva.com/works/universidad-femenina-ewha-7"
   },
   {
     "priority": 3,
     "id": "PT-018",
     "name": "서대문형무소역사관",
+    "filename": "PT-018_SeoulAsset018_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-019",
     "name": "독립문",
+    "filename": "PT-019_SeoulAsset019_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-020",
     "name": "국립대한민국임시정부기념관",
+    "filename": "PT-020_SeoulAsset020_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
-    "priority": 3,
+    "priority": 1,
     "id": "PT-021",
-    "name": "문화비축기지 T6",
+    "name": "문화비축기지 · T1–T6",
+    "filename": "PT-021_OilTankPark_v03",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "실물 대조 개별 제작",
+    "verdict": "meets",
+    "reason": "지붕을 연 T2와 유리색 T1, T6 지붕의 원형 공백이 문화마당 둘레에서 서로 구별된다."
   },
   {
     "priority": 3,
     "id": "PT-022",
     "name": "서울월드컵경기장",
+    "filename": "PT-022_SeoulAsset022_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-023",
     "name": "마포중앙도서관",
+    "filename": "PT-023_SeoulAsset023_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-024",
     "name": "남산서울타워",
+    "filename": "PT-024_NSeoulTower_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-025",
     "name": "서울상상나라",
+    "filename": "PT-025_SeoulAsset025_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-026",
     "name": "유니버설아트센터",
+    "filename": "PT-026_SeoulAsset026_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-027",
     "name": "광진정보도서관",
+    "filename": "PT-027_SeoulAsset027_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-028",
     "name": "롯데월드타워",
+    "filename": "PT-028_LotteWorldTower_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-029",
     "name": "서울한방진흥센터",
+    "filename": "PT-029_SeoulAsset029_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-030",
     "name": "선농단역사문화관",
+    "filename": "PT-030_SeoulAsset030_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-031",
     "name": "배봉산 숲속도서관",
+    "filename": "PT-031_SeoulAsset031_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-032",
     "name": "광화문",
+    "filename": "PT-032_SeoulAsset032_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-033",
     "name": "중랑망우공간",
+    "filename": "PT-033_SeoulAsset033_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-034",
     "name": "양원숲속도서관",
+    "filename": "PT-034_SeoulAsset034_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-035",
     "name": "숭례문",
+    "filename": "PT-035_SeoulAsset035_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-036",
     "name": "파크원·더현대 서울",
+    "filename": "PT-036_SeoulAsset036_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-037",
     "name": "성북선잠박물관",
+    "filename": "PT-037_SeoulAsset037_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-038",
     "name": "성북구립 최만린미술관",
+    "filename": "PT-038_SeoulAsset038_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-039",
     "name": "심우장",
+    "filename": "PT-039_SeoulAsset039_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-040",
     "name": "길상사 극락전",
+    "filename": "PT-040_SeoulAsset040_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-041",
     "name": "근현대사기념관",
+    "filename": "PT-041_SeoulAsset041_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-042",
     "name": "국립4·19민주묘지 유영봉안소",
+    "filename": "PT-042_SeoulAsset042_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-043",
     "name": "윤극영 가옥",
+    "filename": "PT-043_SeoulAsset043_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-044",
     "name": "북서울꿈의숲 전망대",
+    "filename": "PT-044_SeoulAsset044_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-045",
     "name": "서울로봇인공지능과학관",
+    "filename": "PT-045_SeoulAsset045_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-046",
     "name": "서울시립 사진미술관",
+    "filename": "PT-046_SeoulAsset046_v03",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "자료 기반 개별 수정",
+    "verdict": "meets",
+    "reason": "층별 회전·이동하는 외피·네 면을 감싸는 수평 루버·사선으로 열리는 캐노피",
+    "reference": "https://bauleben.co.kr/home/?bmode=view&idx=164689303"
   },
   {
     "priority": 3,
     "id": "PT-047",
     "name": "평화문화진지",
+    "filename": "PT-047_SeoulAsset047_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-048",
     "name": "함석헌기념관",
+    "filename": "PT-048_SeoulAsset048_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-049",
     "name": "서울시립 북서울미술관",
+    "filename": "PT-049_SeoulAsset049_v03",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "자료 기반 개별 수정",
+    "verdict": "meets",
+    "reason": "서로 다른 축의 두 전시 매스·녹지 경사면·옥상정원·사선 계단",
+    "reference": "https://www.archdaily.com/406753/buk-seoul-museum-of-art-samoo-architects-and-engineers"
   },
   {
     "priority": 3,
     "id": "PT-050",
     "name": "서울시립과학관",
+    "filename": "PT-050_SeoulAsset050_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-051",
     "name": "옛 화랑대역",
+    "filename": "PT-051_SeoulAsset051_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-052",
     "name": "흥인지문",
+    "filename": "PT-052_SeoulAsset052_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-053",
     "name": "구산동도서관마을",
+    "filename": "PT-053_SeoulAsset053_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-054",
     "name": "은평역사한옥박물관",
+    "filename": "PT-054_SeoulAsset054_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-055",
     "name": "은평구립도서관",
+    "filename": "PT-055_SeoulAsset055_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-056",
     "name": "진관사 대웅전",
+    "filename": "PT-056_SeoulAsset056_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-057",
     "name": "양천공원 책쉼터",
+    "filename": "PT-057_SeoulAsset057_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-058",
     "name": "양천중앙도서관",
+    "filename": "PT-058_SeoulAsset058_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-059",
     "name": "목동아이스링크",
+    "filename": "PT-059_SeoulAsset059_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-060",
     "name": "덕수궁 석조전",
+    "filename": "PT-060_SeoulAsset060_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-061",
     "name": "서울식물원 주제원 온실",
+    "filename": "PT-061_SeoulAsset061_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-062",
     "name": "겸재정선미술관",
+    "filename": "PT-062_SeoulAsset062_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-063",
     "name": "허준박물관",
+    "filename": "PT-063_SeoulAsset063_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-064",
     "name": "국립항공박물관",
+    "filename": "PT-064_SeoulAsset064_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-065",
     "name": "고척스카이돔",
+    "filename": "PT-065_SeoulAsset065_v03",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "자료 기반 개별 수정",
+    "verdict": "meets",
+    "reason": "높은 타원형 외벽 띠·낮고 넓은 완전돔·기둥과 유리 로비·분절된 진입 계단",
+    "reference": "https://www.guro.go.kr/www/contents.do?key=2973"
   },
   {
     "priority": 3,
     "id": "PT-066",
     "name": "구로기적의도서관",
+    "filename": "PT-066_SeoulAsset066_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-067",
     "name": "구로아트밸리 예술극장",
+    "filename": "PT-067_SeoulAsset067_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-068",
     "name": "국립현대미술관 서울",
+    "filename": "PT-068_SeoulAsset068_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-069",
     "name": "서울시립 서서울미술관",
+    "filename": "PT-069_SeoulAsset069_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-070",
     "name": "금천예술공장",
+    "filename": "PT-070_SeoulAsset070_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-071",
     "name": "금천구청·금나래아트홀",
+    "filename": "PT-071_SeoulAsset071_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-072",
     "name": "금천뮤지컬센터",
+    "filename": "PT-072_SeoulAsset072_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-073",
     "name": "국회의사당 본관",
+    "filename": "PT-073_SeoulAsset073_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-074",
     "name": "선유도공원 이야기관과 옛 정수장",
+    "filename": "PT-074_SeoulAsset074_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-075",
     "name": "문래예술공장",
+    "filename": "PT-075_SeoulAsset075_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-076",
     "name": "여의도 샛강다리",
+    "filename": "PT-076_SeoulAsset076_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-077",
     "name": "국립서울현충원 현충문",
+    "filename": "PT-077_SeoulAsset077_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-078",
     "name": "김영삼도서관",
+    "filename": "PT-078_SeoulAsset078_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-079",
     "name": "까망돌도서관",
+    "filename": "PT-079_SeoulAsset079_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-080",
     "name": "사육신역사관",
+    "filename": "PT-080_SeoulAsset080_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-081",
     "name": "서울시립 남서울미술관",
+    "filename": "PT-081_SeoulAsset081_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-082",
     "name": "서울대학교 미술관 MoA",
+    "filename": "PT-082_SeoulAsset082_v03",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "자료 기반 개별 수정",
+    "verdict": "meets",
+    "reason": "길고 낮은 캔틸레버·경사 하부·전면 상하 두 단의 W형 트러스·중앙 코어",
+    "reference": "https://www.oma.com/projects/seoul-national-university-museum-of-art"
   },
   {
     "priority": 3,
     "id": "PT-083",
     "name": "서울대학교 정문",
+    "filename": "PT-083_SeoulAsset083_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-084",
     "name": "관악아트홀",
+    "filename": "PT-084_SeoulAsset084_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-085",
     "name": "예술의전당 오페라하우스",
+    "filename": "PT-085_SeoulAsset085_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-086",
     "name": "국립국악원 예악당",
+    "filename": "PT-086_SeoulAsset086_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-087",
     "name": "국립중앙도서관 본관",
+    "filename": "PT-087_SeoulAsset087_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-088",
     "name": "매헌윤봉길의사기념관",
+    "filename": "PT-088_SeoulAsset088_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-089",
     "name": "선릉 정자각",
+    "filename": "PT-089_SeoulAsset089_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-090",
     "name": "못골한옥어린이도서관",
+    "filename": "PT-090_SeoulAsset090_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-091",
     "name": "도산안창호기념관",
+    "filename": "PT-091_SeoulAsset091_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-092",
     "name": "서울무역전시장(SETEC)",
+    "filename": "PT-092_SeoulAsset092_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-093",
     "name": "올림픽공원 평화의문",
+    "filename": "PT-093_SeoulAsset093_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-094",
     "name": "서울올림픽주경기장",
+    "filename": "PT-094_SeoulAsset094_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-095",
     "name": "한성백제박물관",
+    "filename": "PT-095_SeoulAsset095_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-096",
     "name": "송파책박물관",
+    "filename": "PT-096_SeoulAsset096_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-097",
     "name": "서울 암사동 유적 복원 움집",
+    "filename": "PT-097_SeoulAsset097_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-098",
     "name": "강동아트센터",
+    "filename": "PT-098_SeoulAsset098_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-099",
     "name": "서울도시건축전시관",
+    "filename": "PT-099_SeoulAsset099_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-100",
     "name": "63빌딩·퐁피두센터 한화",
+    "filename": "PT-100_SeoulAsset100_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-101",
     "name": "삼일빌딩",
+    "filename": "PT-101_SeoulAsset101_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-102",
     "name": "종로타워",
+    "filename": "PT-102_SeoulAsset102_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "참고 자료는 있으나 이 버전의 실루엣·배치·입면 대조가 남아 있습니다."
   },
   {
     "priority": 3,
     "id": "PT-103",
     "name": "교보생명 광화문사옥",
+    "filename": "PT-103_SeoulAsset103_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-104",
     "name": "SK서린빌딩",
+    "filename": "PT-104_SeoulAsset104_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-105",
     "name": "서울파이낸스센터",
+    "filename": "PT-105_SeoulAsset105_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-106",
     "name": "포스코센터",
+    "filename": "PT-106_SeoulAsset106_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-107",
     "name": "트레이드타워",
+    "filename": "PT-107_SeoulAsset107_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-108",
     "name": "강남 교보타워",
+    "filename": "PT-108_SeoulAsset108_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "참고 자료는 있으나 이 버전의 실루엣·배치·입면 대조가 남아 있습니다."
   },
   {
     "priority": 3,
     "id": "PT-109",
     "name": "GT타워",
+    "filename": "PT-109_SeoulAsset109_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "참고 자료는 있으나 이 버전의 실루엣·배치·입면 대조가 남아 있습니다."
   },
   {
     "priority": 3,
     "id": "PT-110",
     "name": "아모레퍼시픽 본사",
+    "filename": "PT-110_SeoulAsset110_v02",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "자료 기반 개별 수정",
+    "verdict": "meets",
+    "reason": "정방형 타워·중앙 중정·서로 다른 높이의 세 개 개구부·촘촘한 수직 핀",
+    "reference": "https://davidchipperfield.com/projects/amorepacific-headquarters"
   },
   {
     "priority": 3,
     "id": "PT-111",
     "name": "여의도 IFC 서울",
+    "filename": "PT-111_SeoulAsset111_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-112",
     "name": "경복궁 근정전",
+    "filename": "PT-112_SeoulAsset112_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-113",
     "name": "경복궁 향원정과 취향교",
+    "filename": "PT-113_SeoulAsset113_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-114",
     "name": "창덕궁 돈화문",
+    "filename": "PT-114_SeoulAsset114_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-115",
     "name": "창덕궁 부용정과 부용지",
+    "filename": "PT-115_SeoulAsset115_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-116",
     "name": "창덕궁 낙선재",
+    "filename": "PT-116_SeoulAsset116_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-117",
     "name": "창경궁 명정전",
+    "filename": "PT-117_SeoulAsset117_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-118",
     "name": "창경궁 대온실",
+    "filename": "PT-118_SeoulAsset118_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-119",
     "name": "덕수궁 중화전",
+    "filename": "PT-119_SeoulAsset119_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-120",
     "name": "덕수궁 정관헌",
+    "filename": "PT-120_SeoulAsset120_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-121",
     "name": "경희궁 숭정전",
+    "filename": "PT-121_SeoulAsset121_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-122",
     "name": "숙정문과 한양도성",
+    "filename": "PT-122_SeoulAsset122_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-123",
     "name": "보신각",
+    "filename": "PT-123_SeoulAsset123_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-124",
     "name": "성균관 명륜당",
+    "filename": "PT-124_SeoulAsset124_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
-    "priority": 3,
+    "priority": 1,
     "id": "PT-125",
-    "name": "한국은행 화폐박물관 본관",
+    "name": "한국은행 화폐박물관 · 옛 본관",
+    "filename": "PT-125_BokMuseum_v02",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "실물 대조 개별 제작",
+    "verdict": "meets",
+    "reason": "낮고 긴 두 날개에 솟은 모서리 지붕과 중앙 현관의 열주 사이로 출입 참이 이어진다."
   },
   {
     "priority": 3,
     "id": "PT-126",
     "name": "서울중앙우체국 포스트타워",
+    "filename": "PT-126_SeoulAsset126_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-127",
     "name": "서울특별시의회 본관·옛 부민관",
+    "filename": "PT-127_SeoulAsset127_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-128",
     "name": "서울시립미술관 서소문본관·옛 대법원 청사 전면",
+    "filename": "PT-128_SeoulAsset128_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-129",
     "name": "국립현대미술관 덕수궁관·석조전 서관",
+    "filename": "PT-129_SeoulAsset129_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-130",
     "name": "덕수궁 중명전",
+    "filename": "PT-130_SeoulAsset130_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-131",
     "name": "옛 러시아공사관 탑",
+    "filename": "PT-131_SeoulAsset131_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-132",
     "name": "환구단 황궁우",
+    "filename": "PT-132_SeoulAsset132_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-133",
     "name": "정동제일교회 벧엘예배당",
+    "filename": "PT-133_SeoulAsset133_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-134",
     "name": "대한성공회 서울주교좌성당",
+    "filename": "PT-134_SeoulAsset134_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-135",
     "name": "명동대성당",
+    "filename": "PT-135_SeoulAsset135_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-136",
     "name": "구세군 중앙회관",
+    "filename": "PT-136_SeoulAsset136_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-137",
     "name": "배재학당역사박물관·옛 동관",
+    "filename": "PT-137_SeoulAsset137_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-138",
     "name": "이화박물관·이화학당 심슨기념관",
+    "filename": "PT-138_SeoulAsset138_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-139",
     "name": "서울공예박물관·옛 풍문여고 교사군",
+    "filename": "PT-139_SeoulAsset139_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-140",
     "name": "서울교육박물관·옛 경기고 교사",
+    "filename": "PT-140_SeoulAsset140_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-141",
     "name": "경교장",
+    "filename": "PT-141_SeoulAsset141_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-142",
     "name": "공간사옥·아라리오뮤지엄 인 스페이스",
+    "filename": "PT-142_SeoulAsset142_v03",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "자료 기반 개별 수정",
+    "verdict": "meets",
+    "reason": "엇갈린 긴 벽돌 구관·별도 유리 신관·연결부·낮은 한옥과 사이 마당",
+    "reference": "https://vmspace.com/eng/report/report_view.html?base_seq=MTMxOQ%3D%3D"
   },
   {
     "priority": 3,
     "id": "PT-143",
     "name": "아르코미술관",
+    "filename": "PT-143_SeoulAsset143_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-144",
     "name": "아르코예술극장",
+    "filename": "PT-144_SeoulAsset144_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-145",
     "name": "경동교회",
+    "filename": "PT-145_SeoulAsset145_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "참고 자료는 있으나 이 버전의 실루엣·배치·입면 대조가 남아 있습니다."
   },
   {
     "priority": 3,
     "id": "PT-146",
     "name": "불광동성당",
+    "filename": "PT-146_SeoulAsset146_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-147",
     "name": "절두산순교성지 성당·박물관",
+    "filename": "PT-147_SeoulAsset147_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-148",
     "name": "양재동성당",
+    "filename": "PT-148_SeoulAsset148_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-149",
     "name": "웰콤시티",
+    "filename": "PT-149_SeoulAsset149_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "참고 자료는 있으나 이 버전의 실루엣·배치·입면 대조가 남아 있습니다."
   },
   {
     "priority": 3,
     "id": "PT-150",
     "name": "쌈지길",
+    "filename": "PT-150_SeoulAsset150_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-151",
     "name": "서울대학교 관정도서관",
+    "filename": "PT-151_SeoulAsset151_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-152",
     "name": "리움미술관",
+    "filename": "PT-152_SeoulAsset152_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "참고 자료는 있으나 이 버전의 실루엣·배치·입면 대조가 남아 있습니다."
   },
   {
     "priority": 3,
     "id": "PT-153",
     "name": "송은",
+    "filename": "PT-153_SeoulAsset153_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "참고 자료는 있으나 이 버전의 실루엣·배치·입면 대조가 남아 있습니다."
   },
   {
     "priority": 3,
     "id": "PT-154",
     "name": "국제갤러리 K3",
+    "filename": "PT-154_SeoulAsset154_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "참고 자료는 있으나 이 버전의 실루엣·배치·입면 대조가 남아 있습니다."
   },
   {
     "priority": 3,
     "id": "PT-155",
     "name": "부띠크모나코",
+    "filename": "PT-155_SeoulAsset155_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "참고 자료는 있으나 이 버전의 실루엣·배치·입면 대조가 남아 있습니다."
   },
   {
     "priority": 3,
     "id": "PT-156",
     "name": "어반하이브",
+    "filename": "PT-156_SeoulAsset156_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "참고 자료는 있으나 이 버전의 실루엣·배치·입면 대조가 남아 있습니다."
   },
   {
     "priority": 3,
     "id": "PT-157",
     "name": "청담 하우스 오브 디올",
+    "filename": "PT-157_SeoulAsset157_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-158",
     "name": "성수연방",
+    "filename": "PT-158_SeoulAsset158_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-159",
     "name": "현대카드 디자인 라이브러리",
+    "filename": "PT-159_SeoulAsset159_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-160",
     "name": "국립민속박물관 경복궁 본관",
+    "filename": "PT-160_SeoulAsset160_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-161",
     "name": "대한민국역사박물관",
+    "filename": "PT-161_SeoulAsset161_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-162",
     "name": "서울역사박물관",
+    "filename": "PT-162_SeoulAsset162_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-163",
     "name": "서울시립 미술아카이브 모음동",
+    "filename": "PT-163_SeoulAsset163_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
-    "priority": 3,
+    "priority": 1,
     "id": "PT-164",
     "name": "국회도서관 본관",
+    "filename": "PT-164_AssemblyLibrary_v02",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "실물 대조 개별 제작",
+    "verdict": "meets",
+    "reason": "앞쪽 계단은 열주와 같은 참에서 끝나고 중앙에는 상부에서 보이는 사각 개구가 남는다."
   },
   {
     "priority": 3,
     "id": "PT-165",
     "name": "예술의전당 음악당",
+    "filename": "PT-165_SeoulAsset165_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
-    "priority": 3,
+    "priority": 1,
     "id": "PT-166",
     "name": "국립극장 해오름극장",
+    "filename": "PT-166_Haeoreum_v02",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "실물 대조 개별 제작",
+    "verdict": "meets",
+    "reason": "광장에서 바로 들어가는 출입층과 열주 뒤 유리 회랑, 뒤쪽에 솟은 무대 상자"
   },
   {
-    "priority": 3,
+    "priority": 1,
     "id": "PT-167",
     "name": "명동예술극장",
+    "filename": "PT-167_MyeongdongTheatre_v02",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "실물 대조 개별 제작",
+    "verdict": "meets",
+    "reason": "둥근 전면의 긴 창과 출입층 지붕 뒤로 더 높은 공연장 박스가 솟는다."
   },
   {
     "priority": 3,
     "id": "PT-168",
     "name": "국립정동극장 세실",
+    "filename": "PT-168_SeoulAsset168_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-169",
     "name": "LG아트센터 서울",
+    "filename": "PT-169_SeoulAsset169_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-170",
     "name": "노들섬 라이브하우스 일대",
+    "filename": "PT-170_SeoulAsset170_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
-    "priority": 3,
+    "priority": 1,
     "id": "PT-171",
-    "name": "KBS 본관",
+    "name": "KBS 여의도 본관",
+    "filename": "PT-171_KbsMain_v02",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "실물 대조 개별 제작",
+    "verdict": "meets",
+    "reason": "넓은 지붕판 하부에 서 있는 전면 기둥 사이로 계단참과 유리문이 보인다."
   },
   {
     "priority": 3,
     "id": "PT-172",
     "name": "상암 MBC 신사옥",
+    "filename": "PT-172_SeoulAsset172_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-173",
     "name": "장충체육관",
+    "filename": "PT-173_SeoulAsset173_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-174",
     "name": "잠실야구장",
+    "filename": "PT-174_SeoulAsset174_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-175",
     "name": "올림픽공원 체조경기장(KSPO DOME)",
+    "filename": "PT-175_SeoulAsset175_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-176",
     "name": "올림픽공원 수영경기장",
+    "filename": "PT-176_SeoulAsset176_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-177",
     "name": "올림픽공원 벨로드롬",
+    "filename": "PT-177_SeoulAsset177_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-178",
     "name": "세운상가 본동",
+    "filename": "PT-178_SeoulAsset178_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-179",
     "name": "낙원상가",
+    "filename": "PT-179_SeoulAsset179_v03",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "자료 기반 개별 수정",
+    "verdict": "meets",
+    "reason": "긴 도로 위 필로티 상가·중정형 ㄷ자 아파트·분리된 전면 극장·옥상 테라스",
+    "reference": "https://futureheritage.seoul.go.kr/futureHeritageMeet/futureHeritage/view.do?htNo=464"
   },
   {
     "priority": 3,
     "id": "PT-180",
     "name": "대림상가와 공중 보행층",
+    "filename": "PT-180_SeoulAsset180_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-181",
     "name": "동대문 평화시장",
+    "filename": "PT-181_SeoulAsset181_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-182",
     "name": "광장시장",
+    "filename": "PT-182_SeoulAsset182_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-183",
     "name": "통인시장",
+    "filename": "PT-183_SeoulAsset183_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-184",
     "name": "가락시장 가락몰",
+    "filename": "PT-184_SeoulAsset184_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-185",
     "name": "노량진수산시장 현대화시장",
+    "filename": "PT-185_SeoulAsset185_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-186",
     "name": "마포농수산물시장",
+    "filename": "PT-186_SeoulAsset186_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-187",
     "name": "신세계백화점 본점 본관",
+    "filename": "PT-187_SeoulAsset187_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-188",
     "name": "롯데백화점 본점",
+    "filename": "PT-188_SeoulAsset188_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-189",
     "name": "갤러리아백화점 명품관 WEST",
+    "filename": "PT-189_SeoulAsset189_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-190",
     "name": "코엑스 별마당도서관",
+    "filename": "PT-190_SeoulAsset190_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-191",
     "name": "롯데월드 어드벤처 실내 공간",
+    "filename": "PT-191_SeoulAsset191_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-192",
     "name": "웨스틴 조선 서울 본관",
+    "filename": "PT-192_SeoulAsset192_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-193",
     "name": "서울신라호텔 영빈관",
+    "filename": "PT-193_SeoulAsset193_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-194",
     "name": "그랜드 하얏트 서울",
+    "filename": "PT-194_SeoulAsset194_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-195",
     "name": "워커힐 더글라스 하우스",
+    "filename": "PT-195_SeoulAsset195_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-196",
     "name": "영등포 타임스퀘어 옛 경성방직 사무동",
+    "filename": "PT-196_SeoulAsset196_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-197",
     "name": "문화비축기지 T2 야외무대",
+    "filename": "PT-197_SeoulAsset197_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-198",
     "name": "서울함공원 서울함",
+    "filename": "PT-198_SeoulAsset198_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-199",
     "name": "서울에너지드림센터",
+    "filename": "PT-199_SeoulAsset199_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-200",
     "name": "마포자원회수시설",
+    "filename": "PT-200_SeoulAsset200_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-201",
     "name": "서울화력발전소·당인리발전소",
+    "filename": "PT-201_SeoulAsset201_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-202",
     "name": "성수동 대림창고",
+    "filename": "PT-202_SeoulAsset202_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-203",
     "name": "문화비축기지 T1 파빌리온",
+    "filename": "PT-203_SeoulAsset203_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-204",
     "name": "신촌역 옛 역사",
+    "filename": "PT-204_SeoulAsset204_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-205",
     "name": "서울로7017",
+    "filename": "PT-205_SeoulAsset205_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-206",
     "name": "서울책보고 옛 창고동",
+    "filename": "PT-206_SeoulAsset206_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-207",
     "name": "삼청각 일화당",
+    "filename": "PT-207_SeoulAsset207_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-208",
     "name": "문화비축기지 T4 복합문화공간",
+    "filename": "PT-208_SeoulAsset208_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-209",
     "name": "북촌 백인제가옥",
+    "filename": "PT-209_SeoulAsset209_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-210",
     "name": "북촌문화센터 한옥",
+    "filename": "PT-210_SeoulAsset210_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-211",
     "name": "성북동 수연산방",
+    "filename": "PT-211_SeoulAsset211_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-212",
     "name": "성북동 최순우 옛집",
+    "filename": "PT-212_SeoulAsset212_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-213",
     "name": "윤동주문학관·옛 수도가압장",
+    "filename": "PT-213_SeoulAsset213_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-214",
     "name": "딜쿠샤",
+    "filename": "PT-214_SeoulAsset214_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-215",
     "name": "홍난파 가옥",
+    "filename": "PT-215_SeoulAsset215_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-216",
     "name": "이화장",
+    "filename": "PT-216_SeoulAsset216_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-217",
     "name": "운현궁 노락당·이로당",
+    "filename": "PT-217_SeoulAsset217_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-218",
     "name": "연세대학교 언더우드관",
+    "filename": "PT-218_SeoulAsset218_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-219",
     "name": "고려대학교 본관",
+    "filename": "PT-219_SeoulAsset219_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-220",
     "name": "이화여자대학교 본관·파이퍼홀",
+    "filename": "PT-220_SeoulAsset220_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-221",
     "name": "경희대학교 평화의전당",
+    "filename": "PT-221_SeoulAsset221_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-222",
     "name": "정릉 교수단지 대표 주택군",
+    "filename": "PT-222_SeoulAsset222_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-223",
     "name": "압구정 현대아파트 대표 주동",
+    "filename": "PT-223_SeoulAsset223_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-224",
     "name": "대치동 은마아파트 대표 주동",
+    "filename": "PT-224_SeoulAsset224_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-225",
     "name": "여의도 시범아파트 대표 주동",
+    "filename": "PT-225_SeoulAsset225_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-226",
     "name": "타워팰리스 대표 주거동",
+    "filename": "PT-226_SeoulAsset226_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-227",
     "name": "한강대교와 노들섬 접속부",
+    "filename": "PT-227_SeoulAsset227_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-228",
     "name": "한강철교",
+    "filename": "PT-228_SeoulAsset228_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-229",
     "name": "반포대교·잠수교",
+    "filename": "PT-229_SeoulAsset229_v03",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "자료 기반 개별 수정",
+    "verdict": "check",
+    "reason": "참고 자료는 있으나 이 버전의 실루엣·배치·입면 대조가 남아 있습니다."
   },
   {
     "priority": 3,
     "id": "PT-230",
     "name": "성수대교",
+    "filename": "PT-230_SeoulAsset230_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-231",
     "name": "동작대교",
+    "filename": "PT-231_SeoulAsset231_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-232",
     "name": "월드컵대교",
+    "filename": "PT-232_SeoulAsset232_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-233",
     "name": "방화대교",
+    "filename": "PT-233_SeoulAsset233_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-234",
     "name": "양화대교와 선유도 접속부",
+    "filename": "PT-234_SeoulAsset234_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-235",
     "name": "선유교",
+    "filename": "PT-235_SeoulAsset235_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-236",
     "name": "어린이대공원 꿈마루",
+    "filename": "PT-236_SeoulAsset236_v03",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "자료 기반 개별 수정",
+    "verdict": "meets",
+    "reason": "외부로 드러난 네 기둥·슬래브 밖까지 돌출된 보·노출 장선·깊게 후퇴한 실내",
+    "reference": "https://spaceexperience.kr/project/dreammaru-seoul-children-s-grand-park/"
   },
   {
     "priority": 3,
     "id": "PT-237",
     "name": "서울어린이대공원 팔각당",
+    "filename": "PT-237_SeoulAsset237_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-238",
     "name": "서울숲 보행가교",
+    "filename": "PT-238_SeoulAsset238_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-239",
     "name": "봉은사 미륵대불과 대웅전 일대",
+    "filename": "PT-239_SeoulAsset239_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "확장 매스 시안",
+    "verdict": "check",
+    "reason": "1차 매스의 배치와 입면을 참고 자료와 대조해야 합니다."
   },
   {
     "priority": 3,
     "id": "PT-240",
     "name": "인왕산 초소책방",
+    "filename": "PT-240_SeoulAsset240_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-241",
     "name": "한내 지혜의 숲",
+    "filename": "PT-241_SeoulAsset241_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-242",
     "name": "오디움(AUDEUM) 사운드뮤지엄",
+    "filename": "PT-242_SeoulAsset242_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 3,
     "id": "PT-243",
     "name": "서울고속버스터미널 경부·영동선 본관",
+    "filename": "PT-243_SeoulAsset243_v01",
     "category": "개별 검토 대상",
-    "matches": []
+    "matches": [],
+    "stage": "초기 복셀 시안",
+    "verdict": "check",
+    "reason": "현재 버전의 실루엣·배치·입면에 대한 대조 기록이 필요합니다."
   },
   {
     "priority": 4,
     "id": "PT-247",
     "name": "경리계단길(2024 서울건축상)",
+    "filename": "PT-247_SeoulAsset247_v01",
     "category": "사진 대조 기록 있음",
-    "matches": []
+    "matches": [],
+    "stage": "사진·로드뷰 대조",
+    "verdict": "meets",
+    "reason": "적갈색 계단형 외벽과 골목으로 열린 외부 계단, 백색 하부 벽",
+    "reference": "https://masilwide.com/seoul-award-gyeongni-stair-street-250327/"
   },
   {
     "priority": 4,
     "id": "PT-259",
     "name": "마장국민체육센터",
+    "filename": "PT-259_SeoulAsset259_v01",
     "category": "사진 대조 기록 있음",
-    "matches": []
+    "matches": [],
+    "stage": "사진·로드뷰 대조",
+    "verdict": "meets",
+    "reason": "세로 창띠의 낮은 가로동, 어두운 돌출판과 배면의 둥근 지붕",
+    "reference": "https://sd.go.kr/main/contents.do?key=1450"
   },
   {
     "priority": 4,
     "id": "PT-276",
     "name": "광진구민체육센터",
+    "filename": "PT-276_SeoulAsset276_v01",
     "category": "사진 대조 기록 있음",
-    "matches": []
+    "matches": [],
+    "stage": "사진·로드뷰 대조",
+    "verdict": "meets",
+    "reason": "은색 상부 체육관과 하부 유리 띠 사이의 깊은 수평 틈, 비스듬한 돌출부",
+    "reference": "https://www.gwangjin.or.kr/down/continue_2021.pdf#page=6"
   },
   {
     "priority": 4,
     "id": "PT-278",
     "name": "롯데백화점 건대스타시티점 건물",
+    "filename": "PT-278_SeoulAsset278_v01",
     "category": "사진 대조 기록 있음",
-    "matches": []
+    "matches": [],
+    "stage": "사진·로드뷰 대조",
+    "verdict": "meets",
+    "reason": "북측 유리 아트리움, 저층의 경사진 개구부와 측면 루버",
+    "reference": "https://gd.kidp.or.kr/product/product_view.asp?idx=10661&page=9&pg=02&schYear=2009"
   },
   {
     "priority": 4,
     "id": "PT-284",
     "name": "경희대학교 본관",
+    "filename": "PT-284_SeoulAsset284_v01",
     "category": "사진 대조 기록 있음",
-    "matches": []
+    "matches": [],
+    "stage": "사진·로드뷰 대조",
+    "verdict": "meets",
+    "reason": "세 박공 열주부와 중앙의 넓은 석조 계단",
+    "reference": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaAsno=0007410000000&ccbaCpno=4411107410000"
   },
   {
     "priority": 4,
     "id": "PT-285",
     "name": "답십리영화미디어아트센터",
+    "filename": "PT-285_SeoulAsset285_v01",
     "category": "사진 대조 기록 있음",
-    "matches": []
+    "matches": [],
+    "stage": "사진·로드뷰 대조",
+    "verdict": "meets",
+    "reason": "짙은 벽돌 기단 위 베이지색 날개, 중앙 격자창과 얇은 돌출 지붕",
+    "reference": "https://mediahub.seoul.go.kr/archives/2017583"
   },
   {
     "priority": 4,
     "id": "PT-299",
     "name": "망우역사문화공원 중랑망우공간",
+    "filename": "PT-299_SeoulAsset299_v01",
     "category": "사진 대조 기록 있음",
-    "matches": []
+    "matches": [],
+    "stage": "사진·로드뷰 대조",
+    "verdict": "meets",
+    "reason": "능선을 따라 이어지는 120m 저층 매스와 회랑, 상부 유리 전시동과 외부 계단",
+    "reference": "https://gonggam.korea.kr/newsContentView.es?mid=a10212000000&news_id=a7d23e67-4adc-402e-ac86-39dd5aa21311&section_id=NCCD_PUBLISH"
   },
   {
     "priority": 4,
     "id": "PT-329",
     "name": "봉황각",
+    "filename": "PT-329_SeoulAsset329_v01",
     "category": "사진 대조 기록 있음",
-    "matches": []
+    "matches": [],
+    "stage": "사진·로드뷰 대조",
+    "verdict": "meets",
+    "reason": "정면 목제 분합문, 측면 돌기둥 위 마루와 뒤로 꺾이는 지붕선",
+    "reference": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=2111100020000"
   },
   {
     "priority": 4,
     "id": "PT-342",
     "name": "화계사 대웅전",
+    "filename": "PT-342_SeoulAsset342_v01",
     "category": "사진 대조 기록 있음",
-    "matches": []
+    "matches": [],
+    "stage": "사진·로드뷰 대조",
+    "verdict": "meets",
+    "reason": "석단에 놓인 세 칸의 청록 창호, 단청 공포와 검은 현판, 팔작지붕",
+    "reference": "https://www.gbculture.or.kr/main/main.php?categoryid=04&groupid=00&menuid=05"
   },
   {
     "priority": 4,
     "id": "PT-345",
     "name": "간송옛집",
+    "filename": "PT-345_SeoulAsset345_v01",
     "category": "사진 대조 기록 있음",
-    "matches": []
+    "matches": [],
+    "stage": "사진·로드뷰 대조",
+    "verdict": "meets",
+    "reason": "ㄱ자 본채, 돌기둥 위에 돌출된 누마루와 들린 기와 처마",
+    "reference": "https://tour.dobong.go.kr/Contents.asp?code=10005900"
   },
   {
     "priority": 4,
     "id": "PT-369",
     "name": "담연재(2020 서울건축상)",
+    "filename": "PT-369_SeoulAsset369_v01",
     "category": "사진 대조 기록 있음",
-    "matches": []
+    "matches": [],
+    "stage": "사진·로드뷰 대조",
+    "verdict": "meets",
+    "reason": "좁고 높은 밝은 벽돌벽, 세로로 놓인 작은 창과 측면의 층별 테라스",
+    "reference": "https://www.aurum.re.kr/Bits/BuildingDoc.aspx?mm=4&num=9307&ss=1"
   },
   {
     "priority": 4,
     "id": "PT-371",
     "name": "롯데백화점 노원점",
+    "filename": "PT-371_SeoulAsset371_v01",
     "category": "사진 대조 기록 있음",
-    "matches": []
+    "matches": [],
+    "stage": "사진·로드뷰 대조",
+    "verdict": "meets",
+    "reason": "밝은 양 날개를 연결하는 볼록한 중앙 커튼월과 촘촘한 수평 프레임",
+    "reference": "https://www.srtimes.kr/news/articleView.html?idxno=209057"
   },
   {
     "priority": 4,
     "id": "PT-390",
     "name": "이화여자대학교 대강당",
+    "filename": "PT-390_SeoulAsset390_v01",
     "category": "사진 대조 기록 있음",
-    "matches": []
+    "matches": [],
+    "stage": "사진·로드뷰 대조",
+    "verdict": "meets",
+    "reason": "중앙 석조 박공과 긴 세로창, 낮은 양쪽 날개",
+    "reference": "https://futureheritage.seoul.go.kr/futureHeritageMeet/futureHeritage/view.do?htNo=384"
   },
   {
     "priority": 4,
     "id": "PT-420",
     "name": "현대백화점 목동점",
+    "filename": "PT-420_SeoulAsset420_v01",
     "category": "사진 대조 기록 있음",
-    "matches": []
+    "matches": [],
+    "stage": "사진·로드뷰 대조",
+    "verdict": "meets",
+    "reason": "절각 모서리의 박공 현관, 아치형 벽감과 수평 띠창",
+    "reference": "https://www.ehyundai.com/newPortal/DP/DP000000_V.do?branchCd=B00142000"
   },
   {
     "priority": 4,
     "id": "PT-424",
     "name": "마곡 코오롱 One&Only타워",
+    "filename": "PT-424_SeoulAsset424_v01",
     "category": "사진 대조 기록 있음",
-    "matches": []
+    "matches": [],
+    "stage": "사진·로드뷰 대조",
+    "verdict": "meets",
+    "reason": "연구동 사이의 틈, 연결 아트리움과 직조형 차양",
+    "reference": "https://www.haeahn.com/en/project/detail.do?prjctSeq=1431"
   },
   {
     "priority": 4,
     "id": "PT-448",
     "name": "고척 아이파크몰 건물",
+    "filename": "PT-448_SeoulAsset448_v01",
     "category": "사진 대조 기록 있음",
-    "matches": []
+    "matches": [],
+    "stage": "사진·로드뷰 대조",
+    "verdict": "meets",
+    "reason": "2층 판매동의 긴 수직 핀과 후퇴한 출입구, 높이가 엇갈린 개구부",
+    "reference": "https://www.mk.co.kr/news/business/10575218"
   },
   {
     "priority": 4,
     "id": "PT-462",
     "name": "현대시티아울렛 가산점 건물",
+    "filename": "PT-462_SeoulAsset462_v01",
     "category": "사진 대조 기록 있음",
-    "matches": []
+    "matches": [],
+    "stage": "사진·로드뷰 대조",
+    "verdict": "meets",
+    "reason": "저층 판매동의 적갈색 세로 패널·밝은 요철 외피, 뒤로 물러난 유리 매스",
+    "reference": "https://www.ehyundai.com/newPortal/outlet/DP/DP000000_V.do?branchCd=B00171000"
   },
   {
-    "priority": 4,
+    "priority": 1,
     "id": "PT-504",
-    "name": "세빛섬 가빛섬",
-    "category": "사진 대조 기록 있음",
-    "matches": []
+    "name": "세빛섬 · 가빛섬·채빛섬·솔빛섬",
+    "filename": "PT-504_SomeSevit_v02",
+    "category": "개별 검토 대상",
+    "matches": [],
+    "stage": "실물 대조 개별 제작",
+    "verdict": "meets",
+    "reason": "크기와 외곽이 다른 세 개의 부유 모형과 물 위로 바짝 붙는 연결 보행교가 상부에서도 끊기지 않는다.",
+    "reference": "https://www.somesevit.co.kr/kr/business/gavit/introduce.do"
   },
   {
     "priority": 4,
     "id": "PT-512",
     "name": "신세계백화점 강남점",
+    "filename": "PT-512_SeoulAsset512_v01",
     "category": "사진 대조 기록 있음",
-    "matches": []
+    "matches": [],
+    "stage": "사진·로드뷰 대조",
+    "verdict": "meets",
+    "reason": "높이가 다른 분홍 석재 매스, 그 사이 돌출 유리면과 측면 아치 캐노피",
+    "reference": "https://www.hankyung.com/amp/202312200565i"
   },
   {
     "priority": 4,
     "id": "PT-520",
     "name": "소마미술관 제1관",
+    "filename": "PT-520_SeoulAsset520_v01",
     "category": "사진 대조 기록 있음",
-    "matches": []
+    "matches": [],
+    "stage": "사진·로드뷰 대조",
+    "verdict": "meets",
+    "reason": "수면 위로 내민 금속 전시동과 콘크리트 받침, 낮은 유리 연결통로와 중정",
+    "reference": "https://soma.kspo.or.kr/ucms/contents/600016"
   },
   {
     "priority": 4,
     "id": "PT-534",
     "name": "암사동 주택 – 박스를 쌓고 벽으로 감싸기(2026 서울건축상)",
+    "filename": "PT-534_SeoulAsset534_v01",
     "category": "사진 대조 기록 있음",
-    "matches": []
+    "matches": [],
+    "stage": "사진·로드뷰 대조",
+    "verdict": "meets",
+    "reason": "떨어져 선 두 노출콘크리트 벽, 어긋난 개구부와 안쪽 목재 박스",
+    "reference": "https://myarchive.kr/stack-and-wrap/"
   },
   {
     "priority": 4,
     "id": "PT-539",
     "name": "현대백화점 천호점",
+    "filename": "PT-539_SeoulAsset539_v01",
     "category": "사진 대조 기록 있음",
-    "matches": []
+    "matches": [],
+    "stage": "사진·로드뷰 대조",
+    "verdict": "meets",
+    "reason": "양쪽 청색 원통형 유리 입면과 중앙 광고면, 상부 루버",
+    "reference": "https://www.ehyundai.com/newPortal/DP/DP000000_V.do?branchCd=B00126000"
+  },
+  {
+    "id": "PT-543",
+    "name": "젠틀몬스터 사옥 · 하우스 노웨어 서울",
+    "filename": "PT-543_HausNowhere_v02",
+    "priority": 1,
+    "category": "개별 검토 대상",
+    "matches": [],
+    "stage": "실물 대조 개별 제작",
+    "verdict": "meets",
+    "reason": "옥상 사선에서 네 끝과 네 후퇴 모서리가 보이고 중층 보의 자유단 사이로 유리가 드러난다."
+  },
+  {
+    "id": "PT-544",
+    "name": "디올 성수",
+    "filename": "PT-544_DiorSeongsu_v01",
+    "priority": 1,
+    "category": "개별 검토 대상",
+    "matches": [],
+    "stage": "실물 대조 개별 제작",
+    "verdict": "meets",
+    "reason": "정원을 따라 꺾이는 금속 메시 창열과 그 뒤의 낮은 유리 부티크"
+  },
+  {
+    "id": "PT-545",
+    "name": "크래프톤 성수 신사옥 · 설계안",
+    "filename": "PT-545_KraftonSeongsu_v02",
+    "priority": 1,
+    "category": "개별 검토 대상",
+    "matches": [],
+    "stage": "실물 대조 개별 제작",
+    "verdict": "meets",
+    "reason": "중앙의 뚫린 사각 상판과 원형 저층 외곽이 서로 다른 평면을 이루며 노출 코어가 테라스 깊이까지 이어진다."
+  },
+  {
+    "id": "PT-546",
+    "name": "JKND 성수 사옥",
+    "filename": "PT-546_JKND_v02",
+    "priority": 1,
+    "category": "개별 검토 대상",
+    "matches": [],
+    "stage": "실물 대조 개별 제작",
+    "verdict": "meets",
+    "reason": "가는 장축 양끝 샤프트와 중앙 서비스부가 분리되며 옥상 프레임 사이로 두 정원이 보인다. 기준층 중앙 두 계단은 각각 반대 방향으로 오르고 층마다 바닥에 닿는다."
+  },
+  {
+    "id": "PT-547",
+    "name": "더블유미션 사옥",
+    "filename": "PT-547_WMission_v01",
+    "priority": 1,
+    "category": "개별 검토 대상",
+    "matches": [],
+    "stage": "실물 대조 개별 제작",
+    "verdict": "meets",
+    "reason": "지붕으로 갈수록 깊어지는 서측 벽돌 주름, 단변의 불규칙한 창과 동측의 열린 정원"
+  },
+  {
+    "id": "PT-548",
+    "name": "클리오 사옥",
+    "filename": "PT-548_Clio_v02",
+    "priority": 1,
+    "category": "개별 검토 대상",
+    "matches": [],
+    "stage": "실물 대조 개별 제작",
+    "verdict": "meets",
+    "reason": "층군 안에서 세 개 데크의 끝선과 창면이 층마다 4칸씩 후퇴한다. 열린 쪽에서 노출된 단이 사선으로 이어지고 흰 측벽의 방향은 층군마다 교대한다."
+  },
+  {
+    "id": "PT-550",
+    "name": "삼성동 하나은행 · PLACE1",
+    "filename": "PT-550_PlaceOne_v01",
+    "priority": 1,
+    "category": "개별 검토 대상",
+    "matches": [],
+    "stage": "실물 대조 개별 제작",
+    "verdict": "meets",
+    "reason": "후면과 양 끝에 개별 구멍이 남는 흰 스크린이 반복되고 중앙 가로면은 발코니의 수평 띠를 드러낸다."
+  },
+  {
+    "id": "PT-551",
+    "name": "더한섬하우스 서울",
+    "filename": "PT-551_HandsomeHaus_v01",
+    "priority": 1,
+    "category": "개별 검토 대상",
+    "matches": [],
+    "stage": "실물 대조 개별 제작",
+    "verdict": "meets",
+    "reason": "낮은 유리층 위의 흰 덩어리들이 층마다 다른 길이로 돌출하며 모서리에서 방향을 바꾼다."
+  },
+  {
+    "id": "PT-552",
+    "name": "서울영화센터 · 서울시네마테크",
+    "filename": "PT-552_SeoulFilmCenter_v01",
+    "priority": 1,
+    "category": "개별 검토 대상",
+    "matches": [],
+    "stage": "실물 대조 개별 제작",
+    "verdict": "meets",
+    "reason": "경사진 흰 띠 사이에 유리층이 보이며 낮은 붉은 진입층 위로 돌출된 부분이 확인된다."
+  },
+  {
+    "id": "PT-554",
+    "name": "원불교 원남교당",
+    "filename": "PT-554_Wonnam_v01",
+    "priority": 1,
+    "category": "개별 검토 대상",
+    "matches": [],
+    "stage": "실물 대조 개별 제작",
+    "verdict": "meets",
+    "reason": "기와 한옥과 마주한 유리 곡면이 작은 마당을 사이에 두고 높은 흰 측벽과 만난다."
+  },
+  {
+    "id": "PT-556",
+    "name": "뚝섬자벌레",
+    "filename": "PT-556_Jabeolle_v01",
+    "priority": 1,
+    "category": "개별 검토 대상",
+    "matches": [],
+    "stage": "실물 대조 개별 제작",
+    "verdict": "meets",
+    "reason": "상부에서 긴 몸체가 두 번 휘며 옆면 창과 갈라지는 하부 지지대가 공원 바닥 위에 선다."
+  },
+  {
+    "id": "PT-559",
+    "name": "국회소통관",
+    "filename": "PT-559_AssemblyCommunication_v01",
+    "priority": 1,
+    "category": "개별 검토 대상",
+    "matches": [],
+    "stage": "실물 대조 개별 제작",
+    "verdict": "meets",
+    "reason": "상층의 네모난 중정이 지붕까지 열리고 바깥 테라스는 층마다 깊이를 바꾼다."
+  },
+  {
+    "id": "PT-560",
+    "name": "안중근의사기념관",
+    "filename": "PT-560_AhnMemorial_v01",
+    "priority": 1,
+    "category": "개별 검토 대상",
+    "matches": [],
+    "stage": "실물 대조 개별 제작",
+    "verdict": "meets",
+    "reason": "상부에 나란히 놓인 열두 덩어리의 지붕 높이가 다르고, 반투명 외피와 짙은 코너가 단면을 나눈다."
+  },
+  {
+    "id": "PT-561",
+    "name": "밀레니엄 힐튼 서울(구) · 폐관 전",
+    "filename": "PT-561_MillenniumHilton_v01",
+    "priority": 1,
+    "category": "개별 검토 대상",
+    "matches": [],
+    "stage": "실물 대조 개별 제작",
+    "verdict": "meets",
+    "reason": "객실동 양쪽 끝이 중앙보다 앞으로 꺾이며 낮은 현관 지붕은 회차 방향으로 내민다."
+  },
+  {
+    "id": "PT-564",
+    "name": "그래픽 이태원",
+    "filename": "PT-564_GraphicBookstore_v01",
+    "priority": 1,
+    "category": "개별 검토 대상",
+    "matches": [],
+    "stage": "실물 대조 개별 제작",
+    "verdict": "meets",
+    "reason": "입구는 하부 곡면에서 한쪽으로 깊게 파였고 위쪽 벽이 네 단으로 물러난다."
+  },
+  {
+    "id": "PT-567",
+    "name": "핸즈코퍼레이션 한남동 사옥",
+    "filename": "PT-567_HandsHannam_v01",
+    "priority": 1,
+    "category": "개별 검토 대상",
+    "matches": [],
+    "stage": "실물 대조 개별 제작",
+    "verdict": "meets",
+    "reason": "창 앞의 두꺼운 곡면 외피에서 빈틈이 층마다 어긋나며 대로 면에 깊은 테라스를 남긴다."
+  },
+  {
+    "id": "PT-568",
+    "name": "로우클래식 미래빌딩",
+    "filename": "PT-568_LowClassicMirae_v01",
+    "priority": 1,
+    "category": "개별 검토 대상",
+    "matches": [],
+    "stage": "실물 대조 개별 제작",
+    "verdict": "meets",
+    "reason": "현관을 지나 위로 올라간 중앙 원통과 양쪽 작은 반원기둥, 뒤쪽 뜰과 창 있는 입면이 구분된다."
+  },
+  {
+    "id": "PT-549",
+    "name": "코엑스 전시컨벤션센터",
+    "filename": "PT-549_Coex_v01",
+    "priority": 1,
+    "category": "개별 검토 대상",
+    "matches": [],
+    "stage": "실물 대조 개별 제작",
+    "verdict": "meets",
+    "reason": "상부에서 전시장 장변 세 줄과 앞의 갈라진 원형 캐노피가 구분된다. 후면 사선은 긴 홀, 전면 사선은 광장 진입부를 향한다."
+  },
+  {
+    "id": "PT-553",
+    "name": "반얀트리 클럽 앤 스파 서울",
+    "filename": "PT-553_BanyanSeoul_v01",
+    "priority": 1,
+    "category": "개별 검토 대상",
+    "matches": [],
+    "stage": "실물 대조 개별 제작",
+    "verdict": "meets",
+    "reason": "작은 지붕 구조가 선 호텔탑과 낮은 수평 동 사이로 둥근 수영장이 열려 있다."
+  },
+  {
+    "id": "PT-555",
+    "name": "노원교보타워 · 교보생명 상계동 사옥",
+    "filename": "PT-555_NowonKyobo_v01",
+    "priority": 1,
+    "category": "개별 검토 대상",
+    "matches": [],
+    "stage": "실물 대조 개별 제작",
+    "verdict": "meets",
+    "reason": "높은 원호 중앙의 세로 홈, 개구, 낮은 날개와 주출입부 열주가 아랫면부터 이어진다."
+  },
+  {
+    "id": "PT-558",
+    "name": "대법원 서초 청사",
+    "filename": "PT-558_SupremeCourt_v01",
+    "priority": 1,
+    "category": "개별 검토 대상",
+    "matches": [],
+    "stage": "실물 대조 개별 제작",
+    "verdict": "meets",
+    "reason": "중앙동의 갈라진 지붕과 낮은 양 날개, 그 사이 회차 마당과 주현관이 서로 다른 높이로 연결된다."
+  },
+  {
+    "id": "PT-563",
+    "name": "서울역 · 신역사",
+    "filename": "PT-563_SeoulStation_v01",
+    "priority": 1,
+    "category": "개별 검토 대상",
+    "matches": [],
+    "stage": "실물 대조 개별 제작",
+    "verdict": "meets",
+    "reason": "광장 측 계단에서 캐노피 아래로 이어진 진입부, 길게 뻗는 지붕과 낮은 옆 유리동이 보인다."
+  },
+  {
+    "id": "PT-565",
+    "name": "우영미 이태원 플래그십",
+    "filename": "PT-565_Wooyoungmi_v01",
+    "priority": 1,
+    "category": "개별 검토 대상",
+    "matches": [],
+    "stage": "실물 대조 개별 제작",
+    "verdict": "meets",
+    "reason": "상부 유리블록이 모서리를 따라 돌아가고 석재 하부는 낮아진 도로 쪽에서 깊은 진입구를 만든다."
+  },
+  {
+    "id": "PT-569",
+    "name": "서울스퀘어",
+    "filename": "PT-569_SeoulSquare_v01",
+    "priority": 1,
+    "category": "개별 검토 대상",
+    "matches": [],
+    "stage": "실물 대조 개별 제작",
+    "verdict": "meets",
+    "reason": "넓은 붉은 정면의 반복되는 가는 창과 기단의 큰 창이 서로 다른 간격을 갖는다."
+  },
+  {
+    "id": "PT-557",
+    "name": "서리풀 보이는 수장고 · 공모 당선안",
+    "filename": "PT-557_SeoripulStorage_v01",
+    "priority": 1,
+    "category": "개별 검토 대상",
+    "matches": [],
+    "stage": "실물 대조 개별 제작",
+    "verdict": "meets",
+    "reason": "상층 수평 띠와 무창 수장층이 열린 기단에 걸리고 원형 개구를 통해 안쪽 바닥 단면이 보인다."
+  },
+  {
+    "id": "PT-562",
+    "name": "피크닉 · 회현동 본관과 별관",
+    "filename": "PT-562_Piknic_v01",
+    "priority": 1,
+    "category": "개별 검토 대상",
+    "matches": [],
+    "stage": "실물 대조 개별 제작",
+    "verdict": "meets",
+    "reason": "본관 앞 유리 온실과 모서리 별관의 외부 계단이 별도 볼륨으로 보인다. 지붕 테라스와 출입 층이 구별된다."
+  },
+  {
+    "id": "PT-566",
+    "name": "이슬람교 서울중앙성원",
+    "filename": "PT-566_CentralMosque_v01",
+    "priority": 1,
+    "category": "개별 검토 대상",
+    "matches": [],
+    "stage": "실물 대조 개별 제작",
+    "verdict": "meets",
+    "reason": "두 첨탑은 기단에서 올라가며 중앙 세 아치까지 광장 계단이 붙어 있다."
   }
 ]

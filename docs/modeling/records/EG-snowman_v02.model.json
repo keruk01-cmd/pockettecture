@@ -1,0 +1,19 @@
+{
+  "modelId": "EG-snowman",
+  "revision": "v02",
+  "guide": "discoveries@1.5",
+  "guideDocument": "docs/modeling/animals-and-easter-eggs.md",
+  "guideSha256": "0de8d5ff9bcf38f0f2529d97055d4dbb543683240d85a78cd7ae1c4bd6e74181",
+  "memo": "docs/modeling/records/EG-snowman_v02.md",
+  "memoSha256": "1891caa109fad80cda3d9d23aae6873084b60113580fc39b4f7a24b5f4fd569f",
+  "artifacts": [
+    {
+      "file": "apps/web/src/mapEggs.ts",
+      "sha256": "b385264a13e07bd32f76067962140effd7947925d0edd392873cbc866bdd00a5"
+    },
+    {
+      "file": "apps/web/src/animalFigures.ts",
+      "sha256": "3adaadb55dd05075b054a8e1d9bb224cf60e6bec86d4a754e394c5518bd5da5c"
+    }
+  ]
+}

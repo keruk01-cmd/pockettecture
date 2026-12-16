@@ -1,4 +1,4 @@
-import {PIXELATE_PRESETS} from './pixelateStyle.ts';
+import {OUTSIDE_SEOUL_LAND,PIXELATE_PRESETS} from './pixelateStyle.ts';
 const palette=PIXELATE_PRESETS.daylight;
 import type {StyleSpecification} from 'maplibre-gl';
 import {seoulMask} from '../../../packages/contracts/seoul.ts';
@@ -12,6 +12,6 @@ export const pixelStyle:StyleSpecification={version:8,name:'POCKETTECTURE Abstra
  {id:'cycle-paths',type:'line',source:'city','source-layer':'transportation',filter:['any',['==',['get','class'],'cycleway'],['==',['get','subclass'],'cycleway']],paint:{'line-color':palette.mid,'line-width':1}},
  {id:'building-data',type:'fill',source:'city','source-layer':'building',minzoom:14,paint:{'fill-opacity':0}},
  {id:'abstract-blocks',type:'fill-extrusion',source:'abstract-city',minzoom:14,paint:{'fill-extrusion-color':['get','color'],'fill-extrusion-height':['get','height'],'fill-extrusion-opacity':.25,'fill-extrusion-vertical-gradient':false}},
- {id:'outside-fog',type:'fill',source:'outside-seoul',paint:{'fill-color':palette.far,'fill-opacity':1}},
- {id:'soft-border',type:'line',source:'seoul-edge',paint:{'line-color':palette.far,'line-width':20,'line-blur':12,'line-opacity':.9}}
+ {id:'outside-fog',type:'fill',source:'outside-seoul',paint:{'fill-color':OUTSIDE_SEOUL_LAND,'fill-opacity':1}},
+ {id:'soft-border',type:'line',source:'seoul-edge',paint:{'line-color':OUTSIDE_SEOUL_LAND,'line-width':20,'line-blur':12,'line-opacity':.9}}
 ]};

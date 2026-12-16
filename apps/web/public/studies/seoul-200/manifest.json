@@ -29,7 +29,9 @@
     "district": "용산구",
     "brief": "남산 정상 능선, 가는 타워 축, 전망대와 안테나의 비례를 잡는다.",
     "reviewStatus": "기존 5종 시안 · 외관 대조 필요",
-    "catalogNumber": 1
+    "catalogNumber": 1,
+    "buildingId": "BLD-0084",
+    "modelRevision": "v03"
   },
   {
     "id": "PT-028",
@@ -60,7 +62,9 @@
     "district": "송파구",
     "brief": "가늘어지는 몸체와 정상부의 갈라진 윤곽을 남긴다.",
     "reviewStatus": "기존 5종 시안 · 외관 대조 필요",
-    "catalogNumber": 2
+    "catalogNumber": 2,
+    "buildingId": "BLD-0465",
+    "modelRevision": "v02"
   },
   {
     "id": "PT-036",
@@ -89,7 +93,8 @@
       "#e5e6dc"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 3
+    "catalogNumber": 3,
+    "buildingId": "BLD-0375"
   },
   {
     "id": "PT-100",
@@ -119,7 +124,8 @@
       "#d3c8a9"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 4
+    "catalogNumber": 4,
+    "buildingId": "BLD-0376"
   },
   {
     "id": "PT-073",
@@ -146,87 +152,105 @@
       "#587c78"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 5
+    "catalogNumber": 5,
+    "buildingId": "BLD-0377",
+    "modelRevision": "v03"
   },
   {
     "id": "PT-006",
     "number": 6,
     "district": "중구",
     "name": "서울시청 신청사",
-    "brief": "파도형 유리 전면·회색 측면 패널·불투명 후면 지붕과 제한된 유리 크라운",
+    "brief": "중앙에서 불룩해지는 유리 외피와 깊은 처마, 양끝의 절곡면 및 후면 지붕",
     "english": "SeoulAsset006",
-    "description": "파도형 유리 전면·회색 측면 패널·불투명 후면 지붕과 제한된 유리 크라운",
-    "filename": "PT-006_SeoulAsset006_v03",
-    "voxels": 116750,
-    "triangles": 139676,
-    "voxelMeters": 1.5,
+    "description": "중앙에서 불룩해지는 유리 외피와 깊은 처마, 양끝의 절곡면 및 후면 지붕",
+    "filename": "PT-006_Civic_v04",
+    "voxels": 65743,
+    "triangles": 8308,
+    "voxelMeters": 1.8,
     "dimensions": [
-      187.5,
-      78,
-      109.5
+      156.6,
+      70.2,
+      84.60000000000001
     ],
     "palette": [
-      "#9a8c73",
-      "#bec4b5",
-      "#bcbdb5",
-      "#c3c6bd",
-      "#a1aaa8",
-      "#364449",
-      "#455f64",
-      "#e0e0d8",
-      "#c8cbc6",
-      "#88a6a7",
-      "#a5aaa9",
-      "#eee4cd",
-      "#dadbd3",
-      "#aec6c2",
-      "#a8afab",
-      "#b7bfc1",
-      "#786953",
-      "#345e51",
-      "#64866a"
+      "#aaa392",
+      "#c7c4b4",
+      "#a5aaa5",
+      "#36525a",
+      "#c9ccc5",
+      "#607a7e",
+      "#73989e",
+      "#455c61",
+      "#8aa9a8",
+      "#bcc1bc",
+      "#86a5a6",
+      "#d0d3c9",
+      "#a8ada8",
+      "#c0c6c2",
+      "#586e76"
     ],
-    "reviewStatus": "공개 사진·건축 자료 대조 시안 · 실측 아님",
+    "reviewStatus": "PIXELATE v0.4 · 건물별 외관·매스 재제작",
     "sources": [
       "https://www.archdaily.com/457570/seoul-new-city-hall-iarc-architects"
     ],
-    "revision": 3,
+    "revision": 4,
     "views": [
-      "PT-006_SeoulAsset006_v03-rear.png",
-      "PT-006_SeoulAsset006_v03-top.png"
+      "PT-006_Civic_v04-rear.png",
+      "PT-006_Civic_v04-top.png"
     ],
-    "catalogNumber": 6
+    "catalogNumber": 6,
+    "buildingId": "BLD-0049",
+    "modelRevision": "v07"
   },
   {
     "id": "PT-005",
     "name": "서울도서관",
     "english": "Seoul Metropolitan Library",
-    "description": "중앙 시계 · 대칭 날개 · 녹청색 지붕",
-    "filename": "PT-005_SeoulMetropolitanLibrary_v01",
-    "voxels": 29124,
-    "triangles": 27096,
-    "voxelMeters": 1.6,
+    "description": "화강석 대칭 입면의 세로 창, 중앙 시계와 낮은 녹청색 돔, 뒤쪽 옥상정원",
+    "filename": "PT-005_Civic_v02",
+    "voxels": 31672,
+    "triangles": 1254,
+    "voxelMeters": 1.35,
     "dimensions": [
-      113.6,
-      44.8,
-      72
+      117.45,
+      33.75,
+      55.35
     ],
     "palette": [
-      "#9a8c73",
-      "#bec4b5",
-      "#d4c7ad",
-      "#eee4cd",
-      "#36545b",
-      "#e1e9e7",
-      "#587c78",
-      "#64866a",
-      "#786953",
-      "#345e51"
+      "#aaa392",
+      "#c7c4b4",
+      "#e7e2d4",
+      "#bbb8ae",
+      "#b9b5aa",
+      "#545957",
+      "#aaa79e",
+      "#cbc6b8",
+      "#d4d0c4",
+      "#566d72",
+      "#899870",
+      "#775d43",
+      "#b2986c",
+      "#526973",
+      "#637e76",
+      "#a48d62",
+      "#324451"
     ],
     "district": "중구",
-    "brief": "중앙 시계와 양 날개, 광장 쪽 계단을 살린다.",
-    "reviewStatus": "기존 5종 시안 · 외관 대조 필요",
-    "catalogNumber": 7
+    "brief": "화강석 대칭 입면의 세로 창, 중앙 시계와 낮은 녹청색 돔, 뒤쪽 옥상정원",
+    "reviewStatus": "PIXELATE v0.4 · 건물별 외관·매스 재제작",
+    "catalogNumber": 7,
+    "buildingId": "BLD-0050",
+    "revision": 2,
+    "views": [
+      "PT-005_Civic_v02-rear.png",
+      "PT-005_Civic_v02-top.png"
+    ],
+    "sources": [
+      "https://digital.khs.go.kr/heri/heriDetail.do?ctptNo=4411100520000&ctptUid=13898859679969301209",
+      "https://triple.guide/attractions/b8f5e190-62e8-4219-883d-52b8c75ea308"
+    ],
+    "modelRevision": "v05"
   },
   {
     "id": "PT-007",
@@ -277,7 +301,9 @@
       "서측 입면",
       "동측 입면",
       "남측 입면"
-    ]
+    ],
+    "buildingId": "BLD-0051",
+    "modelRevision": "v08"
   },
   {
     "id": "PT-004",
@@ -305,7 +331,8 @@
       "#d3aa60"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 9
+    "catalogNumber": 9,
+    "buildingId": "BLD-0001"
   },
   {
     "id": "PT-101",
@@ -346,7 +373,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0002"
   },
   {
     "id": "PT-102",
@@ -384,7 +412,9 @@
       "PT-102_SeoulAsset102_v01-rear.png",
       "PT-102_SeoulAsset102_v01-top.png"
     ],
-    "catalogNumber": 11
+    "catalogNumber": 11,
+    "buildingId": "BLD-0003",
+    "modelRevision": "v03"
   },
   {
     "id": "PT-103",
@@ -428,7 +458,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0004"
   },
   {
     "id": "PT-104",
@@ -470,7 +501,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0005"
   },
   {
     "id": "PT-105",
@@ -514,7 +546,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0052"
   },
   {
     "id": "PT-106",
@@ -557,7 +590,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0447"
   },
   {
     "id": "PT-107",
@@ -599,7 +633,9 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0448",
+    "modelRevision": "v03"
   },
   {
     "id": "PT-108",
@@ -639,7 +675,9 @@
       "PT-108_SeoulAsset108_v01-rear.png",
       "PT-108_SeoulAsset108_v01-top.png"
     ],
-    "catalogNumber": 17
+    "catalogNumber": 17,
+    "buildingId": "BLD-0429",
+    "modelRevision": "v03"
   },
   {
     "id": "PT-109",
@@ -677,7 +715,8 @@
       "PT-109_SeoulAsset109_v01-rear.png",
       "PT-109_SeoulAsset109_v01-top.png"
     ],
-    "catalogNumber": 18
+    "catalogNumber": 18,
+    "buildingId": "BLD-0430"
   },
   {
     "reviewNumber": 19,
@@ -723,7 +762,9 @@
       "PT-110_SeoulAsset110_v02-rear.png",
       "PT-110_SeoulAsset110_v02-top.png"
     ],
-    "catalogNumber": 19
+    "catalogNumber": 19,
+    "buildingId": "BLD-0085",
+    "modelRevision": "v03"
   },
   {
     "id": "PT-111",
@@ -766,7 +807,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0378"
   },
   {
     "id": "PT-032",
@@ -797,7 +839,8 @@
       "#eee4cd"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 21
+    "catalogNumber": 21,
+    "buildingId": "BLD-0006"
   },
   {
     "id": "PT-112",
@@ -841,7 +884,9 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0007",
+    "modelRevision": "v03"
   },
   {
     "id": "PT-001",
@@ -873,7 +918,9 @@
       "#435759"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 23
+    "catalogNumber": 23,
+    "buildingId": "BLD-0008",
+    "modelRevision": "v02"
   },
   {
     "id": "PT-113",
@@ -919,7 +966,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0009"
   },
   {
     "id": "PT-114",
@@ -962,7 +1010,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0010"
   },
   {
     "id": "PT-003",
@@ -994,7 +1043,8 @@
       "#eee4cd"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 26
+    "catalogNumber": 26,
+    "buildingId": "BLD-0011"
   },
   {
     "id": "PT-115",
@@ -1042,7 +1092,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0012"
   },
   {
     "id": "PT-116",
@@ -1088,7 +1139,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0013"
   },
   {
     "id": "PT-117",
@@ -1131,7 +1183,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0014"
   },
   {
     "id": "PT-118",
@@ -1174,7 +1227,9 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0015",
+    "modelRevision": "v03"
   },
   {
     "id": "PT-119",
@@ -1218,7 +1273,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0053"
   },
   {
     "id": "PT-060",
@@ -1245,7 +1301,9 @@
       "#eee4cd"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 32
+    "catalogNumber": 32,
+    "buildingId": "BLD-0054",
+    "modelRevision": "v03"
   },
   {
     "id": "PT-120",
@@ -1287,7 +1345,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0055"
   },
   {
     "id": "PT-121",
@@ -1330,7 +1389,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0016"
   },
   {
     "id": "PT-002",
@@ -1374,7 +1434,9 @@
       "PT-002_SeoulAsset002_v02-rear.png",
       "PT-002_SeoulAsset002_v02-top.png"
     ],
-    "catalogNumber": 35
+    "catalogNumber": 35,
+    "buildingId": "BLD-0017",
+    "modelRevision": "v04"
   },
   {
     "id": "PT-035",
@@ -1405,7 +1467,9 @@
       "#eee4cd"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 36
+    "catalogNumber": 36,
+    "buildingId": "BLD-0056",
+    "modelRevision": "v03"
   },
   {
     "id": "PT-052",
@@ -1436,7 +1500,8 @@
       "#eee4cd"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 37
+    "catalogNumber": 37,
+    "buildingId": "BLD-0018"
   },
   {
     "id": "PT-122",
@@ -1480,7 +1545,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0019"
   },
   {
     "id": "PT-123",
@@ -1524,7 +1590,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0020"
   },
   {
     "id": "PT-124",
@@ -1572,7 +1639,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0021"
   },
   {
     "id": "PT-010",
@@ -1601,7 +1669,9 @@
       "#587c78"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 41
+    "catalogNumber": 41,
+    "buildingId": "BLD-0057",
+    "modelRevision": "v03"
   },
   {
     "id": "PT-125",
@@ -1644,7 +1714,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0058"
   },
   {
     "id": "PT-126",
@@ -1687,7 +1758,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0059"
   },
   {
     "id": "PT-127",
@@ -1729,7 +1801,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0060"
   },
   {
     "id": "PT-128",
@@ -1770,7 +1843,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0061"
   },
   {
     "id": "PT-129",
@@ -1811,7 +1885,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0062"
   },
   {
     "id": "PT-130",
@@ -1854,7 +1929,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0063"
   },
   {
     "id": "PT-131",
@@ -1940,7 +2016,9 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0064",
+    "modelRevision": "v03"
   },
   {
     "id": "PT-133",
@@ -1982,7 +2060,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0065"
   },
   {
     "id": "PT-134",
@@ -2026,7 +2105,9 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0066",
+    "modelRevision": "v03"
   },
   {
     "id": "PT-135",
@@ -2070,7 +2151,9 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0067",
+    "modelRevision": "v03"
   },
   {
     "id": "PT-136",
@@ -2113,7 +2196,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0068"
   },
   {
     "id": "PT-137",
@@ -2158,7 +2242,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0069"
   },
   {
     "id": "PT-138",
@@ -2201,7 +2286,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0070"
   },
   {
     "id": "PT-139",
@@ -2246,7 +2332,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0022"
   },
   {
     "id": "PT-140",
@@ -2289,7 +2376,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0023"
   },
   {
     "id": "PT-141",
@@ -2331,7 +2419,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0024"
   },
   {
     "id": "PT-019",
@@ -2357,7 +2446,8 @@
       "#eee4cd"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 59
+    "catalogNumber": 59,
+    "modelRevision": "v06"
   },
   {
     "id": "PT-018",
@@ -2385,7 +2475,8 @@
       "#435759"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 60
+    "catalogNumber": 60,
+    "buildingId": "BLD-0266"
   },
   {
     "reviewNumber": 61,
@@ -2435,7 +2526,9 @@
       "PT-142_SeoulAsset142_v03-rear.png",
       "PT-142_SeoulAsset142_v03-top.png"
     ],
-    "catalogNumber": 61
+    "catalogNumber": 61,
+    "buildingId": "BLD-0025",
+    "modelRevision": "v05"
   },
   {
     "id": "PT-143",
@@ -2479,7 +2572,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0026"
   },
   {
     "id": "PT-144",
@@ -2521,7 +2615,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0027"
   },
   {
     "id": "PT-145",
@@ -2561,7 +2656,9 @@
       "PT-145_SeoulAsset145_v01-rear.png",
       "PT-145_SeoulAsset145_v01-top.png"
     ],
-    "catalogNumber": 64
+    "catalogNumber": 64,
+    "buildingId": "BLD-0071",
+    "modelRevision": "v03"
   },
   {
     "id": "PT-146",
@@ -2604,7 +2701,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0247"
   },
   {
     "id": "PT-147",
@@ -2646,7 +2744,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0284"
   },
   {
     "id": "PT-148",
@@ -2694,7 +2793,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0431"
   },
   {
     "id": "PT-149",
@@ -2733,7 +2833,8 @@
       "PT-149_SeoulAsset149_v01-rear.png",
       "PT-149_SeoulAsset149_v01-top.png"
     ],
-    "catalogNumber": 68
+    "catalogNumber": 68,
+    "buildingId": "BLD-0072"
   },
   {
     "id": "PT-150",
@@ -2774,35 +2875,51 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0028",
+    "modelRevision": "v03"
   },
   {
     "id": "PT-017",
     "number": 17,
     "district": "서대문구",
     "name": "이화여자대학교 ECC",
-    "brief": "대지를 가르는 보행 골짜기, 유리 벽, 끝 계단을 남긴다.",
+    "brief": "두 녹화 지붕 사이의 긴 계곡, 마주 보는 유리 입면과 한쪽 끝의 대계단",
     "english": "SeoulAsset017",
-    "description": "대지를 가르는 보행 골짜기, 유리 벽, 끝 계단을 남긴다.",
-    "filename": "PT-017_SeoulAsset017_v01",
-    "voxels": 39390,
-    "triangles": 27596,
-    "voxelMeters": 2,
+    "description": "두 녹화 지붕 사이의 긴 계곡, 마주 보는 유리 입면과 한쪽 끝의 대계단",
+    "filename": "PT-017_Civic_v02",
+    "voxels": 42521,
+    "triangles": 1294,
+    "voxelMeters": 2.4,
     "dimensions": [
-      146,
-      40,
-      114
+      117.6,
+      33.6,
+      237.6
     ],
     "palette": [
-      "#9a8c73",
-      "#bec4b5",
-      "#b4b6ac",
-      "#64866a",
-      "#83bfc8",
-      "#d4c7ad"
+      "#aaa392",
+      "#c7c4b4",
+      "#cbc6b8",
+      "#809573",
+      "#c2bdb1",
+      "#b9c3bd",
+      "#7f9d9f",
+      "#597079",
+      "#d3cfc3"
     ],
-    "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 70
+    "reviewStatus": "PIXELATE v0.4 · 건물별 외관·매스 재제작",
+    "catalogNumber": 70,
+    "buildingId": "BLD-0267",
+    "revision": 2,
+    "views": [
+      "PT-017_Civic_v02-rear.png",
+      "PT-017_Civic_v02-top.png"
+    ],
+    "sources": [
+      "https://arquitecturaviva.com/works/universidad-femenina-ewha-7",
+      "https://www.gooood.cn/ewha-university-building-by-dominique-perrault-architect.htm"
+    ],
+    "modelRevision": "v04"
   },
   {
     "id": "PT-082",
@@ -2846,7 +2963,9 @@
       "PT-082_SeoulAsset082_v03-rear.png",
       "PT-082_SeoulAsset082_v03-top.png"
     ],
-    "catalogNumber": 71
+    "catalogNumber": 71,
+    "buildingId": "BLD-0411",
+    "modelRevision": "v05"
   },
   {
     "id": "PT-151",
@@ -2890,7 +3009,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0412"
   },
   {
     "id": "PT-152",
@@ -2934,7 +3054,8 @@
       "PT-152_SeoulAsset152_v01-rear.png",
       "PT-152_SeoulAsset152_v01-top.png"
     ],
-    "catalogNumber": 73
+    "catalogNumber": 73,
+    "buildingId": "BLD-0086"
   },
   {
     "id": "PT-153",
@@ -2973,7 +3094,8 @@
       "PT-153_SeoulAsset153_v01-rear.png",
       "PT-153_SeoulAsset153_v01-top.png"
     ],
-    "catalogNumber": 74
+    "catalogNumber": 74,
+    "buildingId": "BLD-0449"
   },
   {
     "id": "PT-154",
@@ -3012,7 +3134,8 @@
       "PT-154_SeoulAsset154_v01-rear.png",
       "PT-154_SeoulAsset154_v01-top.png"
     ],
-    "catalogNumber": 75
+    "catalogNumber": 75,
+    "buildingId": "BLD-0029"
   },
   {
     "id": "PT-155",
@@ -3051,7 +3174,8 @@
       "PT-155_SeoulAsset155_v01-rear.png",
       "PT-155_SeoulAsset155_v01-top.png"
     ],
-    "catalogNumber": 76
+    "catalogNumber": 76,
+    "buildingId": "BLD-0432"
   },
   {
     "id": "PT-156",
@@ -3089,7 +3213,8 @@
       "PT-156_SeoulAsset156_v01-rear.png",
       "PT-156_SeoulAsset156_v01-top.png"
     ],
-    "catalogNumber": 77
+    "catalogNumber": 77,
+    "buildingId": "BLD-0450"
   },
   {
     "id": "PT-157",
@@ -3132,7 +3257,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0451"
   },
   {
     "id": "PT-158",
@@ -3179,7 +3305,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0102"
   },
   {
     "id": "PT-159",
@@ -3229,36 +3356,55 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0030"
   },
   {
     "id": "PT-009",
     "number": 9,
     "district": "용산구",
     "name": "국립중앙박물관",
-    "brief": "열린마당의 폭과 양측 매스의 비례를 기준으로 잡는다.",
+    "brief": "긴 동측 전시동과 서측 시설 사이 열린마당, 연속 지붕과 거울못",
     "english": "SeoulAsset009",
-    "description": "열린마당의 폭과 양측 매스의 비례를 기준으로 잡는다.",
-    "filename": "PT-009_SeoulAsset009_v01",
-    "voxels": 52451,
-    "triangles": 43820,
-    "voxelMeters": 2,
+    "description": "긴 동측 전시동과 서측 시설 사이 열린마당, 연속 지붕과 거울못",
+    "filename": "PT-009_Civic_v02",
+    "voxels": 56348,
+    "triangles": 750,
+    "voxelMeters": 3.2,
     "dimensions": [
-      174,
-      52,
-      102
+      419.20000000000005,
+      60.800000000000004,
+      176
     ],
     "palette": [
-      "#9a8c73",
-      "#bec4b5",
-      "#d4c7ad",
-      "#427985",
-      "#eee4cd",
-      "#d3c8a9",
-      "#74a9b3"
+      "#aaa392",
+      "#c7c4b4",
+      "#e7e2d4",
+      "#87a7a2",
+      "#cbc6b8",
+      "#d8d4c6",
+      "#bdbaae",
+      "#c2bdae",
+      "#727f7b",
+      "#a7a79b",
+      "#91a5a1",
+      "#babcb0",
+      "#b8b8ac",
+      "#545957"
     ],
-    "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 81
+    "reviewStatus": "PIXELATE v0.4 · 건물별 외관·매스 재제작",
+    "catalogNumber": 81,
+    "buildingId": "BLD-0087",
+    "revision": 2,
+    "views": [
+      "PT-009_Civic_v02-rear.png",
+      "PT-009_Civic_v02-top.png"
+    ],
+    "sources": [
+      "https://www.museum.go.kr/ENG/contents/E0605010000.do",
+      "https://data.si.re.kr/photo/06U00502Dc12000"
+    ],
+    "modelRevision": "v05"
   },
   {
     "id": "PT-068",
@@ -3290,7 +3436,9 @@
       "#d3c8a9"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 82
+    "catalogNumber": 82,
+    "buildingId": "BLD-0031",
+    "modelRevision": "v03"
   },
   {
     "id": "PT-160",
@@ -3333,7 +3481,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0032"
   },
   {
     "id": "PT-161",
@@ -3376,7 +3525,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0033"
   },
   {
     "id": "PT-162",
@@ -3418,7 +3568,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0034"
   },
   {
     "id": "PT-095",
@@ -3446,36 +3597,53 @@
       "#36545b"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 86
+    "catalogNumber": 86,
+    "buildingId": "BLD-0466"
   },
   {
     "id": "PT-011",
     "number": 11,
     "district": "용산구",
     "name": "전쟁기념관",
-    "brief": "본관과 전면 회랑이 감싸는 외부 공간을 담는다.",
+    "brief": "중앙 기념홀과 대칭 전시동, 양측 기둥 회랑과 넓은 기념광장",
     "english": "SeoulAsset011",
-    "description": "본관과 전면 회랑이 감싸는 외부 공간을 담는다.",
-    "filename": "PT-011_SeoulAsset011_v01",
-    "voxels": 32547,
-    "triangles": 35332,
-    "voxelMeters": 2,
+    "description": "중앙 기념홀과 대칭 전시동, 양측 기둥 회랑과 넓은 기념광장",
+    "filename": "PT-011_Civic_v02",
+    "voxels": 41198,
+    "triangles": 1566,
+    "voxelMeters": 2.55,
     "dimensions": [
-      150,
-      42,
-      114
+      247.35,
+      63.74999999999999,
+      175.95
     ],
     "palette": [
-      "#9a8c73",
-      "#bec4b5",
-      "#d4c7ad",
-      "#36545b",
-      "#eee4cd",
-      "#d3c8a9",
-      "#d3aa60"
+      "#aaa392",
+      "#c7c4b4",
+      "#e7e2d4",
+      "#c6c3b7",
+      "#cbc6b8",
+      "#a7a89e",
+      "#545957",
+      "#798582",
+      "#a6aaa1",
+      "#72928d",
+      "#46626a",
+      "#b5afa3",
+      "#b4b09f"
     ],
-    "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 87
+    "reviewStatus": "PIXELATE v0.4 · 건물별 외관·매스 재제작",
+    "catalogNumber": 87,
+    "buildingId": "BLD-0088",
+    "revision": 2,
+    "views": [
+      "PT-011_Civic_v02-rear.png",
+      "PT-011_Civic_v02-top.png"
+    ],
+    "sources": [
+      "https://www.mdpi.com/2075-5309/14/3/590",
+      "https://v.daum.net/v/20231230142429647"
+    ]
   },
   {
     "id": "PT-020",
@@ -3506,35 +3674,50 @@
       "#d4c7ad"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 88
+    "catalogNumber": 88,
+    "buildingId": "BLD-0268"
   },
   {
     "id": "PT-008",
     "number": 8,
     "district": "중구",
     "name": "서소문성지 역사박물관",
-    "brief": "지하 마당·하강 동선·벽돌벽이 보이도록 대지를 절개한다.",
+    "brief": "공원 지면 아래 붉은 벽돌 하늘광장과 선큰 마당, 지상에서 내려가는 진입로",
     "english": "SeoulAsset008",
-    "description": "지하 마당·하강 동선·벽돌벽이 보이도록 대지를 절개한다.",
-    "filename": "PT-008_SeoulAsset008_v01",
-    "voxels": 20637,
-    "triangles": 20700,
-    "voxelMeters": 2,
+    "description": "공원 지면 아래 붉은 벽돌 하늘광장과 선큰 마당, 지상에서 내려가는 진입로",
+    "filename": "PT-008_Civic_v02",
+    "voxels": 39844,
+    "triangles": 1036,
+    "voxelMeters": 1.95,
     "dimensions": [
-      122,
-      36,
-      94
+      142.35,
+      37.05,
+      103.35
     ],
     "palette": [
-      "#9a8c73",
-      "#bec4b5",
-      "#927b61",
-      "#aa624c",
-      "#eee4cd",
-      "#e5e6dc"
+      "#aaa392",
+      "#c7c4b4",
+      "#955844",
+      "#899870",
+      "#ad7962",
+      "#70443b",
+      "#786953",
+      "#345e51",
+      "#64866a"
     ],
-    "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 89
+    "reviewStatus": "PIXELATE v0.4 · 건물별 외관·매스 재제작",
+    "catalogNumber": 89,
+    "buildingId": "BLD-0073",
+    "revision": 2,
+    "views": [
+      "PT-008_Civic_v02-rear.png",
+      "PT-008_Civic_v02-top.png"
+    ],
+    "sources": [
+      "https://vmspace.com/eng/project/project_view.html?base_seq=NzY5&page=29",
+      "https://english.seoul.go.kr/seosomun-shrine-history-museum/"
+    ],
+    "modelRevision": "v05"
   },
   {
     "id": "PT-099",
@@ -3563,7 +3746,8 @@
       "#83bfc8"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 90
+    "catalogNumber": 90,
+    "buildingId": "BLD-0074"
   },
   {
     "id": "PT-049",
@@ -3606,7 +3790,9 @@
       "PT-049_SeoulAsset049_v03-rear.png",
       "PT-049_SeoulAsset049_v03-top.png"
     ],
-    "catalogNumber": 91
+    "catalogNumber": 91,
+    "buildingId": "BLD-0228",
+    "modelRevision": "v04"
   },
   {
     "id": "PT-081",
@@ -3635,7 +3821,8 @@
       "#587c78"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 92
+    "catalogNumber": 92,
+    "buildingId": "BLD-0413"
   },
   {
     "id": "PT-163",
@@ -3680,7 +3867,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0035"
   },
   {
     "id": "PT-046",
@@ -3719,7 +3907,8 @@
       "PT-046_SeoulAsset046_v03-rear.png",
       "PT-046_SeoulAsset046_v03-top.png"
     ],
-    "catalogNumber": 94
+    "catalogNumber": 94,
+    "buildingId": "BLD-0210"
   },
   {
     "id": "PT-069",
@@ -3748,7 +3937,8 @@
       "#64866a"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 95
+    "catalogNumber": 95,
+    "buildingId": "BLD-0357"
   },
   {
     "id": "PT-045",
@@ -3775,7 +3965,9 @@
       "#36545b"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 96
+    "catalogNumber": 96,
+    "buildingId": "BLD-0211",
+    "modelRevision": "v03"
   },
   {
     "id": "PT-064",
@@ -3803,7 +3995,9 @@
       "#427985"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 97
+    "catalogNumber": 97,
+    "buildingId": "BLD-0320",
+    "modelRevision": "v02"
   },
   {
     "id": "PT-087",
@@ -3831,7 +4025,8 @@
       "#b4b6ac"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 98
+    "catalogNumber": 98,
+    "buildingId": "BLD-0433"
   },
   {
     "id": "PT-164",
@@ -3873,7 +4068,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0379"
   },
   {
     "id": "PT-053",
@@ -3903,7 +4099,9 @@
       "#427985"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 100
+    "catalogNumber": 100,
+    "buildingId": "BLD-0248",
+    "modelRevision": "v03"
   },
   {
     "id": "PT-085",
@@ -3931,7 +4129,9 @@
       "#eee4cd"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 101
+    "catalogNumber": 101,
+    "buildingId": "BLD-0434",
+    "modelRevision": "v03"
   },
   {
     "id": "PT-165",
@@ -3973,7 +4173,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0435"
   },
   {
     "id": "PT-086",
@@ -4002,7 +4203,8 @@
       "#435759"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 103
+    "catalogNumber": 103,
+    "buildingId": "BLD-0436"
   },
   {
     "id": "PT-166",
@@ -4043,7 +4245,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0075"
   },
   {
     "id": "PT-167",
@@ -4085,7 +4288,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0076"
   },
   {
     "id": "PT-168",
@@ -4131,7 +4335,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0077"
   },
   {
     "id": "PT-169",
@@ -4176,7 +4381,9 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0321",
+    "modelRevision": "v03"
   },
   {
     "id": "PT-170",
@@ -4221,7 +4428,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0089"
   },
   {
     "id": "PT-171",
@@ -4267,7 +4475,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0380"
   },
   {
     "id": "PT-172",
@@ -4312,7 +4521,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0285"
   },
   {
     "id": "PT-173",
@@ -4354,7 +4564,9 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0078",
+    "modelRevision": "v03"
   },
   {
     "id": "PT-094",
@@ -4383,7 +4595,8 @@
       "#4d5554"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 112
+    "catalogNumber": 112,
+    "buildingId": "BLD-0467"
   },
   {
     "id": "PT-174",
@@ -4426,7 +4639,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0468"
   },
   {
     "id": "PT-022",
@@ -4454,7 +4668,9 @@
       "#e5e6dc"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 114
+    "catalogNumber": 114,
+    "buildingId": "BLD-0286",
+    "modelRevision": "v03"
   },
   {
     "id": "PT-065",
@@ -4497,7 +4713,9 @@
       "PT-065_SeoulAsset065_v03-rear.png",
       "PT-065_SeoulAsset065_v03-top.png"
     ],
-    "catalogNumber": 115
+    "catalogNumber": 115,
+    "buildingId": "BLD-0339",
+    "modelRevision": "v05"
   },
   {
     "id": "PT-093",
@@ -4567,7 +4785,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0469"
   },
   {
     "id": "PT-176",
@@ -4610,7 +4829,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0470"
   },
   {
     "id": "PT-177",
@@ -4656,7 +4876,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0471"
   },
   {
     "id": "PT-059",
@@ -4685,7 +4906,8 @@
       "#e5e6dc"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 120
+    "catalogNumber": 120,
+    "buildingId": "BLD-0302"
   },
   {
     "id": "PT-178",
@@ -4728,7 +4950,9 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0036",
+    "modelRevision": "v03"
   },
   {
     "reviewNumber": 122,
@@ -4778,7 +5002,9 @@
       "PT-179_SeoulAsset179_v03-rear.png",
       "PT-179_SeoulAsset179_v03-top.png"
     ],
-    "catalogNumber": 122
+    "catalogNumber": 122,
+    "buildingId": "BLD-0037",
+    "modelRevision": "v05"
   },
   {
     "id": "PT-180",
@@ -4820,7 +5046,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0038"
   },
   {
     "id": "PT-181",
@@ -4862,7 +5089,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0079"
   },
   {
     "id": "PT-182",
@@ -4906,7 +5134,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0039"
   },
   {
     "id": "PT-183",
@@ -4948,7 +5177,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0040"
   },
   {
     "id": "PT-029",
@@ -4982,7 +5212,8 @@
       "#d3c8a9"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 127
+    "catalogNumber": 127,
+    "buildingId": "BLD-0138"
   },
   {
     "id": "PT-184",
@@ -5027,7 +5258,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0472"
   },
   {
     "id": "PT-185",
@@ -5070,7 +5302,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0393"
   },
   {
     "id": "PT-186",
@@ -5114,7 +5347,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0287"
   },
   {
     "id": "PT-187",
@@ -5159,7 +5393,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0080"
   },
   {
     "id": "PT-188",
@@ -5205,7 +5440,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0081"
   },
   {
     "id": "PT-189",
@@ -5250,7 +5486,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0452"
   },
   {
     "id": "PT-190",
@@ -5293,7 +5530,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0453"
   },
   {
     "id": "PT-191",
@@ -5335,7 +5573,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0473"
   },
   {
     "id": "PT-192",
@@ -5379,7 +5618,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0082"
   },
   {
     "id": "PT-193",
@@ -5427,7 +5667,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0083"
   },
   {
     "id": "PT-194",
@@ -5469,7 +5710,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0090"
   },
   {
     "id": "PT-195",
@@ -5516,7 +5758,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0120"
   },
   {
     "id": "PT-196",
@@ -5563,7 +5806,9 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0381",
+    "modelRevision": "v02"
   },
   {
     "id": "PT-021",
@@ -5591,7 +5836,9 @@
       "#eee4cd"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 141
+    "catalogNumber": 141,
+    "buildingId": "BLD-0288",
+    "modelRevision": "v02"
   },
   {
     "id": "PT-197",
@@ -5663,7 +5910,8 @@
       "#64866a"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 143
+    "catalogNumber": 143,
+    "buildingId": "BLD-0382"
   },
   {
     "id": "PT-013",
@@ -5691,7 +5939,8 @@
       "#aa624c"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 144
+    "catalogNumber": 144,
+    "modelRevision": "v03"
   },
   {
     "id": "PT-198",
@@ -5780,36 +6029,54 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0289"
   },
   {
     "id": "PT-014",
     "number": 14,
     "district": "성동구",
     "name": "서울새활용플라자",
-    "brief": "주동과 진입 공간을 모델링하고 가로에서 보이는 면을 정한다.",
+    "brief": "어두운 작업동과 수직 코어, 비워진 하부를 잇는 밝은 연결동과 계단광장",
     "english": "SeoulAsset014",
-    "description": "주동과 진입 공간을 모델링하고 가로에서 보이는 면을 정한다.",
-    "filename": "PT-014_SeoulAsset014_v01",
-    "voxels": 40091,
-    "triangles": 25676,
-    "voxelMeters": 2,
+    "description": "어두운 작업동과 수직 코어, 비워진 하부를 잇는 밝은 연결동과 계단광장",
+    "filename": "PT-014_Civic_v02",
+    "voxels": 35329,
+    "triangles": 544,
+    "voxelMeters": 1.7,
     "dimensions": [
-      130,
-      48,
-      90
+      130.9,
+      42.5,
+      86.7
     ],
     "palette": [
-      "#9a8c73",
-      "#bec4b5",
-      "#b4b6ac",
-      "#427985",
-      "#eee4cd",
-      "#e5e6dc",
-      "#d3aa60"
+      "#aaa392",
+      "#c7c4b4",
+      "#e7e2d4",
+      "#8b9089",
+      "#535f61",
+      "#465357",
+      "#adb1a6",
+      "#59767e",
+      "#d7d5c9",
+      "#556165",
+      "#84908d",
+      "#5d7275",
+      "#81999c",
+      "#9b9f92"
     ],
-    "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 147
+    "reviewStatus": "PIXELATE v0.4 · 건물별 외관·매스 재제작",
+    "catalogNumber": 147,
+    "buildingId": "BLD-0103",
+    "revision": 2,
+    "views": [
+      "PT-014_Civic_v02-rear.png",
+      "PT-014_Civic_v02-top.png"
+    ],
+    "sources": [
+      "https://chinese.seoul.go.kr/wp-content/uploads/2024/04/Seoul-Design-Unlimited-Challenge.pdf#page=17"
+    ],
+    "modelRevision": "v05"
   },
   {
     "id": "PT-015",
@@ -5837,7 +6104,8 @@
       "#74a9b3"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 148
+    "catalogNumber": 148,
+    "buildingId": "BLD-0104"
   },
   {
     "id": "PT-200",
@@ -5883,7 +6151,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0290"
   },
   {
     "id": "PT-201",
@@ -5927,7 +6196,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0291"
   },
   {
     "id": "PT-202",
@@ -5973,7 +6243,9 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0105",
+    "modelRevision": "v02"
   },
   {
     "id": "PT-203",
@@ -6016,7 +6288,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0292"
   },
   {
     "id": "PT-070",
@@ -6045,7 +6318,8 @@
       "#d3c8a9"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 153
+    "catalogNumber": 153,
+    "buildingId": "BLD-0358"
   },
   {
     "id": "PT-047",
@@ -6073,7 +6347,9 @@
       "#d3c8a9"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 154
+    "catalogNumber": 154,
+    "buildingId": "BLD-0212",
+    "modelRevision": "v03"
   },
   {
     "id": "PT-051",
@@ -6103,7 +6379,9 @@
       "#9e7853"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 155
+    "catalogNumber": 155,
+    "buildingId": "BLD-0229",
+    "modelRevision": "v02"
   },
   {
     "id": "PT-204",
@@ -6147,7 +6425,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0269"
   },
   {
     "id": "PT-205",
@@ -6231,7 +6510,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0474"
   },
   {
     "id": "PT-207",
@@ -6277,7 +6557,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0041"
   },
   {
     "id": "PT-208",
@@ -6319,7 +6600,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0293"
   },
   {
     "id": "PT-209",
@@ -6367,7 +6649,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0042"
   },
   {
     "id": "PT-210",
@@ -6410,7 +6693,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0043"
   },
   {
     "id": "PT-211",
@@ -6456,7 +6740,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0174"
   },
   {
     "id": "PT-039",
@@ -6490,7 +6775,8 @@
       "#345e51"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 164
+    "catalogNumber": 164,
+    "buildingId": "BLD-0175"
   },
   {
     "id": "PT-212",
@@ -6536,7 +6822,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0176"
   },
   {
     "id": "PT-213",
@@ -6579,7 +6866,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0044"
   },
   {
     "id": "PT-214",
@@ -6622,7 +6910,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0045"
   },
   {
     "id": "PT-215",
@@ -6667,7 +6956,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0046"
   },
   {
     "id": "PT-216",
@@ -6713,7 +7003,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0047"
   },
   {
     "id": "PT-217",
@@ -6756,7 +7047,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0048"
   },
   {
     "id": "PT-218",
@@ -6798,7 +7090,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0270"
   },
   {
     "id": "PT-219",
@@ -6842,7 +7135,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0177"
   },
   {
     "id": "PT-220",
@@ -6887,7 +7181,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0271"
   },
   {
     "id": "PT-221",
@@ -6932,7 +7227,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0139"
   },
   {
     "id": "PT-083",
@@ -7048,7 +7344,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0454"
   },
   {
     "id": "PT-224",
@@ -7090,7 +7387,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0455"
   },
   {
     "id": "PT-225",
@@ -7133,7 +7431,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0383"
   },
   {
     "id": "PT-226",
@@ -7176,7 +7475,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0456"
   },
   {
     "id": "PT-227",
@@ -7633,7 +7933,9 @@
       "#64866a"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 191
+    "catalogNumber": 191,
+    "buildingId": "BLD-0322",
+    "modelRevision": "v03"
   },
   {
     "reviewNumber": 192,
@@ -7683,7 +7985,8 @@
       "PT-236_SeoulAsset236_v03-rear.png",
       "PT-236_SeoulAsset236_v03-top.png"
     ],
-    "catalogNumber": 192
+    "catalogNumber": 192,
+    "buildingId": "BLD-0121"
   },
   {
     "id": "PT-044",
@@ -7713,7 +8016,8 @@
       "#eee4cd"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 193
+    "catalogNumber": 193,
+    "buildingId": "BLD-0192"
   },
   {
     "id": "PT-237",
@@ -7754,7 +8058,8 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0122"
   },
   {
     "id": "PT-238",
@@ -7826,7 +8131,8 @@
       "#4d5554"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 196
+    "catalogNumber": 196,
+    "buildingId": "BLD-0483"
   },
   {
     "id": "PT-089",
@@ -7858,7 +8164,8 @@
       "#eee4cd"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 197
+    "catalogNumber": 197,
+    "buildingId": "BLD-0457"
   },
   {
     "id": "PT-077",
@@ -7889,7 +8196,8 @@
       "#eee4cd"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 198
+    "catalogNumber": 198,
+    "buildingId": "BLD-0394"
   },
   {
     "id": "PT-056",
@@ -7924,7 +8232,9 @@
       "#345e51"
     ],
     "reviewStatus": "목록 기반 형태 시안 · 외관 대조 필요",
-    "catalogNumber": 199
+    "catalogNumber": 199,
+    "buildingId": "BLD-0249",
+    "modelRevision": "v03"
   },
   {
     "id": "PT-239",
@@ -7971,6 +8281,7 @@
     "viewLabels": [
       "반대편 보기",
       "배치 보기"
-    ]
+    ],
+    "buildingId": "BLD-0458"
   }
 ]

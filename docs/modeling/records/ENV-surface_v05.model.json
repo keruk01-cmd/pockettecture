@@ -1,0 +1,19 @@
+{
+  "modelId": "ENV-surface",
+  "revision": "v05",
+  "guide": "pixelate@0.10",
+  "guideDocument": "docs/PIXELATE_Design_Guide_v0.4.md",
+  "guideSha256": "eaab018982a0b5c5586d4b33ca4bbbe5c554311223262ac69c14a76848a0b626",
+  "memo": "docs/modeling/records/ENV-surface_v05.md",
+  "memoSha256": "b9fd7c99c3f931c528229273d32369dcc50ee2b74de8d9007323ec2262e61126",
+  "artifacts": [
+    {
+      "file": "apps/web/src/cityLight.ts",
+      "sha256": "d64e001eaf3385128e3fc231f4cdaafd731364cbfada4507b7ee7f77616545e6"
+    },
+    {
+      "file": "apps/web/src/PlanetScene.ts",
+      "sha256": "03e7b4b8156054be1c13b5506a4e3093c13c972b84dd16df77fa5413b6751d23"
+    }
+  ]
+}

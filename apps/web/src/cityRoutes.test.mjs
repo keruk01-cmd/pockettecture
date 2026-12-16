@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {makeRoute,sampleRoute,roadRoutes,roadGuard,overlapsRoad,inWater,riverRoutes,pointSegmentDistance} from './cityRoutes.ts';
+import {makeRoute,sampleRoute,roadRoutes,roadGuard,overlapsRoad,waterLookup,inWater,riverRoutes,pointSegmentDistance} from './cityRoutes.ts';
 import {fromMeters,localMeters} from './planetGeometry.ts';
 import {readFileSync} from 'node:fs';
 const origin={longitude:126.978,latitude:37.5665};
@@ -32,4 +32,13 @@ test('ships stay in water and split around islands instead of crossing land',()=
 test('baked Seoul contours contain actual positive elevation levels and valid coordinates',()=>{
  const data=JSON.parse(readFileSync(new URL('../public/terrain/seoul-contours.json',import.meta.url),'utf8'));assert.ok(data.features.length>15);
  for(const f of data.features){assert.equal(f.properties.elevation%40,0);for(const line of f.geometry.coordinates)for(const [x,y] of line){assert.ok(x>=126.75&&x<=127.2&&y>=37.42&&y<=37.72);}}
+});
+
+test('cached water boundaries preserve island holes and multipolygon shores',()=>{
+ const ring=(x,y,n)=>[[x,y],[x+n,y],[x+n,y+n],[x,y+n],[x,y]];
+ const water=[{geometry:{type:'MultiPolygon',coordinates:[[ring(126,37,.6),ring(126.1,37.1,.2)],[ring(127,37.3,.25)]]}}];
+ const wet=waterLookup(water);
+ for(let x=125.95;x<127.4;x+=.051)for(let y=36.95;y<37.8;y+=.039){
+  const p={longitude:x,latitude:y};assert.equal(wet(p),inWater(p,water));
+ }
 });

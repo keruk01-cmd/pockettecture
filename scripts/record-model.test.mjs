@@ -100,3 +100,14 @@ test('1.12 counts distinct views across media, including aerial references witho
   assert.equal(result.status,0,result.stderr);
   assert.equal(call('--check',memo,artifact).status,0);
 });
+
+test('a building with detached volumes cannot be recorded under guide 1.13', t => {
+  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'building-supports-'));
+  t.after(()=>fs.rmSync(dir,{recursive:true,force:true}));
+  const memo=path.join(dir,'study.md');
+  fs.copyFileSync('docs/modeling/records/PT-132_v03.md',memo);
+  const result=call(memo,'apps/web/public/studies/model-rules/models/PT-132_v02.glb');
+  assert.notEqual(result.status,0);
+  assert.match(result.stderr,/받침에서 떨어진 부품/);
+  assert.equal(fs.existsSync(path.join(dir,'study.model.json')),false);
+});

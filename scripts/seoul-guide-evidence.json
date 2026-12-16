@@ -1,0 +1,560 @@
+[
+  {
+    "id": "PT-002",
+    "filename": "PT-002_SeoulAsset002_v02",
+    "sha256": "6b7f0218d977b3d9d55667f1f0cea317b15598f2762845d95058d8c3f564a201",
+    "features": "직사각 담장·넓은 빈 중정·19칸 정전·직각 월랑",
+    "reference": "https://encykorea.aks.ac.kr/Article/E0052932"
+  },
+  {
+    "id": "PT-005",
+    "filename": "PT-005_Civic_v02",
+    "sha256": "ff24df77280569d0b3d9fe2b10eb4ef0879b1a43efbe1c0b090e6d3e39237b26",
+    "features": "화강석 대칭 입면의 세로 창, 중앙 시계와 낮은 녹청색 돔, 뒤쪽 옥상정원",
+    "reference": "https://digital.khs.go.kr/heri/heriDetail.do?ctptNo=4411100520000&ctptUid=13898859679969301209"
+  },
+  {
+    "id": "PT-006",
+    "filename": "PT-006_Civic_v04",
+    "sha256": "55ede1980e8be3c0b8a8012e66397093ef7fda8a8326df0e237e7c1a0849a950",
+    "features": "중앙에서 불룩해지는 유리 외피와 깊은 처마, 양끝의 절곡면 및 후면 지붕",
+    "reference": "https://www.archdaily.com/457570/seoul-new-city-hall-iarc-architects"
+  },
+  {
+    "id": "PT-007",
+    "filename": "PT-007_DDP_v04",
+    "sha256": "cf66856ba5260907b8a8c218d9773cd41d78227fe61886dbc6826bb59f095283",
+    "features": "낮은 북측 몸체·높은 남측 전시 매스·세 지붕 영역·볼록한 외피와 말린 하부",
+    "reference": "https://www.archdaily.com/489604/dongdaemun-design-plaza-zaha-hadid-architects"
+  },
+  {
+    "id": "PT-008",
+    "filename": "PT-008_Civic_v02",
+    "sha256": "c2e9f6c64d7e7813ff73997b108675058d7de1ec023ffcffaedf07c24502120a",
+    "features": "공원 지면 아래 붉은 벽돌 하늘광장과 선큰 마당, 지상에서 내려가는 진입로",
+    "reference": "https://vmspace.com/eng/project/project_view.html?base_seq=NzY5&page=29"
+  },
+  {
+    "id": "PT-009",
+    "filename": "PT-009_Civic_v02",
+    "sha256": "56a6a39785c04843f93b35f04b91305338616aedb750d6877f197e45643618c0",
+    "features": "긴 동측 전시동과 서측 시설 사이 열린마당, 연속 지붕과 거울못",
+    "reference": "https://www.museum.go.kr/ENG/contents/E0605010000.do"
+  },
+  {
+    "id": "PT-011",
+    "filename": "PT-011_Civic_v02",
+    "sha256": "068aaaceee121b92fb177a2191d3358cefd44f0bb231e11a291868c3ead0f8c0",
+    "features": "중앙 기념홀과 대칭 전시동, 양측 기둥 회랑과 넓은 기념광장",
+    "reference": "https://www.mdpi.com/2075-5309/14/3/590"
+  },
+  {
+    "id": "PT-012",
+    "filename": "PT-012_Civic_v02",
+    "sha256": "3827b3df51f9c52b54cbd34a1e272ed08207412c245c486cb2a78ae3a3d56f04",
+    "features": "밝은 석재 전시동과 전면 독립 기둥, 뒤로 물린 유리 입구와 진입마당",
+    "reference": "https://mediahub.seoul.go.kr/archives/1223703"
+  },
+  {
+    "id": "PT-014",
+    "filename": "PT-014_Civic_v02",
+    "sha256": "1e0ae8da0f569ddd3a3cc79d0be5c15f222bb602105d510e1e5b6281c472b354",
+    "features": "어두운 작업동과 수직 코어, 비워진 하부를 잇는 밝은 연결동과 계단광장",
+    "reference": "https://chinese.seoul.go.kr/wp-content/uploads/2024/04/Seoul-Design-Unlimited-Challenge.pdf#page=17"
+  },
+  {
+    "id": "PT-017",
+    "filename": "PT-017_Civic_v02",
+    "sha256": "afb39f617ae6bf9d853b9b1897e458954e8bed966bcd1984b259c0411e3767ae",
+    "features": "두 녹화 지붕 사이의 긴 계곡, 마주 보는 유리 입면과 한쪽 끝의 대계단",
+    "reference": "https://arquitecturaviva.com/works/universidad-femenina-ewha-7"
+  },
+  {
+    "id": "PT-046",
+    "filename": "PT-046_SeoulAsset046_v03",
+    "sha256": "2d07bb5771bb974e5b5a37360890d95e44d9b5f049e472e741a87032ec589e57",
+    "features": "층별 회전·이동하는 외피·네 면을 감싸는 수평 루버·사선으로 열리는 캐노피",
+    "reference": "https://bauleben.co.kr/home/?bmode=view&idx=164689303"
+  },
+  {
+    "id": "PT-049",
+    "filename": "PT-049_SeoulAsset049_v03",
+    "sha256": "06f80e1454da7bede914d6005f883463ce39f1adb3da8296eb39d532c3730053",
+    "features": "서로 다른 축의 두 전시 매스·녹지 경사면·옥상정원·사선 계단",
+    "reference": "https://www.archdaily.com/406753/buk-seoul-museum-of-art-samoo-architects-and-engineers"
+  },
+  {
+    "id": "PT-065",
+    "filename": "PT-065_SeoulAsset065_v03",
+    "sha256": "e2a132c771c45d0c79b0cab4919980161fb71fea16c3a726b7234fc956fe0e9d",
+    "features": "높은 타원형 외벽 띠·낮고 넓은 완전돔·기둥과 유리 로비·분절된 진입 계단",
+    "reference": "https://www.guro.go.kr/www/contents.do?key=2973"
+  },
+  {
+    "id": "PT-082",
+    "filename": "PT-082_SeoulAsset082_v03",
+    "sha256": "7c4b2960ecb9c138ee7e5c1f74fad235c1926bc675d11085df6bf1af45d44c12",
+    "features": "길고 낮은 캔틸레버·경사 하부·전면 상하 두 단의 W형 트러스·중앙 코어",
+    "reference": "https://www.oma.com/projects/seoul-national-university-museum-of-art"
+  },
+  {
+    "id": "PT-110",
+    "filename": "PT-110_SeoulAsset110_v02",
+    "sha256": "4c0bd42005719db30644b5178ce6ab4466a37216e58c532261c4ff7ba4a76d30",
+    "features": "정방형 타워·중앙 중정·서로 다른 높이의 세 개 개구부·촘촘한 수직 핀",
+    "reference": "https://davidchipperfield.com/projects/amorepacific-headquarters"
+  },
+  {
+    "id": "PT-142",
+    "filename": "PT-142_SeoulAsset142_v03",
+    "sha256": "e181b425a0491a5984731c407d61f9bf06ee1910dc061f348da7dcc91601c4c6",
+    "features": "엇갈린 긴 벽돌 구관·별도 유리 신관·연결부·낮은 한옥과 사이 마당",
+    "reference": "https://vmspace.com/eng/report/report_view.html?base_seq=MTMxOQ%3D%3D"
+  },
+  {
+    "id": "PT-179",
+    "filename": "PT-179_SeoulAsset179_v03",
+    "sha256": "7311c21c9332a369de08383b538b5287917000cc9fc9be18af2613e0f1a384a8",
+    "features": "긴 도로 위 필로티 상가·중정형 ㄷ자 아파트·분리된 전면 극장·옥상 테라스",
+    "reference": "https://futureheritage.seoul.go.kr/futureHeritageMeet/futureHeritage/view.do?htNo=464"
+  },
+  {
+    "id": "PT-236",
+    "filename": "PT-236_SeoulAsset236_v03",
+    "sha256": "75fa4baf1d1b451dbef6832b97cd2ce6b9883aded82fe745fa4e04fb8d0b34b0",
+    "features": "외부로 드러난 네 기둥·슬래브 밖까지 돌출된 보·노출 장선·깊게 후퇴한 실내",
+    "reference": "https://spaceexperience.kr/project/dreammaru-seoul-children-s-grand-park/"
+  },
+  {
+    "id": "PT-247",
+    "filename": "PT-247_SeoulAsset247_v01",
+    "sha256": "83bdbe421ea45f81785c6eae3d0301d3b04fb74b777c279be7672faf8b736486",
+    "features": "적갈색 계단형 외벽과 골목으로 열린 외부 계단, 백색 하부 벽",
+    "reference": "https://masilwide.com/seoul-award-gyeongni-stair-street-250327/"
+  },
+  {
+    "id": "PT-259",
+    "filename": "PT-259_SeoulAsset259_v01",
+    "sha256": "bf609d2a437e1c085883ade4bcc3291c6b2fa2fb5f552544a128d305b67aca95",
+    "features": "세로 창띠의 낮은 가로동, 어두운 돌출판과 배면의 둥근 지붕",
+    "reference": "https://sd.go.kr/main/contents.do?key=1450"
+  },
+  {
+    "id": "PT-276",
+    "filename": "PT-276_SeoulAsset276_v01",
+    "sha256": "8bcd7df625fd8ee8d47fd86ec2b6eaa4387ef18ea1b660a3bf2f2157022a0d1f",
+    "features": "은색 상부 체육관과 하부 유리 띠 사이의 깊은 수평 틈, 비스듬한 돌출부",
+    "reference": "https://www.gwangjin.or.kr/down/continue_2021.pdf#page=6"
+  },
+  {
+    "id": "PT-278",
+    "filename": "PT-278_SeoulAsset278_v01",
+    "sha256": "5cffa3e47dab8be7bfb8a306b3903684f98ce81698728e52956cb246a4670ac0",
+    "features": "북측 유리 아트리움, 저층의 경사진 개구부와 측면 루버",
+    "reference": "https://gd.kidp.or.kr/product/product_view.asp?idx=10661&page=9&pg=02&schYear=2009"
+  },
+  {
+    "id": "PT-284",
+    "filename": "PT-284_SeoulAsset284_v01",
+    "sha256": "8e0d3cf6fbfe81f2a6f95dae97c2af86ac57450ee7a5cfa031aca8ae75816f96",
+    "features": "세 박공 열주부와 중앙의 넓은 석조 계단",
+    "reference": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaAsno=0007410000000&ccbaCpno=4411107410000"
+  },
+  {
+    "id": "PT-285",
+    "filename": "PT-285_SeoulAsset285_v01",
+    "sha256": "dc6a0e81836661ed989a8262f8e95f8e596d7ee396da11413f1b9d2b0c3ffa66",
+    "features": "짙은 벽돌 기단 위 베이지색 날개, 중앙 격자창과 얇은 돌출 지붕",
+    "reference": "https://mediahub.seoul.go.kr/archives/2017583"
+  },
+  {
+    "id": "PT-299",
+    "filename": "PT-299_SeoulAsset299_v01",
+    "sha256": "0006b2cf53b812a7735970397c0b46d7566b2b0307f8d0f2fef56afe15998f27",
+    "features": "능선을 따라 이어지는 120m 저층 매스와 회랑, 상부 유리 전시동과 외부 계단",
+    "reference": "https://gonggam.korea.kr/newsContentView.es?mid=a10212000000&news_id=a7d23e67-4adc-402e-ac86-39dd5aa21311&section_id=NCCD_PUBLISH"
+  },
+  {
+    "id": "PT-329",
+    "filename": "PT-329_SeoulAsset329_v01",
+    "sha256": "76930749978ae99edf62d19733584e647dc047ee933e3c5a0cd3da92f7ca8e20",
+    "features": "정면 목제 분합문, 측면 돌기둥 위 마루와 뒤로 꺾이는 지붕선",
+    "reference": "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=2111100020000"
+  },
+  {
+    "id": "PT-342",
+    "filename": "PT-342_SeoulAsset342_v01",
+    "sha256": "67974280ccec4efb612732c640e1db2e310ec0e847c0c72ba394ba6ca6f9c530",
+    "features": "석단에 놓인 세 칸의 청록 창호, 단청 공포와 검은 현판, 팔작지붕",
+    "reference": "https://www.gbculture.or.kr/main/main.php?categoryid=04&groupid=00&menuid=05"
+  },
+  {
+    "id": "PT-345",
+    "filename": "PT-345_SeoulAsset345_v01",
+    "sha256": "7c309cc38cab0c699849fe7155afaacc4aa0458a18e324638d9480a3c010c75a",
+    "features": "ㄱ자 본채, 돌기둥 위에 돌출된 누마루와 들린 기와 처마",
+    "reference": "https://tour.dobong.go.kr/Contents.asp?code=10005900"
+  },
+  {
+    "id": "PT-369",
+    "filename": "PT-369_SeoulAsset369_v01",
+    "sha256": "76e8613ceee0dc355296d0aee74d1d4834e8d92cd4a579e9f04b4b4a4b576f7e",
+    "features": "좁고 높은 밝은 벽돌벽, 세로로 놓인 작은 창과 측면의 층별 테라스",
+    "reference": "https://www.aurum.re.kr/Bits/BuildingDoc.aspx?mm=4&num=9307&ss=1"
+  },
+  {
+    "id": "PT-371",
+    "filename": "PT-371_SeoulAsset371_v01",
+    "sha256": "96620175435c0819430e0d72f3c8e518d4df7c67e6afcfec921991916283497b",
+    "features": "밝은 양 날개를 연결하는 볼록한 중앙 커튼월과 촘촘한 수평 프레임",
+    "reference": "https://www.srtimes.kr/news/articleView.html?idxno=209057"
+  },
+  {
+    "id": "PT-390",
+    "filename": "PT-390_SeoulAsset390_v01",
+    "sha256": "89c6fe8e6086f0094da82f5634a106b8b84246f8ea3a4d93fa00e7d508917f61",
+    "features": "중앙 석조 박공과 긴 세로창, 낮은 양쪽 날개",
+    "reference": "https://futureheritage.seoul.go.kr/futureHeritageMeet/futureHeritage/view.do?htNo=384"
+  },
+  {
+    "id": "PT-420",
+    "filename": "PT-420_SeoulAsset420_v01",
+    "sha256": "3067c6ac27d76f20922da1c7e54563f269111f42ab6f47b04f350e2b6cdc61fa",
+    "features": "절각 모서리의 박공 현관, 아치형 벽감과 수평 띠창",
+    "reference": "https://www.ehyundai.com/newPortal/DP/DP000000_V.do?branchCd=B00142000"
+  },
+  {
+    "id": "PT-424",
+    "filename": "PT-424_SeoulAsset424_v01",
+    "sha256": "ad64bffc80f7b634adce557f93d8b7d4b2465ef0d7d4dbb07ab774b9c4107284",
+    "features": "연구동 사이의 틈, 연결 아트리움과 직조형 차양",
+    "reference": "https://www.haeahn.com/en/project/detail.do?prjctSeq=1431"
+  },
+  {
+    "id": "PT-448",
+    "filename": "PT-448_SeoulAsset448_v01",
+    "sha256": "b5804e0d5a0e0194c03305bfc2a7b94a6c06298048f342546eb54754de362111",
+    "features": "2층 판매동의 긴 수직 핀과 후퇴한 출입구, 높이가 엇갈린 개구부",
+    "reference": "https://www.mk.co.kr/news/business/10575218"
+  },
+  {
+    "id": "PT-462",
+    "filename": "PT-462_SeoulAsset462_v01",
+    "sha256": "cf8298e76107d5eee5c19d67b617d571be20d47aa496eb767a9aca76139738f6",
+    "features": "저층 판매동의 적갈색 세로 패널·밝은 요철 외피, 뒤로 물러난 유리 매스",
+    "reference": "https://www.ehyundai.com/newPortal/outlet/DP/DP000000_V.do?branchCd=B00171000"
+  },
+  {
+    "id": "PT-504",
+    "filename": "PT-504_SomeSevit_v02",
+    "sha256": "4870a85c71782e7e76ec5c5acf78bc76d4303fed5eb287361c34e18a26b9599f",
+    "reference": "https://www.newdaily.co.kr/site/data/html/2011/06/30/2011063000108.html",
+    "reason": "크기와 외곽이 다른 세 개의 부유 모형과 물 위로 바짝 붙는 연결 보행교가 상부에서도 끊기지 않는다.",
+    "verdict": "meets"
+  },
+  {
+    "id": "PT-512",
+    "filename": "PT-512_SeoulAsset512_v01",
+    "sha256": "b071fd8fc9dabcb941d57eade5402df5e0f76088a0534b2f2e5fae5ec3b03bba",
+    "features": "높이가 다른 분홍 석재 매스, 그 사이 돌출 유리면과 측면 아치 캐노피",
+    "reference": "https://www.hankyung.com/amp/202312200565i"
+  },
+  {
+    "id": "PT-520",
+    "filename": "PT-520_SeoulAsset520_v01",
+    "sha256": "c880fc9a6a688a25f2cc327c3e646aabfa1eebed3d25668280090b605533ac93",
+    "features": "수면 위로 내민 금속 전시동과 콘크리트 받침, 낮은 유리 연결통로와 중정",
+    "reference": "https://soma.kspo.or.kr/ucms/contents/600016"
+  },
+  {
+    "id": "PT-534",
+    "filename": "PT-534_SeoulAsset534_v01",
+    "sha256": "e1d3be7a5e59df2a7bf2e86d7f90d9bd5fc523c9a40990808ad5b1e3b9e37f06",
+    "features": "떨어져 선 두 노출콘크리트 벽, 어긋난 개구부와 안쪽 목재 박스",
+    "reference": "https://myarchive.kr/stack-and-wrap/"
+  },
+  {
+    "id": "PT-539",
+    "filename": "PT-539_SeoulAsset539_v01",
+    "sha256": "88cab8096b17379359a304144230423f03ee462cf0e96b2ed892b525f2c6ee83",
+    "features": "양쪽 청색 원통형 유리 입면과 중앙 광고면, 상부 루버",
+    "reference": "https://www.ehyundai.com/newPortal/DP/DP000000_V.do?branchCd=B00126000"
+  },
+  {
+    "id": "PT-543",
+    "filename": "PT-543_HausNowhere_v02",
+    "sha256": "67727bb851b58cefbc18477cdff4d9f2233dcb7f760dd5996049f305197828aa",
+    "reference": "https://www.thesystemlab.com/work/haus-nowhere-seoul",
+    "reason": "옥상 사선에서 네 끝과 네 후퇴 모서리가 보이고 중층 보의 자유단 사이로 유리가 드러난다.",
+    "verdict": "meets"
+  },
+  {
+    "id": "PT-544",
+    "filename": "PT-544_DiorSeongsu_v01",
+    "sha256": "c3ec26e670cca2f92856ea54e0aaf13337ed88e197c4ea35209ae22390b77230",
+    "features": "정원을 따라 꺾이는 금속 메시 창열과 그 뒤의 낮은 유리 부티크",
+    "reference": "https://www.dior.com/ko_kr/fashion/news-savoir-faire/folder-news-and-events/korea-seongsu"
+  },
+  {
+    "id": "PT-545",
+    "filename": "PT-545_KraftonSeongsu_v02",
+    "sha256": "a28cf6e81c99ca4dee46eee68212422efeedd1615ca8d31a170b31f8af43f8bd",
+    "reference": "https://davidchipperfield.com/projects/k-project",
+    "reason": "중앙의 뚫린 사각 상판과 원형 저층 외곽이 서로 다른 평면을 이루며 노출 코어가 테라스 깊이까지 이어진다.",
+    "verdict": "meets"
+  },
+  {
+    "id": "PT-546",
+    "filename": "PT-546_JKND_v02",
+    "sha256": "9c1ce368f00824f4517de02b5fbe9f8e3a66c1de17aabc75e2c74dacf4c10071",
+    "reference": "https://masilground.com/4081",
+    "reason": "가는 장축 양끝 샤프트와 중앙 서비스부가 분리되며 옥상 프레임 사이로 두 정원이 보인다. 기준층 중앙 두 계단은 각각 반대 방향으로 오르고 층마다 바닥에 닿는다.",
+    "verdict": "meets"
+  },
+  {
+    "id": "PT-166",
+    "filename": "PT-166_Haeoreum_v02",
+    "sha256": "dc5de99096d3b1a940aaa5d85764395ec78b11aab1aa48f3946d9baf55338a59",
+    "features": "광장에서 바로 들어가는 출입층과 열주 뒤 유리 회랑, 뒤쪽에 솟은 무대 상자",
+    "reference": "https://www.ntok.go.kr/ntok/cm/cntnts/cntntsView.do?cntntsId=2541&mi=21226"
+  },
+  {
+    "id": "PT-547",
+    "filename": "PT-547_WMission_v01",
+    "sha256": "2872ef73d387ae64ddc30073167a0eac559bb9234d8cd4cfbf87ed9a13e93e59",
+    "features": "지붕으로 갈수록 깊어지는 서측 벽돌 주름, 단변의 불규칙한 창과 동측의 열린 정원",
+    "reference": "https://www.archdaily.com/1017709/w-mission-headquarters-behet-bondzio-lin-architekten"
+  },
+  {
+    "id": "PT-548",
+    "filename": "PT-548_Clio_v02",
+    "sha256": "3568164a4766fb82002fed6994c897abb2303d1648bd5be915d1fcfeca87e9e8",
+    "reference": "https://kiramonthly.com/788",
+    "reason": "층군 안에서 세 개 데크의 끝선과 창면이 층마다 4칸씩 후퇴한다. 열린 쪽에서 노출된 단이 사선으로 이어지고 흰 측벽의 방향은 층군마다 교대한다.",
+    "verdict": "meets"
+  },
+  {
+    "id": "PT-265",
+    "filename": "PT-265_AcroSeoulForest_v04",
+    "sha256": "32d44786327bef619f733708a51722779b83b8b4b39070f80aef7866d0f8eef9",
+    "reference": "https://junglim.com/acro-seoul-forest/",
+    "reason": "두 주동의 기준층과 지붕에서 네 날개 사이의 5×5칸 홈을 확인했다. 두 십자 주동과 별도 격자 업무동을 상부에서 구분한다.",
+    "verdict": "meets"
+  },
+  {
+    "id": "PT-016",
+    "filename": "PT-016_SeongsuLibrary_v03",
+    "sha256": "0fddae80dd411558de84c7e01649334420503f937fe15890c4c2baf8b44caad9",
+    "reference": "https://www.aurum.re.kr/Bits/BuildingDoc.aspx?mm=4&num=2543&ss=1",
+    "reason": "네 입면의 흰 띠가 각 모서리에서 높이를 공유한다. 뒷면은 앞면과 다른 꺾임과 열린 창을 가지며 유리 상부와 분리된다.",
+    "verdict": "meets"
+  },
+  {
+    "id": "PT-125",
+    "filename": "PT-125_BokMuseum_v02",
+    "sha256": "87580f553cde6a422a5e03bd477b048b159aa2fc1ecf2b018c5e5199dda8087f",
+    "reference": "https://www.valley.town/space/%40kindknight/articles/69d084d1db7d53aeed3efed8",
+    "reason": "낮고 긴 두 날개에 솟은 모서리 지붕과 중앙 현관의 열주 사이로 출입 참이 이어진다.",
+    "verdict": "meets"
+  },
+  {
+    "id": "PT-164",
+    "filename": "PT-164_AssemblyLibrary_v02",
+    "sha256": "9ffb5ca5265237a831c88222ab8004e25ee4c8912ef7b2c9f555aeb1c11e2623",
+    "reference": "https://vop.co.kr/A00001191331.html",
+    "reason": "앞쪽 계단은 열주와 같은 참에서 끝나고 중앙에는 상부에서 보이는 사각 개구가 남는다.",
+    "verdict": "meets"
+  },
+  {
+    "id": "PT-167",
+    "filename": "PT-167_MyeongdongTheatre_v02",
+    "sha256": "4c21d562de957437acf57041364370a24648959e7af138515cfbfe4d77418951",
+    "reference": "https://www.ntck.or.kr/ko/information/facilities",
+    "reason": "둥근 전면의 긴 창과 출입층 지붕 뒤로 더 높은 공연장 박스가 솟는다.",
+    "verdict": "meets"
+  },
+  {
+    "id": "PT-171",
+    "filename": "PT-171_KbsMain_v02",
+    "sha256": "066e0820c045d62d99ab937e2039ed826c1082266776654dfdac684f701d6ef9",
+    "reference": "https://www.konest.com/contents/spot_mise_detail.html?id=17092",
+    "reason": "넓은 지붕판 하부에 서 있는 전면 기둥 사이로 계단참과 유리문이 보인다.",
+    "verdict": "meets"
+  },
+  {
+    "id": "PT-549",
+    "filename": "PT-549_Coex_v01",
+    "sha256": "1e1b66e846679895a36200c7c843b39ff4759c086a49e63c738b8d888c0ef1fc",
+    "reference": "https://www.icr2027.org/2027/pages/venue.vm",
+    "reason": "상부에서 전시장 장변 세 줄과 앞의 갈라진 원형 캐노피가 구분된다. 후면 사선은 긴 홀, 전면 사선은 광장 진입부를 향한다.",
+    "verdict": "meets"
+  },
+  {
+    "id": "PT-550",
+    "filename": "PT-550_PlaceOne_v01",
+    "sha256": "05218f9b013792f9061a52aecb6dee617d1a160d679b424b5e450a2b746e29bc",
+    "reference": "https://www.seoul.go.kr/story/architecture/2021/m_stroll_03.html",
+    "reason": "후면과 양 끝에 개별 구멍이 남는 흰 스크린이 반복되고 중앙 가로면은 발코니의 수평 띠를 드러낸다.",
+    "verdict": "meets"
+  },
+  {
+    "id": "PT-551",
+    "filename": "PT-551_HandsomeHaus_v01",
+    "sha256": "42d89402f039c15e0e50032db88a1cda6e1ae0916da1c186cf303c20b3def38f",
+    "reference": "https://www.mt.co.kr/living/2026/02/05/2026020508414462783",
+    "reason": "낮은 유리층 위의 흰 덩어리들이 층마다 다른 길이로 돌출하며 모서리에서 방향을 바꾼다.",
+    "verdict": "meets"
+  },
+  {
+    "id": "PT-552",
+    "filename": "PT-552_SeoulFilmCenter_v01",
+    "sha256": "2212cb0ec799ed737dd5125a37964b5b5d280d1c6808b9e6d1e71cab2092fd16",
+    "reference": "https://mediahub.seoul.go.kr/archives/2016347",
+    "reason": "경사진 흰 띠 사이에 유리층이 보이며 낮은 붉은 진입층 위로 돌출된 부분이 확인된다.",
+    "verdict": "meets"
+  },
+  {
+    "id": "PT-553",
+    "filename": "PT-553_BanyanSeoul_v01",
+    "sha256": "41af4fa98ed24ffe206757980f95e57fa653bf525b01035cfc56cdac1edc8eee",
+    "reference": "https://www.goody25.com/mind9869423",
+    "reason": "작은 지붕 구조가 선 호텔탑과 낮은 수평 동 사이로 둥근 수영장이 열려 있다.",
+    "verdict": "meets"
+  },
+  {
+    "id": "PT-554",
+    "filename": "PT-554_Wonnam_v01",
+    "sha256": "205690044287663e13107cf0827c5e00ae8c4ba1c4687c59b278c15c0cd5ba26",
+    "reference": "https://www.spacem.org/eng/project/project_view.html?base_seq=MjkxMw%3D%3D",
+    "reason": "기와 한옥과 마주한 유리 곡면이 작은 마당을 사이에 두고 높은 흰 측벽과 만난다.",
+    "verdict": "meets"
+  },
+  {
+    "id": "PT-555",
+    "filename": "PT-555_NowonKyobo_v01",
+    "sha256": "6dea0fd266208552f65cfcdaaa6420fb3b82f62b2369fcbe4ba5d1dee4eb1cb6",
+    "reference": "https://www.aurum.re.kr/Bits/BuildingDoc.aspx?num=185&page=1&tb=A",
+    "reason": "높은 원호 중앙의 세로 홈, 개구, 낮은 날개와 주출입부 열주가 아랫면부터 이어진다.",
+    "verdict": "meets"
+  },
+  {
+    "id": "PT-556",
+    "filename": "PT-556_Jabeolle_v01",
+    "sha256": "0dce16a82fa24927cd4ef63038ac7e86f8516657338d4759b18c3efb19485baf",
+    "reference": "https://hangang.seoul.go.kr/www/contents/798.do?mid=990",
+    "reason": "상부에서 긴 몸체가 두 번 휘며 옆면 창과 갈라지는 하부 지지대가 공원 바닥 위에 선다.",
+    "verdict": "meets"
+  },
+  {
+    "id": "PT-557",
+    "filename": "PT-557_SeoripulStorage_v01",
+    "sha256": "853ddb0533c88bf5b51f33e390dc50a64a1b7d0fd40b80fa65d52973978e2501",
+    "reference": "https://www.archdaily.com/1012878/herzog-and-de-meuron-win-competition-for-seoripul-an-open-art-storage-facility-in-seoul-south-korea",
+    "reason": "상층 수평 띠와 무창 수장층이 열린 기단에 걸리고 원형 개구를 통해 안쪽 바닥 단면이 보인다.",
+    "verdict": "meets"
+  },
+  {
+    "id": "PT-558",
+    "filename": "PT-558_SupremeCourt_v01",
+    "sha256": "44252df46033e230f27b5f607646edbdd9e68410906d7631c11d44378cc9238d",
+    "reference": "https://en.fnnews.com/news/202510271057291372",
+    "reason": "중앙동의 갈라진 지붕과 낮은 양 날개, 그 사이 회차 마당과 주현관이 서로 다른 높이로 연결된다.",
+    "verdict": "meets"
+  },
+  {
+    "id": "PT-559",
+    "filename": "PT-559_AssemblyCommunication_v01",
+    "sha256": "9f94cf6fe1e40aee3351786984059f834ff4d2a37b53b89505040864107f1660",
+    "reference": "https://www.haeahn.com/ko/project/detail.do?prjctSeq=2670",
+    "reason": "상층의 네모난 중정이 지붕까지 열리고 바깥 테라스는 층마다 깊이를 바꾼다.",
+    "verdict": "meets"
+  },
+  {
+    "id": "PT-560",
+    "filename": "PT-560_AhnMemorial_v01",
+    "sha256": "72c04a961f922b6cb868f8d644f940e435f265a5f427c53dc7dd428c1b79207b",
+    "reference": "https://www.archdaily.com/335043/ahn-jung-geun-memorial-hall-d-percent-c2-percent-b7lim-architects",
+    "reason": "상부에 나란히 놓인 열두 덩어리의 지붕 높이가 다르고, 반투명 외피와 짙은 코너가 단면을 나눈다.",
+    "verdict": "meets"
+  },
+  {
+    "id": "PT-561",
+    "filename": "PT-561_MillenniumHilton_v01",
+    "sha256": "a0f1281c505fe91c9d70fae7d581b41a2d74be310a4375441604161cd068f5c9",
+    "reference": "https://vmspace.com/news/news_view.html?base_seq=Mjk0Nw%3D%3D",
+    "reason": "객실동 양쪽 끝이 중앙보다 앞으로 꺾이며 낮은 현관 지붕은 회차 방향으로 내민다.",
+    "verdict": "meets"
+  },
+  {
+    "id": "PT-562",
+    "filename": "PT-562_Piknic_v01",
+    "sha256": "fe35d8b5c0431fab29ef645b68cce337d1a959df2ac7bbe80cf3cf983f10acca",
+    "reference": "https://monthlyart.com/%ED%9A%8C%ED%98%84%EB%8F%99%EC%97%90-%ED%94%BC%ED%81%AC%EB%8B%89piknic%EA%B0%88%EA%B9%8C-%EC%8B%A0%EC%83%9D-%EB%B3%B5%ED%95%A9%EB%AC%B8%ED%99%94%EA%B3%B5%EA%B0%84-%ED%94%BC%ED%81%AC%EB%8B%89/",
+    "reason": "본관 앞 유리 온실과 모서리 별관의 외부 계단이 별도 볼륨으로 보인다. 지붕 테라스와 출입 층이 구별된다.",
+    "verdict": "meets"
+  },
+  {
+    "id": "PT-563",
+    "filename": "PT-563_SeoulStation_v01",
+    "sha256": "a4b5923262775494b0705a3d87d30de870e456d727ff0c2abccc89cb11eded79",
+    "reference": "https://ameblo.jp/kupo0925/entry-12948878351.html",
+    "reason": "광장 측 계단에서 캐노피 아래로 이어진 진입부, 길게 뻗는 지붕과 낮은 옆 유리동이 보인다.",
+    "verdict": "meets"
+  },
+  {
+    "id": "PT-564",
+    "filename": "PT-564_GraphicBookstore_v01",
+    "sha256": "7bb8fc0391f3a5a0e3e98f9fcfb3bf113a5444fa63111e4faa56b30ac464c01e",
+    "reference": "https://news.nate.com/view/20220407n01085",
+    "reason": "입구는 하부 곡면에서 한쪽으로 깊게 파였고 위쪽 벽이 네 단으로 물러난다.",
+    "verdict": "meets"
+  },
+  {
+    "id": "PT-565",
+    "filename": "PT-565_Wooyoungmi_v01",
+    "sha256": "bb95851175d0daf0e14ec088a967a1b420f31fd8e6cf3b3d9e08590840cfec04",
+    "reference": "https://www.wallpaper.com/architecture/wooyoungmi-seoul-flagship-store-korea",
+    "reason": "상부 유리블록이 모서리를 따라 돌아가고 석재 하부는 낮아진 도로 쪽에서 깊은 진입구를 만든다.",
+    "verdict": "meets"
+  },
+  {
+    "id": "PT-566",
+    "filename": "PT-566_CentralMosque_v01",
+    "sha256": "ba492094e353e83e42fd6d6c2f6de5e6fadd78c3ed6263c9010bd8106fdf6350",
+    "reference": "https://archive.much.go.kr/data/01/folderView.do?idnbr=2016038572&jobdirSeq=595",
+    "reason": "두 첨탑은 기단에서 올라가며 중앙 세 아치까지 광장 계단이 붙어 있다.",
+    "verdict": "meets"
+  },
+  {
+    "id": "PT-567",
+    "filename": "PT-567_HandsHannam_v01",
+    "sha256": "9213e81370233ddc377dec0d3f2a5b031ba36f52fa1532ea6654b2f4e474bdb9",
+    "reference": "https://www.archdaily.com/610002/hannam-dong-hands-corporation-headquarters-the_system-lab",
+    "reason": "창 앞의 두꺼운 곡면 외피에서 빈틈이 층마다 어긋나며 대로 면에 깊은 테라스를 남긴다.",
+    "verdict": "meets"
+  },
+  {
+    "id": "PT-568",
+    "filename": "PT-568_LowClassicMirae_v01",
+    "sha256": "3226715a84e4f5df329824f76c744986ce6c586f5c619e0f03922a5ce468245a",
+    "reference": "https://www.ktnews.com/news/articleView.html?idxno=143985&replyAll=&reply_sc_order_by=C",
+    "reason": "현관을 지나 위로 올라간 중앙 원통과 양쪽 작은 반원기둥, 뒤쪽 뜰과 창 있는 입면이 구분된다.",
+    "verdict": "meets"
+  },
+  {
+    "id": "PT-569",
+    "filename": "PT-569_SeoulSquare_v01",
+    "sha256": "51807fcdc1017fd474c97a16ea37aca2c11661cfe1656d372aa7f37eda13b5dd",
+    "reference": "https://v.daum.net/v/20160702070905762?s=print_news",
+    "reason": "넓은 붉은 정면의 반복되는 가는 창과 기단의 큰 창이 서로 다른 간격을 갖는다.",
+    "verdict": "meets"
+  },
+  {
+    "id": "PT-021",
+    "filename": "PT-021_OilTankPark_v03",
+    "sha256": "c7a915305256f06f6d490a5e082eb21dbf73a4e43a46c514de2f518d5b1d0459",
+    "reference": "https://parks.seoul.go.kr/content.do?key=2604300014",
+    "reason": "지붕을 연 T2와 유리색 T1, T6 지붕의 원형 공백이 문화마당 둘레에서 서로 구별된다.",
+    "verdict": "meets"
+  }
+]

@@ -33,3 +33,22 @@ export function urbanParts(b:UrbanBuilding):UrbanPart[]{
  return parts;
 }
 export function urbanModel(b:UrbanBuilding,detail=true){const root=new THREE.Group();for(const p of (detail?urbanParts(b):urbanParts(b).slice(0,1))){const mesh=new THREE.Mesh(new THREE.BoxGeometry(p.width,p.height,p.depth),new THREE.MeshStandardMaterial({color:p.color,roughness:1}));mesh.position.y=p.bottom+p.height/2;mesh.castShadow=mesh.receiveShadow=true;root.add(mesh);}return root;}
+
+/** Reuse fitted masses from overlapping vector tiles. A clipped polygon, changed
+ * height tag or a different feature ID gives a distinct entry. Retain one view. */
+export class UrbanFootprints{
+ private previous=new Map<string,UrbanBuilding[]>();
+ private inputs:(LineFeature&{id?:string|number})[]|null=null;private result:UrbanBuilding[]=[];
+ read(features:(LineFeature&{id?:string|number})[]){
+  if(this.inputs===features)return this.result;
+  const current=new Map<string,UrbanBuilding[]>(),result:UrbanBuilding[]=[];
+  for(const f of features){
+   const geometry=f.geometry,properties=f.properties,id=f.id;
+   const key=JSON.stringify([id,geometry.type,geometry.coordinates,properties]);
+   if(current.has(key))continue;
+   const shapes=this.previous.get(key)??urbanBuildings({id,geometry,properties});
+   current.set(key,shapes);result.push(...shapes);
+  }
+  this.previous=current;this.inputs=features;this.result=result;return result;
+ }
+}

@@ -1,0 +1,51 @@
+{
+  "modelId": "ENV-surface",
+  "revision": "v03",
+  "guide": "pixelate@0.8",
+  "guideDocument": "docs/PIXELATE_Design_Guide_v0.4.md",
+  "guideSha256": "4631ec7e3625d221a9d1dfaa218831aa8382bf13ac293c5db322eebe7b39d883",
+  "memo": "docs/modeling/records/ENV-surface_v03.md",
+  "memoSha256": "09238c0f7373d9e33597a8c73140f0ec91a92d53f53d23b378952f4c2629b7bb",
+  "artifacts": [
+    {
+      "file": "apps/web/src/WeatherSky.ts",
+      "sha256": "9c10b5e2753edd639e6b033934d3c803150c73c718b40e14f2a69574002f98a9"
+    },
+    {
+      "file": "apps/web/src/groundWeather.ts",
+      "sha256": "1402cc10dc448cdefb1d5773a14746ffa189a6ef8017d22610fa797cb00dca65"
+    },
+    {
+      "file": "apps/web/src/cloudLayers.ts",
+      "sha256": "0d76cbb239c92ce2b49bb3a410236c12f5764282be02728ef2620413b2e3c313"
+    },
+    {
+      "file": "apps/web/src/CityLife.ts",
+      "sha256": "8f5293c31bc6935ea9cacc832b54af3f65862c6a85eea0965b0c5e6f21c88578"
+    },
+    {
+      "file": "apps/web/src/cityTransitions.ts",
+      "sha256": "777a846a980a5d1b72fbb6389a61fcd76f4217b6d9b10573f71f6e7224b4301c"
+    },
+    {
+      "file": "apps/web/src/landmarkGroups.ts",
+      "sha256": "47746064e43fc56e29d44e9ab996eb5a22b1826e8cf81d36f70593b4398ef8fb"
+    },
+    {
+      "file": "apps/web/src/landmarkLoader.ts",
+      "sha256": "4d8093c4d09ee89974ef89e8d4601b50e252202b13363f25209b68ec5dbe78ab"
+    },
+    {
+      "file": "apps/web/src/globeZoom.ts",
+      "sha256": "81f001605656d36526446da97dac9c5b7cd0ed3ccd118986d9f74eb510443399"
+    },
+    {
+      "file": "apps/web/src/PlanetScene.ts",
+      "sha256": "cb5884f8bdffb53b69cec095e2e59e2c5f4a7471efaecda876383070b7c07d94"
+    },
+    {
+      "file": "apps/web/src/SeoulMap.tsx",
+      "sha256": "4d40712b908aa05946ec13461128b5a5430d057e4843ed893aacf0eb2a64aa84"
+    }
+  ]
+}
